@@ -14,6 +14,8 @@ from typing import Dict, List, Optional, Any
 from urllib.parse import urljoin, urlparse
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 import pandas as pd
 
@@ -26,12 +28,30 @@ def in_class(item: Dict, license_class: str) -> bool:
 
 
 class DrivingTheoryScraper:
-    def __init__(self, base_url: str = "https://www.clickclickdrive.de", delay: float = 0.5):
+    def __init__(
+        self,
+        base_url: str = "https://www.clickclickdrive.de",
+        delay: float = 0.5,
+        max_retries: int = 3,
+        backoff_factor: float = 1.0,
+        timeout: float = 30.0,
+    ):
         self.base_url = base_url
+        self.timeout = timeout
         self.session = requests.Session()
         self.session.headers.update({
             'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
         })
+        retry_strategy = Retry(
+            total=max_retries,
+            backoff_factor=backoff_factor,
+            status_forcelist=(429, 500, 502, 503, 504),
+            allowed_methods=frozenset(["GET", "HEAD"]),
+            respect_retry_after_header=True,
+        )
+        adapter = HTTPAdapter(max_retries=retry_strategy)
+        self.session.mount("https://", adapter)
+        self.session.mount("http://", adapter)
         self.delay = delay
         self.images_dir = Path("images")
         self.images_dir.mkdir(exist_ok=True)
@@ -42,7 +62,7 @@ class DrivingTheoryScraper:
     def fetch_page(self, url: str) -> Optional[BeautifulSoup]:
         """Fetch a page and return BeautifulSoup object"""
         try:
-            response = self.session.get(url)
+            response = self.session.get(url, timeout=self.timeout)
             response.raise_for_status()
             time.sleep(self.delay)
             return BeautifulSoup(response.content, 'lxml')
@@ -53,13 +73,17 @@ class DrivingTheoryScraper:
     def download_image(self, image_url: str, question_id: str) -> Optional[str]:
         """Download image and return local path"""
         try:
-            response = self.session.get(image_url)
-            response.raise_for_status()
-            
             # Extract extension from URL
             ext = os.path.splitext(urlparse(image_url).path)[1] or '.png'
             filename = f"{question_id.replace('.', '_')}{ext}"
             filepath = self.images_dir / filename
+            
+            if filepath.exists() and filepath.stat().st_size > 0:
+                print(f"      Image already exists: {filename}")
+                return str(filepath)
+            
+            response = self.session.get(image_url, timeout=self.timeout)
+            response.raise_for_status()
             
             with open(filepath, 'wb') as f:
                 f.write(response.content)
@@ -71,23 +95,32 @@ class DrivingTheoryScraper:
     
     def download_video(self, video_url: str, question_id: str) -> Optional[str]:
         """Download video and return local path"""
+        part_path: Optional[Path] = None
         try:
-            response = self.session.get(video_url, stream=True)
-            response.raise_for_status()
-            
             # Extract extension from URL
             ext = os.path.splitext(urlparse(video_url).path)[1] or '.mp4'
             filename = f"{question_id.replace('.', '_')}{ext}"
             filepath = self.videos_dir / filename
             
-            # Download in chunks to handle large files
-            with open(filepath, 'wb') as f:
+            if filepath.exists() and filepath.stat().st_size > 0:
+                print(f"      Video already exists: {filename}")
+                return str(filepath)
+            
+            response = self.session.get(video_url, stream=True, timeout=self.timeout)
+            response.raise_for_status()
+            
+            # Download to a temp file first so interrupted downloads aren't treated as complete
+            part_path = filepath.with_suffix(filepath.suffix + ".part")
+            with open(part_path, 'wb') as f:
                 for chunk in response.iter_content(chunk_size=8192):
                     if chunk:
                         f.write(chunk)
+            os.replace(part_path, filepath)
             
             return str(filepath)
         except Exception as e:
+            if part_path and part_path.exists():
+                part_path.unlink(missing_ok=True)
             print(f"Error downloading video {video_url}: {e}")
             return None
     
