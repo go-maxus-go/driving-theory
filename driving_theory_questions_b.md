@@ -82,6 +82,8 @@ Driving with foresight is essential when it comes to road safety. You should alw
 
 **You are to drive a motor vehicle with which you are unfamiliar. Why do you have to be particularly careful to begin with?**
 
+*It is possible that I do not know enough about the special aspects*
+
 **Options:**
 - A. - of the arrangement and the function of the controls
 - B. - of its braking characteristics
@@ -104,6 +106,8 @@ Every driver is accustomed to the driving behaviour and characteristics of his o
 **Licenses:** Basic material
 
 **You are driving in a built-up area behind a vehicle with number plates that are not local. What could happen?**
+
+*The driver in front*
 
 **Options:**
 - A. - could brake unexpectedly
@@ -423,6 +427,8 @@ If a child suddenly runs across the road without paying attention to the traffic
 
 **What do you have to reckon with when children are waiting at traffic lights?**
 
+*That the children*
+
 **Options:**
 - A. - will already start running when the traffic lights in my driving direction change from green to amber
 - B. - will also start running when the light is red because they cannot wait since it's taking them too long
@@ -445,6 +451,8 @@ Due to a lack of life experience as well as insufficient education, children do 
 **Licenses:** Basic material, GM classes
 
 **A group of children are cycling on a cycle path that ends. What do you have to reckon with?**
+
+*That the children*
 
 **Options:**
 - A. - will move onto the roadway without paying attention
@@ -492,6 +500,8 @@ If you do not obstruct or endanger the passengers getting on or off the tram, yo
 **What must you heed in this situation?**
 
 ![Question Image](images/1_1_02-026-B.png)
+
+*You may*
 
 **Options:**
 - A. - not overtake the bus while it is still moving
@@ -655,6 +665,8 @@ Where buses or trams wait at stops, you must always assume that people will sudd
 
 ![Question Image](images/1_1_02-038-M.png)
 
+*[The boy] on the bicycle will*
+
 **Options:**
 - A. - proceed onto the road
 - B. - continue on the cycle path
@@ -701,6 +713,8 @@ Reduce speed and watch the two children very closely. Be careful and ready to br
 **What must you be aware of?**
 
 ![Question Image](images/1_1_02-040-M.png)
+
+*The cyclist in front of me will*
 
 **Options:**
 - A. - turn to the left
@@ -797,6 +811,8 @@ Most likely, a child will come running into the road after the ball without payi
 **In this situation, which vehicles may drive past, at walking speed only, while ensuring there is no danger to any passengers?**
 
 ![Question Image](images/1_1_02-046-M.png)
+
+*All vehicles that*
 
 **Options:**
 - A. - are travelling in the same direction
@@ -917,6 +933,8 @@ The man is wearing a yellow armband and has a guide dog with him. He is blind or
 
 **Why must you anticipate that children might behave unpredictably in road traffic situations?**
 
+*Because children*
+
 **Options:**
 - A. - are easily distracted
 - B. - are frequently unable to fully grasp the road traffic situation
@@ -964,6 +982,8 @@ Dangerous situations can arise here. The dog could break loose, and the child co
 **What must you heed in this situation?**
 
 ![Question Image](images/1_1_02-108-B.png)
+
+*You may*
 
 **Options:**
 - A. - pass at walking speed only
@@ -1079,6 +1099,8 @@ Children playing on the pavement could unexpectedly run onto the roadway. The pr
 
 ![Question Image](images/1_1_02-114.png)
 
+*The dog*
+
 **Options:**
 - A. - will run onto the carriageway, pulling the child behind it
 - B. - will break free and the child will run after it
@@ -1129,6 +1151,8 @@ As the bus is at the stop and flashing on the right, you should only drive past 
 
 ![Question Image](images/1_1_02-116.png)
 
+*Passengers boarding or alighting*
+
 **Options:**
 - A. - may not be endangered
 - B. - may not be impeded
@@ -1154,6 +1178,8 @@ You may carefully pass a stopping tram at walking speed - but only if this does 
 ![Question Image](images/1_1_02-117.png)
 
 [Video: videos/1_1_02-117.mp4](videos/1_1_02-117.mp4)
+
+*Because of*
 
 **Options:**
 - A. - the child
@@ -1413,6 +1439,8 @@ Zebra crossings have a protective function for pedestrians. They give them prior
 
 **A pedestrian with a white stick wants to cross the road in front of you. What should you do?**
 
+*I have to*
+
 **Options:**
 - A. - reduce speed and stop if necessary
 - B. - give a warning signal
@@ -1533,6 +1561,8 @@ If you see a person at the side of the road wearing a yellow armband with three 
 
 [Video: videos/1_1_02-134-M.mp4](videos/1_1_02-134-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - child
 - B. - motorbike
@@ -1553,6 +1583,8 @@ If a van is parked in front of a house and a child runs out of the house, the ch
 **Licenses:** Basic material, GM classes
 
 **What should you anticipate when pedestrians are crossing the road?**
+
+*Pedestrians can*
 
 **Options:**
 - A. - be inattentive
@@ -1605,6 +1637,8 @@ You must drive slowly and be ready to brake because passengers can cross the roa
 ![Question Image](images/1_1_02-137-M.png)
 
 [Video: videos/1_1_02-137-M.mp4](videos/1_1_02-137-M.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - child
@@ -2136,6 +2170,8 @@ On the right you will see the sign for a car park. Expect pedestrians walking aw
 
 [Video: videos/1_1_03-118.mp4](videos/1_1_03-118.mp4)
 
+*I may*
+
 **Options:**
 - A. - turn on the rear fog lights
 - B. - drive at 50 km/h maximum
@@ -2618,6 +2654,8 @@ Overtaking maneuvers are dangerous even on straight and open roads. This is espe
 
 **When are you in danger when overtaking?**
 
+*When the road user being overtaken*
+
 **Options:**
 - A. - suddenly accelerates
 - B. - swerves out to overtake
@@ -2691,6 +2729,8 @@ Before overtaking, make sure that you do not endanger other road users and oncom
 **Licenses:** Basic material
 
 **Why can it be dangerous to overtake even on clearly visible, straight roads?**
+
+*Because the*
 
 **Options:**
 - A. - oncoming traffic is travelling faster than first thought
@@ -2884,6 +2924,8 @@ If you want to overtake a cyclist, you must consider the following with regard t
 
 [Video: videos/1_1_06-127-M.mp4](videos/1_1_06-127-M.mp4)
 
+*I overtake the cyclist*
+
 **Options:**
 - A. - after the bend
 - B. - before drawing level with the [truck]
@@ -2904,6 +2946,8 @@ The cyclist will overtake the lorry and pull out to do so. It is too dangerous t
 **Licenses:** Basic material
 
 **In which situation is overtaking prohibited?**
+
+*If I*
 
 **Options:**
 - A. - cannot complete the overtaking manoeuvre before the start of a no-overtaking section
@@ -2951,6 +2995,8 @@ The cyclist directly in front of you wants to cross onto the pedestrian path, in
 **Licenses:** Basic material
 
 **Why can it be dangerous to overtake on an unobscured, straight road?**
+
+*Because I*
 
 **Options:**
 - A. - estimate the distance away of an oncoming vehicle as being too great
@@ -3053,6 +3099,8 @@ The cyclist swings to the left and looks over his shoulder. He will probably tur
 **Licenses:** Basic material, GM classes
 
 **What must you be prepared for when a truck in front of you wishes to turn right into a narrow street?**
+
+*The truck will*
 
 **Options:**
 - A. - reduce speed drastically
@@ -3167,6 +3215,8 @@ Because of the truck, you can hardly see the traffic behind you. It also obscure
 
 **You are approaching a school. Children are leaving the school grounds. What must you reckon with?**
 
+*That children*
+
 **Options:**
 - A. - rush onto the road without thinking
 - B. - ride their bicycles onto the road without paying attention
@@ -3211,6 +3261,8 @@ The use of the hazard warning lights is subject to strict rules. You may only sw
 **Licenses:** Basic material, GM classes
 
 **A big combine harvester in front of you wishes to turn right. What is correct?**
+
+*The combine harvester*
 
 **Options:**
 - A. - will swing far out to the left when turning
@@ -3309,6 +3361,8 @@ The driver of the vehicle coming out of the exit cannot see the cross traffic. H
 
 [Video: videos/1_1_07-016.mp4](videos/1_1_07-016.mp4)
 
+*Because of*
+
 **Options:**
 - A. - the pedestrian
 - B. - the cyclist
@@ -3334,6 +3388,8 @@ If you want to turn right, you will need to let all the vehicles drive past that
 ![Question Image](images/1_1_07-017.png)
 
 [Video: videos/1_1_07-017.mp4](videos/1_1_07-017.mp4)
+
+*The oncoming car will now*
 
 **Options:**
 - A. - pull out and cross the centre of the road
@@ -3454,6 +3510,8 @@ Since there is a car in the blind spot to the left of you and on the other side 
 **Licenses:** Basic material, GM classes
 
 **What should you note about electric bicycles (e-bikes) participating in road traffic?**
+
+*E-bikes can*
 
 **Options:**
 - A. - be deceptively fast
@@ -3596,6 +3654,8 @@ In the area of ​​a construction site you have to drive carefully and reduce 
 
 ![Question Image](images/1_1_07-109-B.png)
 
+*That the*
+
 **Options:**
 - A. - braking distance will be longer
 - B. - bus moves off immediately
@@ -3617,6 +3677,8 @@ Due to the weather and the slush you have to expect a slippery road surface and 
 **Licenses:** Basic material
 
 **You are waiting at a traffic light and want to turn right. What should you remember?**
+
+*You must*
 
 **Options:**
 - A. - make sure there is no road user beside you on the right intending to go straight on
@@ -3867,6 +3929,8 @@ The following rules of conduct are mandatory in all tunnels: on the entire route
 
 [Video: videos/1_1_07-132.mp4](videos/1_1_07-132.mp4)
 
+*Because of*
+
 **Options:**
 - A. - the van
 - B. - the pedestrian
@@ -3988,6 +4052,8 @@ Car drivers often underestimate the speed of approaching motorcyclists; the same
 
 **You are driving quickly along a main road and some distance ahead you see a deer close to the carriageway. What should you do?**
 
+*I have to*
+
 **Options:**
 - A. - reduce speed
 - B. - be ready to brake
@@ -4076,6 +4142,8 @@ If there is a tunnel on your route, you should know the appropriate traffic sign
 
 **While driving through a tunnel, you notice a fire in your vehicle. You are not able to exit the tunnel. What should you do?**
 
+*I bring the vehicle to a halt as far to the right-side of the roadway as possible or park it in an emergency lay-by and*
+
 **Options:**
 - A. - turn on the hazard warning system
 - B. - switch off the engine
@@ -4124,6 +4192,8 @@ If you have to park your vehicle in a tunnel due to a fire, you should: stop the
 ![Question Image](images/1_1_07-146.png)
 
 [Video: videos/1_1_07-146.mp4](videos/1_1_07-146.mp4)
+
+*That the truck in front of me*
 
 **Options:**
 - A. - will swing outwards even more
@@ -4425,6 +4495,8 @@ Please be prepared for people behind the bus to enter the lane and for the bus t
 
 **What kind of behaviour must you anticipate from cyclists?**
 
+*Cyclists use*
+
 **Options:**
 - A. - one-way roads in both directions
 - B. - the wrong side of cycle paths
@@ -4527,6 +4599,8 @@ The electric scooter does not have right of way, so to avoid an accident you sho
 **I want to re-join the road. What is the correct assessment of this situation?**
 
 ![Question Image](images/1_1_07-162-M.png)
+
+*When they approach me from the rear*
 
 **Options:**
 - A. - drivers only see me late
@@ -4648,6 +4722,8 @@ Since the obstacle is on your side, you must wait in this case. In addition, the
 **Licenses:** Basic material
 
 **You are driving through a tunnel. What special aspect applies here?**
+
+*In tunnels*
 
 **Options:**
 - A. - I can be distracted by loud vehicle noise
@@ -5079,6 +5155,8 @@ The cyclist is obviously crossing the road without paying attention to the traff
 
 **A motorist has had too much alcohol to drink and therefore must not drive. How is it not possible for him to recover his ability to drive in a short time?**
 
+*By*
+
 **Options:**
 - A. - sleeping for half an hour
 - B. - drinking two cups of strong coffee
@@ -5455,6 +5533,8 @@ The consumption of cannabis products is counterproductive to the ability to driv
 
 **Why is consuming drugs even just once, dangerous for driving on public roads?**
 
+*Because it*
+
 **Options:**
 - A. - can result in my unfitness to drive
 - B. - can result in an intoxication state lasting for several hours
@@ -5690,6 +5770,8 @@ Dizziness, nausea and fever affect your concentration and your ability to drive,
 
 **Participation in road traffic requires caution at all times and consideration towards other road users. What does this mean for you?**
 
+*You must*
+
 **Options:**
 - A. - reckon with improper conduct on the part of others
 - B. - drive with foresight
@@ -5810,6 +5892,8 @@ Slow-moving vehicles such as tractors, mopeds must use the hard shoulder. Other 
 
 [Video: videos/1_2_02-107.mp4](videos/1_2_02-107.mp4)
 
+*I move*
+
 **Options:**
 - A. - into the gap to allow the oncoming vehicle to drive past
 - B. - onwards, because the oncoming vehicle has to reverse
@@ -5830,6 +5914,8 @@ In a street where vehicles park on both sides, the range of movement is limited.
 **Licenses:** Basic material
 
 **A horse-drawn carriage is coming towards you. What should you do?**
+
+*I should*
 
 **Options:**
 - A. - Avoid making noise
@@ -5855,6 +5941,8 @@ Drive as far to the right as possible when you encounter a horse-drawn carriage.
 
 ![Question Image](images/1_2_02-109.png)
 
+*At the next junction*
+
 **Options:**
 - A. - the "right-before-left" right-of-way rule applies
 - B. - I have right of way
@@ -5875,6 +5963,8 @@ At the traffic sign "Intersection or junction with right-of-way", you must follo
 **Licenses:** Basic material, GM classes
 
 **What do you have to watch out for, when crossing a priority road?**
+
+*I watch out for*
 
 **Options:**
 - A. - the width of the priority road
@@ -5916,6 +6006,8 @@ According to the German Road Traffic Regulations (Straßenverkehrsordnung - StVO
 **Licenses:** GM classes
 
 **You are driving in a built-up area on a cycle path on which mopeds are permitted. What should you anticipate?**
+
+*I should anticipate that*
 
 **Options:**
 - A. - the doors of parked vehicles will be suddenly opened
@@ -5965,6 +6057,8 @@ The braking distance of a vehicle is extended: 1. on a steep hill, 2. on a wet o
 **Licenses:** Basic material, GM classes
 
 **What does the braking distance depend on?**
+
+*The condition of the*
 
 **Options:**
 - A. - tyres
@@ -6111,6 +6205,8 @@ If you double your speed to 60 km/h, the braking distance will quadruple. Just p
 **Licenses:** Basic material
 
 **You are driving on a wide road on which oncoming traffic can pass by you, unobstructed. Within what distance must you be able to stop in any event?**
+
+*Within*
 
 **Options:**
 - A. - the distance readily visible to me
@@ -6509,6 +6605,8 @@ When overtaking, you must exclude dangerous situations for other road users. It 
 
 **You are driving a slow-moving vehicle on a main road. How can you facilitate faster-moving vehicles in overtaking?**
 
+*By moving*
+
 **Options:**
 - A. - onto the hard shoulder
 - B. - onto the parking area
@@ -6576,6 +6674,8 @@ When a horse-drawn carriage wants to change its driving direction, it can be rec
 **Licenses:** Basic material
 
 **You want to overtake a horse-drawn carriage on a rural road. What should you do?**
+
+*I overtake with*
 
 **Options:**
 - A. - as little noise as possible
@@ -6664,6 +6764,8 @@ When overtaking a carriage, you must pay attention to hand signals from the coac
 **Licenses:** Basic material
 
 **What amount of side clearance must you maintain when overtaking pedestrians and cyclists?**
+
+*I must*
 
 **Options:**
 - A. - maintain a minimum side clearance of 1.5 m within a built-up area
@@ -6787,6 +6889,8 @@ If you want to drive past a parked car or a barrier on the left side of the road
 
 [Video: videos/1_2_06-004.mp4](videos/1_2_06-004.mp4)
 
+*Because*
+
 **Options:**
 - A. - the truck is narrowing the lane
 - B. - people are proceeding onto the road
@@ -6837,6 +6941,8 @@ You want to drive around the vehicles parked on the right side of the road. But 
 ![Question Image](images/1_2_06-006.png)
 
 [Video: videos/1_2_06-006.mp4](videos/1_2_06-006.mp4)
+
+*I continue driving,*
 
 **Options:**
 - A. - if it is clear that there is no oncoming traffic
@@ -6997,6 +7103,8 @@ If the road narrows or if there is an obstacle on it so that a lane ends, zipper
 **Licenses:** Basic material
 
 **A lane terminates on a road with several lanes heading in the same direction. What should you do when driving on the through-lane?**
+
+*I have to*
 
 **Options:**
 - A. - allow traffic on the terminating lane to merge in accordance with the alternate merging procedure
@@ -7221,6 +7329,8 @@ Always turn in front of each other. If the traffic situation or the design of th
 
 **Two vehicles approach one another at an intersection. Both vehicles want to turn left. What must both drivers do in the normal case?**
 
+*They must*
+
 **Options:**
 - A. - turn in front of one another
 - B. - turn behind one another
@@ -7386,6 +7496,8 @@ Only the yellow car merged into the lane correctly. He passed right, as it says 
 **After turning left, you want to turn immediately right. How should you position your vehicle?**
 
 ![Question Image](images/1_2_09-104-B.png)
+
+*Like*
 
 **Options:**
 - A. - the red car
@@ -7575,6 +7687,8 @@ If you want to turn into a T-junction or a property, you have to indicate. The s
 
 [Video: videos/1_2_09-119.mp4](videos/1_2_09-119.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - cyclist
 - B. - green vehicle
@@ -7740,6 +7854,8 @@ You are on a priority road and therefore you're allowed to drive before the whit
 
 [Video: videos/1_2_09-126.mp4](videos/1_2_09-126.mp4)
 
+*I may*
+
 **Options:**
 - A. - not overtake the moped before the rail crossing
 - B. - overtake the moped, while allowing sufficient space to the side
@@ -7815,6 +7931,8 @@ If you want to turn, you must give priority to road users traveling straight ahe
 ![Question Image](images/1_2_09-129.png)
 
 [Video: videos/1_2_09-129.mp4](videos/1_2_09-129.mp4)
+
+*I have to*
 
 **Options:**
 - A. - continue to brake
@@ -7962,6 +8080,8 @@ The motorbike behind you has already changed to the left lane and will overtake 
 ![Question Image](images/1_2_09-135-M.png)
 
 [Video: videos/1_2_09-135-M.mp4](videos/1_2_09-135-M.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - [yellow] car
@@ -8115,6 +8235,8 @@ When turning, you must give priority to longitudinal traffic, for this reason yo
 
 [Video: videos/1_2_09-203-M.mp4](videos/1_2_09-203-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - [red] car
 - B. - [yellow] truck
@@ -8189,6 +8311,8 @@ A motorbike is driving behind a red car; due to your change of direction, you mu
 ![Question Image](images/1_2_09-206-M.png)
 
 [Video: videos/1_2_09-206-M.mp4](videos/1_2_09-206-M.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - cyclist
@@ -8282,6 +8406,8 @@ Anyone who wants to go from the edge of the lane into the moving traffic must ma
 **Licenses:** Basic material, GM classes
 
 **You want to leave a traffic-calming zone and begin driving along a road. What should you do?**
+
+*I have to*
 
 **Options:**
 - A. - allow pedestrians on the footpath to walk past
@@ -8654,6 +8780,8 @@ In the following cases, you must not enter a crossroad, even though the traffic 
 
 **In what instances may you not enter a junction, even though you have right of way?**
 
+*If I*
+
 **Options:**
 - A. - would have to wait in the junction because the traffic in my direction is backing up
 - B. - would impede a vehicle with flashing blue lights and siren
@@ -8680,6 +8808,8 @@ If the traffic slows down, you may enter a crossroad with a green traffic light 
 
 [Video: videos/1_2_11-110-M.mp4](videos/1_2_11-110-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - cyclist
 - B. - [green] vehicle
@@ -8704,6 +8834,8 @@ You don't have to slow down because of pedestrians. He is far enough away from t
 ![Question Image](images/1_2_11-111.png)
 
 [Video: videos/1_2_11-111.mp4](videos/1_2_11-111.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - refuse truck
@@ -8730,6 +8862,8 @@ A garbage truck comes towards the blue truck and forces him to stop. Since the g
 ![Question Image](images/1_2_11-112.png)
 
 [Video: videos/1_2_11-112.mp4](videos/1_2_11-112.mp4)
+
+*I stop*
 
 **Options:**
 - A. - at the stop line
@@ -9315,6 +9449,8 @@ On pedestrian crossings and five meters before, waiting is prohibited. The aim o
 
 ![Question Image](images/1_2_12-128-M.png)
 
+*In my direction of travel*
+
 **Options:**
 - A. - on the left and right-hand hard shoulders
 - B. - on the left-hand hard shoulder only
@@ -9431,6 +9567,8 @@ To avoid obstructing visibility, you are not allowed to park 8 meters in front o
 **Licenses:** Basic material, GM classes
 
 **What must you reckon with when you see a hazard warning light flash?**
+
+*With*
 
 **Options:**
 - A. - a school bus with children alighting
@@ -9973,6 +10111,8 @@ In the event of a red light, the car driver must stop in any case. In order not 
 
 ![Question Image](images/1_2_19-111.png)
 
+*I have to*
+
 **Options:**
 - A. - stop in front of the level crossing
 - B. - drive on past to the left of the flagman
@@ -10016,6 +10156,8 @@ A diagonal cross with a red flashing light in the form of an arrow to the right 
 **What does this traffic sign combination indicate?**
 
 ![Question Image](images/1_2_19-113.png)
+
+*A rail crossing*
 
 **Options:**
 - A. - which I may approach at a maximum speed of 10 km/h
@@ -10133,6 +10275,8 @@ Even when the barriers are open, you must always approach level crossings with c
 ![Question Image](images/1_2_19-118-M.png)
 
 [Video: videos/1_2_19-118-M.mp4](videos/1_2_19-118-M.mp4)
+
+*I must*
 
 **Options:**
 - A. - stop before the cross
@@ -10292,6 +10436,8 @@ You have to slow down and stay behind the bus first. As long as the bus is drivi
 **Licenses:** Basic material, GM classes
 
 **You would like to drive past a local transport bus, which has come to a stop at a bus stop. What must you be aware of?**
+
+*I have to*
 
 **Options:**
 - A. - drive past maintaining sufficient space to the side
@@ -10605,6 +10751,8 @@ The entire vehicle design, the drivability and the center of gravity of a car ar
 
 **What is the significance of orange warning plates on a vehicle?**
 
+*It is transporting*
+
 **Options:**
 - A. - dangerous goods
 - B. - cattle
@@ -10625,6 +10773,8 @@ An orange warning sign indicates vehicles that are loaded with dangerous goods a
 **Licenses:** Basic material
 
 **What must you be aware of if you want to transport a load?**
+
+*The load*
 
 **Options:**
 - A. - may not interfere with me
@@ -10830,6 +10980,8 @@ You may only use a vehicle on public roads if it is roadworthy and if there is l
 
 **What applies immediately before and on zebra crossings?**
 
+*You may not*
+
 **Options:**
 - A. - overtake
 - B. - stop
@@ -10879,6 +11031,8 @@ At a pedestrian crossing you have to allow the pedestrians to cross the road. Th
 **What is correct in this situation?**
 
 ![Question Image](images/1_2_26-008-M.png)
+
+*Here I may*
 
 **Options:**
 - A. - not overtake [the cyclist]
@@ -11241,6 +11395,8 @@ After leaving the personal data on the damaged vehicle, you must inform a nearby
 
 [Video: videos/1_2_34-004.mp4](videos/1_2_34-004.mp4)
 
+*I stop, switch off the engine and*
+
 **Options:**
 - A. - leave the ignition key or transponder behind when leaving the vehicle
 - B. - exit the tunnel via the emergency exit
@@ -11307,6 +11463,8 @@ In the event of a traffic accident, all parties involved must show the following
 
 **You are the first to arrive at the scene of the accident where there are injured people. You secure the scene of the accident and have gained an overview of the situation. What else do you have to do?**
 
+*I have to*
+
 **Options:**
 - A. - deliver first aid to the injured
 - B. - notify the emergency services
@@ -11351,6 +11509,8 @@ You should exchange the most important information with the other party involved
 **Licenses:** Basic material, GM classes
 
 **Your vehicle has damaged someone else’s parked vehicle. Despite waiting a reasonable period of time, the owner of the damaged car fails to appear. What is the right course of action now?**
+
+*I have to*
 
 **Options:**
 - A. - leave my name and address at the scene of the accident
@@ -11505,6 +11665,8 @@ In the event of an accident in a tunnel, the driver is obliged to immediately us
 
 **You are involved in a traffic accident. What are you obliged to do?**
 
+*I have to*
+
 **Options:**
 - A. - move promptly to the side of the roadway if damage is minor
 - B. - inform the other persons involved that I was also involved in the accident
@@ -11551,6 +11713,8 @@ Switching on the hazard light is the first measure, but insufficient to protect 
 
 **How can you tell the shortest way to the next emergency telephone on federal motorways?**
 
+*By the*
+
 **Options:**
 - A. - black arrows on the delineators
 - B. - direction markings on the guardrails
@@ -11571,6 +11735,8 @@ You can recognize the shortest route to the nearest emergency call post using th
 **Licenses:** Basic material
 
 **What are you obliged to do, if you are involved in a road traffic accident?**
+
+*I have to*
 
 **Options:**
 - A. - stop and determine the consequences of the accident
@@ -11795,6 +11961,8 @@ Policemen are allowed to stop car drivers to carry out traffic checks and to che
 
 **You are overtaken by a police vehicle, which pulls in immediately in front of you. The words "BITTE FOLGEN" (PLEASE FOLLOW) appear illuminated in red on the roof. What should you do?**
 
+*I have to*
+
 **Options:**
 - A. - follow the police vehicle
 - B. - stop if the police vehicle stops
@@ -11907,6 +12075,8 @@ The traffic is regulated by the police so that the red car is allowed to drive f
 **What is the right thing to do in this situation?**
 
 ![Question Image](images/1_2_36-016-M.png)
+
+*I must*
 
 **Options:**
 - A. - wait before the junction
@@ -12285,6 +12455,8 @@ If there is a green arrow sign at a traffic light, you are allowed to cross a re
 
 ![Question Image](images/1_2_37-021.png)
 
+*At this junction*
+
 **Options:**
 - A. - cyclists are permitted to turn right, even when the light is showing red
 - B. - motor vehicles are permitted to turn right, even when the light is showing red
@@ -12380,6 +12552,8 @@ Due to the solid line, you must not change the lane here. Follow only the arrows
 ![Question Image](images/1_2_37-104.png)
 
 [Video: videos/1_2_37-104.mp4](videos/1_2_37-104.mp4)
+
+*I drive*
 
 **Options:**
 - A. - off now
@@ -12756,6 +12930,8 @@ The traffic sign "Give way" suspends the left yields to right regulation. Thus, 
 
 ![Question Image](images/1_3_01-021-M.png)
 
+*I may*
+
 **Options:**
 - A. - only turn after the [motorcycle]
 - B. - turn before the [yellow car]
@@ -13040,6 +13216,8 @@ You are on the turning priority road and follow its course. Therefore, you must 
 
 ![Question Image](images/1_3_01-047-M.png)
 
+*I have to*
+
 **Options:**
 - A. - allow [the blue car] to pass through
 - B. - stop on the stop line
@@ -13203,6 +13381,8 @@ If you turn right into a priority road, you must give priority to all road users
 
 ![Question Image](images/1_3_01-055-M.png)
 
+*I move*
+
 **Options:**
 - A. - after the [blue truck]
 - B. - after the [yellow car]
@@ -13226,6 +13406,8 @@ Since the right of way at this intersection is not determined by appropriate sig
 **What is the right course of action?**
 
 ![Question Image](images/1_3_01-056-M.png)
+
+*I move*
 
 **Options:**
 - A. - before [the two cars]
@@ -13501,6 +13683,8 @@ At this spot, the right of way is not regulated by traffic signs. Therefore, at 
 **What is the right course of action?**
 
 ![Question Image](images/1_3_01-117-M.png)
+
+*I have to*
 
 **Options:**
 - A. - give way to [the cyclist]
@@ -14022,6 +14206,8 @@ This is a danger sign warning you of a pedestrian crossing. The pedestrian cross
 
 ![Question Image](images/1_4_40-011.png)
 
+*I have to*
+
 **Options:**
 - A. - drive up to the pedestrian crossing at a moderate speed
 - B. - be particularly attentive
@@ -14123,6 +14309,8 @@ The sign warns of danger ahead. Expect the dangerous area outside of built-up ar
 **What must you be prepared for when you pass these traffic signs?**
 
 ![Question Image](images/1_4_40-103.png)
+
+*That*
 
 **Options:**
 - A. - this road may be used for winter sports
@@ -14478,6 +14666,8 @@ The traffic sign shown is a one-lane distance beacon. The single red stripe mean
 **What does this traffic sign combination indicate?**
 
 ![Question Image](images/1_4_40-132.png)
+
+*A rail crossing*
 
 **Options:**
 - A. - at a distance of approximately 240 m
@@ -14905,6 +15095,8 @@ This sign indicates that the road is very dirty and that you must watch out for 
 **How should you act at a point of danger indicated by this sign?**
 
 ![Question Image](images/1_4_40-150.png)
+
+*I should*
 
 **Options:**
 - A. - avoid rapid acceleration
@@ -15386,6 +15578,8 @@ The sign "No parking. Waiting is allowed." allows you to stop in order to let pe
 
 ![Question Image](images/1_4_41-017.png)
 
+*I have to give way while also*
+
 **Options:**
 - A. - watching out for cyclists coming from the left and right
 - B. - watching out for electric scooter traffic coming from the left and right
@@ -15431,6 +15625,8 @@ Vehicular traffic other than cyclists is not allowed to use cycle lanes unless p
 
 **What is true in relation to yellow road markings?**
 
+*Yellow road markings*
+
 **Options:**
 - A. - are only applied temporarily (at construction sites for example)
 - B. - replace the validity of white road markings
@@ -15454,6 +15650,8 @@ Yellow lane markings are placed temporarily, e.g. to change the course of the la
 **What is true in this situation?**
 
 ![Question Image](images/1_4_41-020-M.png)
+
+*I may*
 
 **Options:**
 - A. - not drive on the restricted zone
@@ -15527,6 +15725,8 @@ The one-way street sign also applies to cyclists, but with this traffic sign com
 
 ![Question Image](images/1_4_41-023.png)
 
+*I may*
+
 **Options:**
 - A. - not stop before it
 - B. - not stop after it
@@ -15551,6 +15751,8 @@ The traffic sign indicates an absolute no-stopping zone in the area in front of 
 
 ![Question Image](images/1_4_41-024.png)
 
+*It indicates*
+
 **Options:**
 - A. - the start of an absolute no-stopping zone
 - B. - the end of an absolute no-stopping zone
@@ -15574,6 +15776,8 @@ The traffic sign signals the beginning of an absolute prohibition to stop from t
 
 ![Question Image](images/1_4_41-025.png)
 
+*In the area after this traffic sign, I*
+
 **Options:**
 - A. - may not stop
 - B. - may stop to quickly load my vehicle
@@ -15596,6 +15800,8 @@ The traffic sign indicates an absolute no-stopping zone in this area. You are no
 **What is the right thing in this situation?**
 
 ![Question Image](images/1_4_41-026-M.png)
+
+*I may pass through the narrow point*
 
 **Options:**
 - A. - after the oncoming [car] has done so
@@ -15644,6 +15850,8 @@ The absolute stopping ban only applies on working days. You are allowed to stop 
 
 ![Question Image](images/1_4_41-028-M.png)
 
+*I may cautiously*
+
 **Options:**
 - A. - cross the junction
 - B. - turn right
@@ -15667,6 +15875,8 @@ You do not necessarily have to stop at the traffic sign “Give way” and you c
 **What does this road sign indicate?**
 
 ![Question Image](images/1_4_41-029.png)
+
+*On this road, vehicles of any kind may*
 
 **Options:**
 - A. - not drive
@@ -16040,6 +16250,8 @@ The traffic sign "Do not enter" forbids car drivers to enter this road with vehi
 
 ![Question Image](images/1_4_41-124.png)
 
+*The start of a zone with*
+
 **Options:**
 - A. - a permitted maximum speed of 30 km/h
 - B. - an obligatory minimum speed of 30 km/h
@@ -16086,6 +16298,8 @@ In a traffic calming zone with shops, road users are often distracted by the dis
 **What does this traffic sign indicate?**
 
 ![Question Image](images/1_4_41-126.png)
+
+*The end of a zone with*
 
 **Options:**
 - A. - a permitted maximum speed of 30 km/h
@@ -16271,6 +16485,8 @@ This traffic sign cancels all road restrictions. For example, road restrictions 
 **What do these traffic signs indicate?**
 
 ![Question Image](images/1_4_41-134.png)
+
+*No stopping*
 
 **Options:**
 - A. - on the roadway and the hard shoulder
@@ -16481,6 +16697,8 @@ This traffic sign identifies a cycle path that cyclists must use but is prohibit
 **What does this traffic sign combination indicate?**
 
 ![Question Image](images/1_4_41-146.png)
+
+*100 m ahead is a traffic sign saying*
 
 **Options:**
 - A. - "Stop. Give way."
@@ -16693,6 +16911,8 @@ This traffic sign shows you a riding path. Here riders move with their horses. O
 
 ![Question Image](images/1_4_41-155.png)
 
+*I have to*
+
 **Options:**
 - A. - stop and give way
 - B. - stop only if there is a stop line
@@ -16716,6 +16936,8 @@ The sign "Stop! Yield to cross traffic" requires you to stop and thereby slow do
 
 ![Question Image](images/1_4_41-156.png)
 
+*I have to*
+
 **Options:**
 - A. - stop at the line of sight and give way
 - B. - not stop, because there is no stop line
@@ -16738,6 +16960,8 @@ At the traffic sign "Stop! Yield to cross traffic" you have to stop and give way
 **What do you have to do in this traffic situation?**
 
 ![Question Image](images/1_4_41-157.png)
+
+*I have to*
 
 **Options:**
 - A. - stop at the stop line and give way
@@ -16832,6 +17056,8 @@ This traffic sign prescribes from which side you have to circuit the obstacle. Y
 
 ![Question Image](images/1_4_41-161.png)
 
+*I may*
+
 **Options:**
 - A. - stop
 - B. - not obstruct passengers boarding or alighting
@@ -16903,6 +17129,8 @@ The traffic sign indicates a taxi stand. There is basically a stopping restricti
 
 ![Question Image](images/1_4_41-164.png)
 
+*The road signposted like this*
+
 **Options:**
 - A. - may be used by winter sports enthusiasts
 - B. - may not be used by traffic in winter
@@ -16925,6 +17153,8 @@ This sign means "Danger zone" and the additional sign stands for "Winter sports 
 **What do you have to be aware of in this traffic situation?**
 
 ![Question Image](images/1_4_41-165.png)
+
+*I may*
 
 **Options:**
 - A. - not cross the lane marking
@@ -16972,6 +17202,8 @@ The solid line in the middle between the two lanes prohibits crossing or crossin
 **You want to overtake. What is the right thing to do?**
 
 ![Question Image](images/1_4_41-167.png)
+
+*I may*
 
 **Options:**
 - A. - overtake
@@ -17089,6 +17321,8 @@ Cyclists, light electric vehicles and other authorized vehicles may not drive mo
 
 ![Question Image](images/1_4_41-172.png)
 
+*A maximum speed limit of 30 km/h, which*
+
 **Options:**
 - A. - applies between 10 pm and 6 am
 - B. - applies between 6 am and 10 pm
@@ -17111,6 +17345,8 @@ The additional sign limits the speed limit between 10 pm and 6 am.
 **What should you do when you see this road sign?**
 
 ![Question Image](images/1_4_41-173.png)
+
+*I must*
 
 **Options:**
 - A. - indicate left
@@ -17203,6 +17439,8 @@ On a road with such a traffic sign you are not allowed to exceed the maximum per
 
 ![Question Image](images/1_4_42-001.png)
 
+*Priority*
+
 **Options:**
 - A. - only at the next crossroads or junction
 - B. - at all crossroads and junctions on this road
@@ -17249,6 +17487,8 @@ The traffic sign indicates that the motorway starts here. This also gives effect
 
 ![Question Image](images/1_4_42-009-M.png)
 
+*The white markings*
+
 **Options:**
 - A. - highlight a duty to give-way due to the right-before-left rule
 - B. - indicate a traffic-calming zone
@@ -17273,6 +17513,8 @@ At intersections and junctions with “right before left” regulation, especial
 ![Question Image](images/1_4_42-010-M.png)
 
 [Video: videos/1_4_42-010-M.mp4](videos/1_4_42-010-M.mp4)
+
+*I have to*
 
 **Options:**
 - A. - approach the junction cautiously
@@ -17796,6 +18038,8 @@ Even a brightly lit tunnel cannot reach daylight conditions, so you need to driv
 
 ![Question Image](images/1_4_42-133.png)
 
+*The end of*
+
 **Options:**
 - A. - a traffic-calming zone
 - B. - a pedestrian zone
@@ -17888,6 +18132,8 @@ The priority road is turning due to the additional sign. It's a turning priority
 **What is the correct action on roads with these types of protective cycle lanes?**
 
 ![Question Image](images/1_4_42-137.png)
+
+*I may*
 
 **Options:**
 - A. - drive on the protective lanes when necessary, if there is no risk to cyclists
@@ -18057,6 +18303,8 @@ When you see this traffic sign, you approach a customs office. This means that y
 
 ![Question Image](images/1_4_42-144.png)
 
+*At this point*
+
 **Options:**
 - A. - a built-up area ends
 - B. - a built-up area starts
@@ -18079,6 +18327,8 @@ The village sign indicates the end of a closed village in the lower part. The up
 **What do you have to observe in a traffic situation like this one?**
 
 ![Question Image](images/1_4_42-145.png)
+
+*I may*
 
 **Options:**
 - A. - cross the centre line in order to pass by the obstruction
@@ -18127,6 +18377,8 @@ If you are driving a vehicle, you may only stop in an emergency stop and breakdo
 **You are driving on a road that has a protective lane for cyclists. How may you use the protective lane?**
 
 ![Question Image](images/1_4_42-147-M.png)
+
+*If there is no risk to cyclists, I may*
 
 **Options:**
 - A. - drive on the protective lane when necessary
@@ -18268,6 +18520,8 @@ In order to avoid unnecessary consumption of gasoline, the engine should be swit
 **Licenses:** Basic material, GM classes
 
 **Your vehicle loses oil. How much drinking water can be polluted by a single drop of oil?**
+
+*Up to*
 
 **Options:**
 - A. 600 litres
@@ -18440,6 +18694,8 @@ When waiting in front of closed gates it is recommended to switch off the engine
 
 **What measures help protect the environment?**
 
+*Using*
+
 **Options:**
 - A. - low-resistance tyres
 - B. - low viscosity engine oil
@@ -18461,6 +18717,8 @@ Turning the air conditioning off saves fuel as well. Low rolling resistance tire
 **Licenses:** Basic material, GM classes
 
 **What should you do to protect the environment?**
+
+*When*
 
 **Options:**
 - A. - a lot of smoke is coming from the exhaust, I should arrange for the motor vehicle to be checked
@@ -18506,6 +18764,8 @@ Regular vehicle maintenance helps to ensure road safety, low fuel consumption an
 **Licenses:** Basic material, GM classes
 
 **In which situations should you switch off the engine to save fuel and reduce environmental pollution?**
+
+*When*
 
 **Options:**
 - A. - it is foreseeable that I will have to wait longer in a traffic jam
@@ -18727,6 +18987,8 @@ Before buying a car, the driver can check which model consumes little fuel. In a
 
 **What can you do to help protect the environment?**
 
+*I should avoid*
+
 **Options:**
 - A. - driving short distances
 - B. - driving at flat-out speed
@@ -18793,6 +19055,8 @@ You should visit a workshop that checks the damage. Because the strong smoke is 
 
 **Why is it beneficial to use low viscosity engine oil?**
 
+*Because these oils*
+
 **Options:**
 - A. - generate less friction in the engine
 - B. - reduce fuel consumption
@@ -18815,6 +19079,8 @@ Low-friction oils are characterized by a better flow behavior. These are synthet
 
 **What should you do after starting the vehicle?**
 
+*I should*
+
 **Options:**
 - A. - drive off as promptly as possible
 - B. - drive at low engine speeds where possible
@@ -18836,6 +19102,8 @@ After starting the car, you should drive off directly in the low-speed range. Wa
 **Licenses:** Basic material
 
 **How can you save fuel?**
+
+*By*
 
 **Options:**
 - A. - removing any non-essential roof boxes etc
@@ -18924,6 +19192,8 @@ Longer waiting times before a closed level crossing as well as loading and unloa
 **Licenses:** Basic material
 
 **You are driving through city traffic in rush hour. What are the effects of stop-and-go driving?**
+
+*My vehicle*
 
 **Options:**
 - A. - consumes more fuel
@@ -19035,6 +19305,8 @@ The higher the engine speed, the louder the engine will be. Tyres have differenc
 **Licenses:** Basic material
 
 **What should you do to help protect the environment?**
+
+*I should*
 
 **Options:**
 - A. - have the motor vehicle inspected if the exhaust is emitting an excessive amount of smoke
@@ -19148,6 +19420,8 @@ At constant speed, less is consumed than when constantly decelerating and accele
 
 **What should you consider after starting your vehicle?**
 
+*I should*
+
 **Options:**
 - A. - drive off as promptly as possible
 - B. - drive at low engine speeds
@@ -19224,6 +19498,8 @@ The drum brake can run dry. For that you as the car driver brake cautiously. The
 **Licenses:** Basic material, GM classes
 
 **When will offences carrying two points be deleted from the Central Register of Road Traffic Offenders?**
+
+*At the earliest after*
 
 **Options:**
 - A. - 5 years
@@ -19460,6 +19736,8 @@ If the dipped headlights are not working, you will see poorly on the one hand an
 **Licenses:** B, T
 
 **You are driving on a narrow road. About 20 m ahead of you a child suddenly runs onto the roadway. When is a collision unavoidable despite emergency braking?**
+
+*At a speed of*
 
 **Options:**
 - A. 50 km/h
@@ -19846,6 +20124,8 @@ While overtaking a cyclist, the oncoming truck also partly gets on your lane. Br
 ![Question Image](images/2_1_03-029.png)
 
 [Video: videos/2_1_03-029.mp4](videos/2_1_03-029.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - green car
@@ -20290,6 +20570,8 @@ There are two lanes in your direction of travel. You drive on the right side of 
 
 ![Question Image](images/2_1_03-116-M.png)
 
+*I should*
+
 **Options:**
 - A. - greatly reduce my speed
 - B. - continue driving in my lane
@@ -20315,6 +20597,8 @@ In the event of lane damage before a turn, you should reduce your speed consider
 ![Question Image](images/2_1_03-117.png)
 
 [Video: videos/2_1_03-117.mp4](videos/2_1_03-117.mp4)
+
+*I may*
 
 **Options:**
 - A. - turn on the rear fog lights
@@ -20387,6 +20671,8 @@ The adaptive cruise control system (ASC) independently estimates the distance an
 **Licenses:** B, C, C1, D, D1, T
 
 **You are driving along a narrow avenue. What must you be aware of?**
+
+*I have to*
 
 **Options:**
 - A. - be able to stop within half of the distance visible to me
@@ -20557,6 +20843,8 @@ Hold the steering wheel tightly and brake. Dip the high beam, because it dazzles
 
 ![Question Image](images/2_1_04-005.png)
 
+*Due to the constant changing of light and shadow*
+
 **Options:**
 - A. - I have to drive with particular care
 - B. - I may be poorly visible to other road users
@@ -20644,6 +20932,8 @@ With high beam on, you can dazzle drivers in front of you and oncoming traffic, 
 
 **Driving at night-time on a rural road, you see persons on your side of the road. What do you do if you are dazzled by an oncoming vehicle?**
 
+*I reduce my speed and*
+
 **Options:**
 - A. - look towards the right-hand side of the road
 - B. - stop if necessary
@@ -20688,6 +20978,8 @@ On narrow avenues you are only allowed to drive at a speed that allows you to st
 **Licenses:** B, C, C1, CE, D, D1, L, T
 
 **What increases the risk of an accident?**
+
+*Driving*
 
 **Options:**
 - A. - with the sun low in the sky out front
@@ -20804,6 +21096,8 @@ Wide and clear roads without changing roadside development can lead to dangerous
 
 **You are approaching a narrow left-hand bend at high speed. Why must you reduce speed already before entering the bend?**
 
+*Because*
+
 **Options:**
 - A. - otherwise you will be thrown out of the bend to the right
 - B. - you will go into a skid if you do not brake until you are on the bend
@@ -20849,6 +21143,8 @@ In this situation, you should stay below the speed limit. Children or other pede
 **Licenses:** A, A1, A2, B, A80
 
 **You are approaching a sharp left-hand bend at high speed. Why is it necessary to reduce your speed before you have actually reached the bend?**
+
+*Because otherwise my vehicle*
 
 **Options:**
 - A. - could slide off to the right along the bend
@@ -21113,6 +21409,8 @@ The black car may not be overtaken on the right in this example. On freeways and
 
 ![Question Image](images/2_1_06-005-B.png)
 
+*No, because*
+
 **Options:**
 - A. - the distance you need to overtake would be too great
 - B. - the light-coloured car could pull out to overtake
@@ -21186,6 +21484,8 @@ As the vehicle behind you has already started the overtaking process, you should
 
 [Video: videos/2_1_06-008-M.mp4](videos/2_1_06-008-M.mp4)
 
+*I overtake*
+
 **Options:**
 - A. - only if I have a clear view over the necessary stretch of road
 - B. - only if there is no oncoming vehicle
@@ -21231,6 +21531,8 @@ In general, you must not overtake if the entire overtaking distance is not visib
 **Licenses:** AM, B
 
 **You are being overtaken and the oncoming traffic is getting dangerously close. Despite this the other vehicle continues with the overtaking manoeuvre. What should you do?**
+
+*I drive as far to the right-side as possible and*
 
 **Options:**
 - A. - reduce my speed
@@ -21484,6 +21786,8 @@ You should abort the overtaking maneuver because the tractor wants to turn left 
 
 [Video: videos/2_1_06-023-M.mp4](videos/2_1_06-023-M.mp4)
 
+*I*
+
 **Options:**
 - A. - do not overtake, because the tractor wants to pull out to the left
 - B. - overtake carefully, because the tractor is demanding I do so
@@ -21557,6 +21861,8 @@ As a vehicle is in your lane, you should slow down immediately and as far as pos
 
 [Video: videos/2_1_06-026-M.mp4](videos/2_1_06-026-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - motorbike
 - B. - layout of the road
@@ -21583,6 +21889,8 @@ Because of the motorcycle (oncoming traffic) and the course of the road and the 
 
 [Video: videos/2_1_06-027-M.mp4](videos/2_1_06-027-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - motorbike
 - B. - [red car]
@@ -21605,6 +21913,8 @@ At this moment, a motorcyclist passes the tractor. Wait until you can safely beg
 **Why are you not allowed to overtake here?**
 
 ![Question Image](images/2_1_06-028-M.png)
+
+*Because I*
 
 **Options:**
 - A. - do not have an adequate view of the road ahead
@@ -21779,6 +22089,8 @@ You are not allowed to overtake before the bend as your overtaking distance is t
 ![Question Image](images/2_1_06-103-M.png)
 
 [Video: videos/2_1_06-103-M.mp4](videos/2_1_06-103-M.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - [red] car
@@ -22009,6 +22321,8 @@ The white car wants to turn left and since you do not know whether it will stop 
 
 [Video: videos/2_1_07-009-M.mp4](videos/2_1_07-009-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - [green vehicle]
 - B. - motorbike
@@ -22187,6 +22501,8 @@ The yellow car comes towards you as a wrong-way driver on the highway. Drive to 
 
 [Video: videos/2_1_07-022-M.mp4](videos/2_1_07-022-M.mp4)
 
+*I have to*
+
 **Options:**
 - A. - reduce my speed further
 - B. - be ready to brake
@@ -22313,6 +22629,8 @@ The abrupt braking and steering manoeuvres of the car in front are dangerous. Pa
 **Licenses:** A, A1, A2, AM, B, A80
 
 **What must you be aware of when driving along narrow avenues?**
+
+*On narrow avenues*
 
 **Options:**
 - A. - it is frequently difficult for me to see into the road bends
@@ -22446,6 +22764,8 @@ According to the rule of thumb, the braking distance quadruples when the speed d
 
 **When leaving a built-up area, both you and the vehicle approximately 15 m ahead of you increase speed from 50 km/h to 100 km/h. How should you change the safety distance between you and the vehicle ahead?**
 
+*The safety distance should*
+
 **Options:**
 - A. - increase to at least 50 m
 - B. - remain the same
@@ -22545,6 +22865,8 @@ In this situation, you need to reduce the speed and allow the car driver to go b
 ![Question Image](images/2_1_07-114-M.png)
 
 [Video: videos/2_1_07-114-M.mp4](videos/2_1_07-114-M.mp4)
+
+*That the*
 
 **Options:**
 - A. - motorcyclist will slow down
@@ -22670,6 +22992,8 @@ If a collision with an animal is no longer avoidable, the direction of travel is
 ![Question Image](images/2_1_07-120-M.png)
 
 [Video: videos/2_1_07-120-M.mp4](videos/2_1_07-120-M.mp4)
+
+*I have to*
 
 **Options:**
 - A. - restore the safety distance by braking
@@ -22841,6 +23165,8 @@ Using the rear-view mirrors requires you to know the following: 1. Rear-view mir
 
 **You are driving into a right-hand bend. A motorcyclist approaches you at high speed. What risks should you take into account?**
 
+*The motorcyclist*
+
 **Options:**
 - A. - will intrude into my lane because of the heavily tilted position
 - B. - will cut the corner and intrude into my lane
@@ -22862,6 +23188,8 @@ As you enter a right-hand turn, the oncoming motorcyclist makes a left turn. His
 **Licenses:** AM, B, L, T
 
 **On a narrow road you want to overtake cyclists on an incline. What should you do?**
+
+*I have to*
 
 **Options:**
 - A. - maintain a large distance to the side
@@ -23309,6 +23637,8 @@ The white car on the left lane must not be overtaken on the right. To go behind 
 
 [Video: videos/2_1_08-024-M.mp4](videos/2_1_08-024-M.mp4)
 
+*I*
+
 **Options:**
 - A. - do not switch lanes, because [the red car] is already moving across
 - B. - move into the middle lane, because my overtaking manoeuvre is complete
@@ -23474,6 +23804,8 @@ As soon as you have entered the deceleration lane, you should brake. If you brak
 **Licenses:** A, A1, A2, B, A80
 
 **When driving on motorways, why should you maintain the recommended speed of 130 km/h?**
+
+*Because this*
 
 **Options:**
 - A. - can prevent accidents occurring
@@ -23644,6 +23976,8 @@ Timely breaks prevent overfatigue. Gymnastic exercises during the break pep up t
 
 **What is the potential risk when using driver assistance systems?**
 
+*The vehicle driver may*
+
 **Options:**
 - A. - have false expectations of the systems
 - B. - pay too little attention to the traffic around him
@@ -23688,6 +24022,8 @@ Using electronic devices while driving can cause you to miss traffic signs and w
 **Licenses:** A, A1, A2, AM, B, A80
 
 **What frequently causes younger drivers to have “disco accidents”?**
+
+*The drivers fail to notice that they*
 
 **Options:**
 - A. - are over-tired
@@ -23780,6 +24116,8 @@ Telephoning while driving is only allowed via a hands-free system. Even then it 
 
 **When should you interrupt your journey?**
 
+*When I*
+
 **Options:**
 - A. - want to pick an item that has fallen down in my vehicle
 - B. - notice that the concentration is decreasing
@@ -23848,6 +24186,8 @@ A good driver adheres to the traffic regulations and is characterized by a coope
 
 **Travelling on a main road after a lengthy period of time of following behind, you are finally able to overtake a very slow-moving car. What should you do?**
 
+*After overtaking*
+
 **Options:**
 - A. - I pull back in after an adequate distance in order not to impede the other driver
 - B. - I brake briefly in order to call the attention of the other driver to his slow speed
@@ -23913,6 +24253,8 @@ Getting into the car angrily can negatively affect your driving style. If you ar
 
 **You have just avoided a road traffic accident by performing an emergency braking manoeuvre. Your hands and knees are shaking. You are still far from your destination. What should you do?**
 
+*I carefully drive*
+
 **Options:**
 - A. - to the next stopping place, in order to calm myself down
 - B. - to my destination, so that I can recover my composure
@@ -23954,6 +24296,8 @@ After a long day at work, you are usually not fully productive and get tired fas
 **Licenses:** A, A1, A2, AM, B, C, C1, D, D1, L, Mofa, T, A80
 
 **How can you recognise a good driver?**
+
+*A good driver*
 
 **Options:**
 - A. - exhibits a calm and relaxed driving style
@@ -24025,6 +24369,8 @@ A defensive driving style can prevent accidents.
 **Licenses:** A, A1, A2, B, A80
 
 **Why can driving under pressure of time be dangerous?**
+
+*Because, when driving under pressure of time*
 
 **Options:**
 - A. - risks are frequently underestimated
@@ -24226,6 +24572,8 @@ You should definitely wait for a safe situation to overtake. Harassing someone b
 
 **What can frequently lead to road traffic accidents during night-time recreational drives at the weekend?**
 
+*Young persons who drive a car frequently have*
+
 **Options:**
 - A. - little experience driving after dark
 - B. - little experience with fully occupied vehicles
@@ -24247,6 +24595,8 @@ Too little driving experience during the dark and a lack of knowledge about driv
 **Licenses:** A, A1, A2, B, A80
 
 **You are under time pressure. What must you ensure?**
+
+*I restrain the desire*
 
 **Options:**
 - A. - to exceed the speed
@@ -24401,6 +24751,8 @@ The only thing you can do is to keep calm! Stay calm and do not try to score off
 **Licenses:** B
 
 **Five young friends are driving in a car to a recreational event. The mood is exuberant. To what risks can this give rise?**
+
+*The driver will*
 
 **Options:**
 - A. - be distracted from events on the road
@@ -24560,6 +24912,8 @@ Brief microsleep often causes devastating accidents. If you have to yawn frequen
 **Licenses:** B
 
 **Your passenger wants to discuss something with you during the journey. What should you do?**
+
+*I concentrate on*
 
 **Options:**
 - A. - my driving
@@ -24930,6 +25284,8 @@ If a lorry with a maximum mass of 3.0 tonnes is driven by a trailer, it may be d
 
 **You are driving on a good quality road in good visibility conditions. Within what distance must you be able to stop?**
 
+*Within*
+
 **Options:**
 - A. - the stretch of road visible to me
 - B. - half of the stretch of road visible to me
@@ -24950,6 +25306,8 @@ With good visibility on a developed road, you must be able to stop within the as
 **Licenses:** A, A1, A2, AM, B, T, A80
 
 **You are driving in darkness on a well-constructed main road, using your dipped headlights. Within what distance must you be able to stop?**
+
+*Within the range of the*
 
 **Options:**
 - A. - dipped headlights
@@ -25144,6 +25502,8 @@ The maximum permissible speed on federal roads is 80 km/h. You are only allowed 
 
 **You are driving with dipped headlights on a main road. Within what distance must you be able to stop?**
 
+*Within the range of the*
+
 **Options:**
 - A. - dipped headlights
 - B. - main beam lights
@@ -25164,6 +25524,8 @@ You are only allowed to drive so fast that you can stop within the assessable tr
 **Licenses:** A, A1, A2, B, A80
 
 **What vehicles are subject to the recommended speed on motorways?**
+
+*All*
 
 **Options:**
 - A. - cars
@@ -25356,6 +25718,8 @@ StVO § 4 Abs.2: "Motor vehicles subject to a special speed restriction and vehi
 
 ![Question Image](images/2_2_04-105-M.png)
 
+*The distance*
+
 **Options:**
 - A. - is appropriate because the overtaking vehicle can pull back into lane in front of me
 - B. - to the overtaking vehicle must be re-established once it has pulled back into lane
@@ -25377,6 +25741,8 @@ As a rule, the distance to the vehicle in front must be large enough for the ove
 **Licenses:** B
 
 **You are driving a heavily loaded car. Why should you maintain a greater safety distance to the vehicle ahead?**
+
+*Because*
 
 **Options:**
 - A. - the braking distance may be extended
@@ -25519,6 +25885,8 @@ You may drive on the lane of the oncoming traffic if you intend to overtake. To 
 
 [Video: videos/2_2_05-012.mp4](videos/2_2_05-012.mp4)
 
+*That the*
+
 **Options:**
 - A. - blue car begins overtaking
 - B. - overtaking manoeuvre of the green truck takes longer to complete
@@ -25545,6 +25913,8 @@ You may have to be prepared for the fact that you cannot overtake now because th
 
 [Video: videos/2_2_05-013.mp4](videos/2_2_05-013.mp4)
 
+*To the*
+
 **Options:**
 - A. - cyclist
 - B. - red car
@@ -25569,6 +25939,8 @@ In this situation, as a car driver you have to pay attention to the cyclist who 
 ![Question Image](images/2_2_05-014-M.png)
 
 [Video: videos/2_2_05-014-M.mp4](videos/2_2_05-014-M.mp4)
+
+*Because of the*
 
 **Options:**
 - A. - motorbike
@@ -25619,6 +25991,8 @@ You must wait with overtaking until the driver driving in front of you has finis
 ![Question Image](images/2_2_05-017.png)
 
 [Video: videos/2_2_05-017.mp4](videos/2_2_05-017.mp4)
+
+*I*
 
 **Options:**
 - A. - do not overtake the tram
@@ -25693,6 +26067,8 @@ The bus has turned on the warning lights and is still driving to the bus stop. I
 
 [Video: videos/2_2_05-020-M.mp4](videos/2_2_05-020-M.mp4)
 
+*I have to*
+
 **Options:**
 - A. - considerably increase my speed
 - B. - use my indicator to signal my intention to overtake
@@ -25746,6 +26122,8 @@ The tractor seems to want to turn onto the dirt track on the right. Stay behind 
 ![Question Image](images/2_2_05-102-M.png)
 
 [Video: videos/2_2_05-102-M.mp4](videos/2_2_05-102-M.mp4)
+
+*I*
 
 **Options:**
 - A. - overtake at a substantially higher speed
@@ -25872,6 +26250,8 @@ In Germany, you must drive on the right. As there is no vehicle in front of you 
 
 [Video: videos/2_2_07-005.mp4](videos/2_2_07-005.mp4)
 
+*Due to a change of lane performed by the*
+
 **Options:**
 - A. - yellow truck
 - B. - green truck
@@ -25972,6 +26352,8 @@ You drive on the middle lane and in this situation you have to stay on the lane 
 
 [Video: videos/2_2_07-009.mp4](videos/2_2_07-009.mp4)
 
+*That the*
+
 **Options:**
 - A. - grey car will move into the middle lane
 - B. - yellow truck will pull out in front of me to overtake
@@ -26042,6 +26424,8 @@ The zipper merge is to be used when a lane cannot be used any further. The excep
 
 ![Question Image](images/2_2_07-012-M.png)
 
+*The hard shoulder*
+
 **Options:**
 - A. - must be used like a right-hand lane
 - B. - may only be used in a breakdown situation
@@ -26064,6 +26448,8 @@ The traffic sign indicates that the hard shoulder is to be used like the right-h
 **What is true in this situation about using the hard shoulder?**
 
 ![Question Image](images/2_2_07-013-M.png)
+
+*The hard shoulder*
 
 **Options:**
 - A. – may only be used in the case of a breakdown
@@ -26141,6 +26527,8 @@ You may not turn your vehicle on freeways or motorways. Reverse driving is stric
 
 [Video: videos/2_2_09-002-M.mp4](videos/2_2_09-002-M.mp4)
 
+*Because of the*
+
 **Options:**
 - A. - motorbike
 - B. - car
@@ -26165,6 +26553,8 @@ As a left-turning driver, you generally have to give priority to oncoming traffi
 ![Question Image](images/2_2_09-003-M.png)
 
 [Video: videos/2_2_09-003-M.mp4](videos/2_2_09-003-M.mp4)
+
+*I make the turn*
 
 **Options:**
 - A. - once the [red] vehicle has overtaken me
@@ -26257,6 +26647,8 @@ If you want to turn left in a one-way street, you should keep as far to the left
 **Licenses:** B
 
 **What is the right course of action when reversing?**
+
+*I look behind me and*
 
 **Options:**
 - A. - ensure the road area is safe by additionally looking all around me
@@ -26431,6 +26823,8 @@ Parking a trailer with a maximum authorized mass of more than 2 t is permitted i
 
 **What must you remember when parking a trailer without a truck?**
 
+*The trailer*
+
 **Options:**
 - A. - may not be parked for more than 2 weeks on public roads
 - B. - may be parked for more than 2 weeks on specially designated parking spaces
@@ -26591,6 +26985,8 @@ Wherever traffic signs dictate, the car driver must use a parking disc. It is al
 **Licenses:** A, A1, A2, AM, B, A80
 
 **The time on a parking meter has not yet run out. What do you do?**
+
+*You may*
 
 **Options:**
 - A. - use the time left on the meter without inserting more money
@@ -26770,6 +27166,8 @@ As a car driver, you should make sure that children get on and off directly on t
 
 **What should you call the attention of your passengers to before exiting?**
 
+*That*
+
 **Options:**
 - A. - they should heed the traffic flowing on the left-side
 - B. - they should heed the pedestrians walking on the right-side
@@ -26819,6 +27217,8 @@ Anyone getting in or out of the car must behave in such a way as to avoid endang
 
 ![Question Image](images/2_2_14-108-M.png)
 
+*I observe the traffic approaching from the rear*
+
 **Options:**
 - A. - by looking in my left-hand exterior rear-view mirror before opening the door
 - B. - by glancing over my left shoulder before opening the door
@@ -26862,6 +27262,8 @@ You have to make sure that no unauthorised persons use your car. Therefore, rem
 **Licenses:** B
 
 **You want to let a child out of your car. What should you be aware of when doing so?**
+
+*The child should*
 
 **Options:**
 - A. - exit the car on the same side as the footpath
@@ -26930,6 +27332,8 @@ If possible, use a tow bar when towing a vehicle with a brake booster. Because a
 **Licenses:** B
 
 **A car with power steering has broken down with engine damage and must be towed away. What is correct?**
+
+*The steering of the broken down car*
 
 **Options:**
 - A. - is considerably heavier
@@ -27038,6 +27442,8 @@ When towing, the distance between the towing vehicle and the towed vehicle shall
 
 **Your car suffers a flat tyre on the motorway. What should you do?**
 
+*I have to*
+
 **Options:**
 - A. - turn on my hazard lights and park as far to the right as possible
 - B. - place the warning triangle at a distance of about 100 m
@@ -27060,6 +27466,8 @@ If your vehicle breaks down on a multi-lane road due to a flat tire in a place w
 
 **You car has a fault and can no longer be driven. What must you be aware of during towing?**
 
+*During towing*
+
 **Options:**
 - A. - the force required to operate the brake pedal is significantly greater if the engine has failed
 - B. - a towing bar should be used where possible
@@ -27081,6 +27489,8 @@ Keep in mind that without the engine working, the brake boosters of the engine b
 **Licenses:** B
 
 **You car has a fault and can no longer be driven. What must you be aware of during towing?**
+
+*During towing*
 
 **Options:**
 - A. - the hazard lights must be switched on on both vehicles
@@ -27197,6 +27607,8 @@ Outside built-up areas, you as a car driver may use the flashlight to signal you
 
 **When must you switch on the hazard lights on your vehicle?**
 
+*If my vehicle*
+
 **Options:**
 - A. - experiences a breakdown at a place where the view is obscured
 - B. - is being towed
@@ -27287,6 +27699,8 @@ The car driver must turn on the low beam on his own vehicle in order not to blin
 
 **The rear lighting systems of your car are covered. What has to be done?**
 
+*A luminaire rail system with all rear lighting systems*
+
 **Options:**
 - A. - must be attached in any case
 - B. - need only be attached for journeys at dusk or during the hours of darkness
@@ -27307,6 +27721,8 @@ You must always attach a light carrier with all the rear lights to your vehicle.
 **Licenses:** A, A1, A2, AM, B, L, T, A80
 
 **Depending on the motor vehicle, how can you tell if the main beam is switched on?**
+
+*From the*
 
 **Options:**
 - A. - position of the control switch
@@ -27351,6 +27767,8 @@ In Germany it is compulsory to switch on the dipped headlights in the dark. When
 
 **How can you tell that your main beam lights are switched on?**
 
+*By the*
+
 **Options:**
 - A. - blue indicator lamp
 - B. - green indicator lamp
@@ -27371,6 +27789,8 @@ The blue control light indicates that the high beam is switched on.
 **Licenses:** B
 
 **When are you allowed to use fog headlamps also during the day?**
+
+*When visibility is considerably reduced*
 
 **Options:**
 - A. - by fog or falling snow
@@ -27500,6 +27920,8 @@ With marker lights alone, you are not allowed to ride as a car driver under any 
 
 **When must you use dipped headlights also during the day?**
 
+*When visibility is considerably reduced*
+
 **Options:**
 - A. - by fog or falling snow
 - B. - by rain
@@ -27587,6 +28009,8 @@ If the headlights are set incorrectly, the lights may not turn off completely.
 **Licenses:** B
 
 **What is the function of your vehicle’s high-beam assist during hours of darkness?**
+
+*The high-beam assist*
 
 **Options:**
 - A. - dims the high beam in good time when there is oncoming traffic
@@ -27874,6 +28298,8 @@ On an acceleration lane it is allowed to drive faster on the right than on the c
 
 [Video: videos/2_2_18-013.mp4](videos/2_2_18-013.mp4)
 
+*I continue driving on my lane*
+
 **Options:**
 - A. - as far to the right as possible
 - B. - as far to the left as possible
@@ -27921,6 +28347,8 @@ They want to leave the freeway. You can see that traffic is stalling in your int
 **What must you do when a traffic jam forms on this road?**
 
 ![Question Image](images/2_2_18-015-M.png)
+
+*Remaining within my lane, I*
 
 **Options:**
 - A. - drive as far to the left as possible
@@ -28017,6 +28445,8 @@ You flash and leave the freeway at the exit. The route to the turn of the exit i
 **Licenses:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
 
 **What must you do if you find yourself in a traffic jam on motorways and on highways with two lanes travelling in the same direction?**
+
+*I have to*
 
 **Options:**
 - A. - drive as far to the right as possible in the right-hand lane
@@ -28122,6 +28552,8 @@ Reduce your speed and allow the blue car to join the motorway while keeping a sa
 
 [Video: videos/2_2_18-024-M.mp4](videos/2_2_18-024-M.mp4)
 
+*The lorry in front of me in my lane will*
+
 **Options:**
 - A. - brake
 - B. - stay in the middle lane
@@ -28212,6 +28644,8 @@ Continue until the next exit and leave the freeway there. Now you can drive back
 
 ![Question Image](images/2_2_18-104-M.png)
 
+*The assist*
+
 **Options:**
 - A. - warns of a possible collision with a vehicle in the middle lane
 - B. - performs a lane change independently
@@ -28258,6 +28692,8 @@ According to the StVO § 18 motorways and motor drivers:
 
 **Why should you have the traffic information switched on, when driving on the motorway?**
 
+*Because the traffic information*
+
 **Options:**
 - A. - gives warnings about motorists heading in the wrong direction
 - B. - provides reports about traffic jams
@@ -28282,6 +28718,8 @@ Drivers are not required to listen to traffic news, but traffic news are indispe
 **Licenses:** B
 
 **Why is it dangerous if passengers sitting in the rear do not wear their seatbelts?**
+
+*A crash*
 
 **Options:**
 - A. - could result in injuries even at low speeds
@@ -28501,6 +28939,8 @@ The front airbags protect the car driver and the co-driver in the front seat in 
 
 ![Question Image](images/2_2_21-113.png)
 
+*On a front passenger seat with this sign and operational air bag*
+
 **Options:**
 - A. - you are not allowed to install a child seat opposite to the direction in which the vehicle is travelling
 - B. - you may only install a child seat facing the direction in which the vehicle is travelling
@@ -28629,6 +29069,8 @@ It is forbidden to carry persons on the load platform or in the shipping space o
 
 **How can you prevent a child from opening a door while the vehicle is moving?**
 
+*I activate*
+
 **Options:**
 - A. - the child safety locks on the rear doors
 - B. - the central locking system
@@ -28741,6 +29183,8 @@ In order to ensure the maximum protective effect of the seat belt, it must be re
 
 **What should you check before starting your journey?**
 
+*I check if*
+
 **Options:**
 - A. - every passenger has put on their seatbelt
 - B. - I can ensure that I can properly observe other road traffic
@@ -28817,6 +29261,8 @@ Some points should be considered for the safe transportation of a wheelchair. Sp
 **Licenses:** B
 
 **What do white plates with a black "A" on a truck mean?**
+
+*The truck*
 
 **Options:**
 - A. - is transporting waste materials
@@ -29076,6 +29522,8 @@ Cargo may protrude above a height of 2.50 m forward up to 50 cm above the vehicl
 
 **What must you be aware of, if you want to transport the load?**
 
+*The load*
+
 **Options:**
 - A. - must be secured
 - B. - may not cause avoidable noise
@@ -29210,6 +29658,8 @@ The anti-slip mat prevents the load from sliding. The tensioning straps are for 
 
 **What should you remember when loading luggage into a car luggage compartment?**
 
+*I should*
+
 **Options:**
 - A. - stow the warning triangle in an easily accessible place
 - B. - place heavy luggage at the bottom
@@ -29251,6 +29701,8 @@ For distances up to 100 Kilometers, the load is allowed to overhang up to 3 mete
 
 **What should you anticipate when you transport a load on the roof of your car?**
 
+*The car may*
+
 **Options:**
 - A. - tilt more to the side when cornering
 - B. - respond more sensitively to sidewinds
@@ -29273,6 +29725,8 @@ The loading of the roof consumes significantly more fuel. The reason is that not
 **Licenses:** B
 
 **You are transporting furniture in a van. While taking a break you notice that a lashing strap is damaged. Under what condition may you continue driving?**
+
+*If I*
 
 **Options:**
 - A. - have replaced the lashing strap
@@ -29297,6 +29751,8 @@ According to the StVO, the following applies: "§ 22 (1) The charge, including d
 **Licenses:** B
 
 **What should you note regarding the trailer coupling, when transporting pedelecs on a rear-mounted carrier system?**
+
+*In view of the heavy weight of the pedelecs*
 
 **Options:**
 - A. - the rear-mounted carrier system must be suitably designed
@@ -29393,6 +29849,8 @@ For license numbers, it is important that they are placed in the required place.
 
 **What is required when your vehicle is no longer covered by motor liability insurance?**
 
+*The vehicle*
+
 **Options:**
 - A. - may no longer be used in road traffic
 - B. - must be de-registered at the registration centre
@@ -29458,6 +29916,8 @@ You must keep the cellphone ringing. Taking or holding the phone is generally pr
 
 **As the vehicle owner, what change must you report to the relevant licensing authority?**
 
+*A change to*
+
 **Options:**
 - A. - my home address
 - B. - my name
@@ -29479,6 +29939,8 @@ If you change your name or place of residence, you must notify the vehicle licen
 **Licenses:** A, A1, A2, B, L, T, A80
 
 **You are the new owner of a licensed vehicle. What do you have to do?**
+
+*I have to*
 
 **Options:**
 - A. - notify the licensing authority of the change in ownership
@@ -29680,6 +30142,8 @@ In order to protect your caravan from rolling away, you must place the wheel cho
 
 **Your vehicle is snowed under. What do you have to do before you drive off?**
 
+*I have to*
+
 **Options:**
 - A. - remove ice and snow from the windows
 - B. - remove ice and snow from the mirrors
@@ -29702,6 +30166,8 @@ Before you drive, you must remove the ice from your vehicle, so as not to endang
 **Licenses:** B, C, C1, CE, D, D1, L, T, C1E, D1E, DE
 
 **Your vehicle is snowed under. What do you have to do before you drive off?**
+
+*I have to*
 
 **Options:**
 - A. - remove ice and snow from the windows and mirrors
@@ -29770,6 +30236,8 @@ Despite the availability of a hands-free system, you are likely to become nervou
 
 **You want to use a smartphone mounted on your motor vehicle as a navigation device. What should you observe?**
 
+*I should*
+
 **Options:**
 - A. - enter the destination while the vehicle is stationary
 - B. - if possible, I should avoid operating the device while driving
@@ -29792,6 +30260,8 @@ To protect yourself, you should enter your destination in the stationary vehicle
 **Licenses:** B, C, C1, D, D1, L, T
 
 **You receive a telephone call while driving. What must you be aware of?**
+
+*I may use the telephone if*
 
 **Options:**
 - A. - the telephone in not held in my hand for this purpose
@@ -29841,6 +30311,8 @@ A clear view should be ensured on every journey. This includes not only ensuring
 
 **What is the main function of the headrest in a car?**
 
+*The head rest*
+
 **Options:**
 - A. - enhances safety for the occupants
 - B. - improves the seating position
@@ -29883,6 +30355,8 @@ By increasing the air circulation on the windscreen, you can prevent the windscr
 **Licenses:** B, C, C1, CE, D, D1, L, T
 
 **Your car is snowed in. What do you need to do before you start your journey?**
+
+*I must*
 
 **Options:**
 - A. - remove snow from number plate
@@ -29931,6 +30405,8 @@ Before you drive off, you must remove the snow from the entire vehicle as it cou
 
 **You want to take a trip in winter weather conditions. What do you need to bear in mind?**
 
+*Snow and ice on the roof of the vehicle can*
+
 **Options:**
 - A. - cause accidents when falling off
 - B. - damage other vehicles when falling off
@@ -29953,6 +30429,8 @@ Before you drive off, you must remove the snow from the entire vehicle, as it co
 **Licenses:** B
 
 **Who is prohibited from using a mobile phone without a hands-free unit when driving?**
+
+*Drivers of:*
 
 **Options:**
 - A. - cars
@@ -30116,6 +30594,8 @@ If you significantly pollute a road due to leaving an unpaved area, then you, th
 
 **What must you do to avoid endangering others by equipment or load which has fallen off your vehicle?**
 
+*Depending on the situation,*
+
 **Options:**
 - A. - remove the parts yourself
 - B. - secure the danger spot and immediately inform the road service or police
@@ -30240,6 +30720,8 @@ After a deer accident, you should switch on the hazard warning lights, put on a 
 
 **Why should you always carry the European accident report form with you on your journey?**
 
+*Because, in the event of an accident, the European accident report form*
+
 **Options:**
 - A. - makes it easier to document the accident with foreign-speaking parties involved in the accident
 - B. - enables the parties involved to independently document the accident
@@ -30261,6 +30743,8 @@ The European Accident Report should be carried at all times, because it makes it
 **Licenses:** B
 
 **How does an eCall system work in the event of a serious accident?**
+
+*The eCall system automatically relays*
 
 **Options:**
 - A. - the position of the motor vehicle
@@ -30398,6 +30882,8 @@ Since the traffic light has been green for a while, it can switch at any moment.
 
 ![Question Image](images/2_2_37-006.png)
 
+*I have to*
+
 **Options:**
 - A. - stop
 - B. - turn
@@ -30443,6 +30929,8 @@ If there are crossed red diagonal beams, drivers on the lane must neither drive 
 **What do these permanently illuminated signs mean?**
 
 ![Question Image](images/2_2_37-008.png)
+
+*Vehicles travelling in lane*
 
 **Options:**
 - A. - 1 may continue driving on it
@@ -30764,6 +31252,8 @@ If the symbol 't' for tons is in the traffic sign, it refers to the actual weigh
 
 ![Question Image](images/2_4_41-104.png)
 
+*Vehicles*
+
 **Options:**
 - A. - with an actual axle weight exceeding 2 t
 - B. - with a permissible axle weight exceeding 2 t
@@ -30809,6 +31299,8 @@ The traffic sign "Width Limit including load" indicates road constrictions and b
 **Which vehicles can cause serious accidents when this traffic sign is ignored?**
 
 ![Question Image](images/2_4_41-106.png)
+
+*Vehicles of the following dimensions, including load:*
 
 **Options:**
 - A. Length 8 m, width 2.5 m, height 4 m
@@ -31045,6 +31537,8 @@ This traffic sign is subject to regulations that apply to traffic within built-u
 
 ![Question Image](images/2_4_42-008-M.png)
 
+*I may*
+
 **Options:**
 - A. - choose whatever lane I wish for my direction of travel
 - B. - drive more quickly in the right-hand lane than vehicles travelling in the left-hand lane
@@ -31117,6 +31611,8 @@ This traffic sign signals to the vehicle driver that vehicles up to 2.8 t of per
 
 ![Question Image](images/2_4_42-103.png)
 
+*A*
+
 **Options:**
 - A. - hydrogen filling station
 - B. - natural gas fuel station
@@ -31140,6 +31636,8 @@ The square traffic sign with a blue border indicates that there is a refuel poss
 
 ![Question Image](images/2_4_42-104.png)
 
+*A*
+
 **Options:**
 - A. - natural gas fuel station
 - B. - hydrogen filling station
@@ -31162,6 +31660,8 @@ This traffic sign points out a natural gas filling station where drivers can ref
 **What does this traffic sign indicate?**
 
 ![Question Image](images/2_4_42-105.png)
+
+*A*
 
 **Options:**
 - A. - auto gas filling station
@@ -31231,6 +31731,8 @@ The traffic sign P + R on a blue background stands for "Park and Ride". It ident
 **What is correct in this situation?**
 
 ![Question Image](images/2_4_42-109-M.png)
+
+*I am*
 
 **Options:**
 - A. - allowed to drive on the advisory bike lane after I have ruled out any risk to cyclists by carefully observing the road traffic situation
@@ -31443,6 +31945,8 @@ Motor vehicle drivers are only allowed to drive their vehicles into an environme
 
 **What is caused by driving with winter tyres during the summer months?**
 
+*It increases*
+
 **Options:**
 - A. - the fuel consumption
 - B. - tyre wear
@@ -31510,6 +32014,8 @@ You should always wash your vehicle in a car wash. There, the wastewater is disp
 
 **What increases the fuel consumption of your vehicle considerably?**
 
+*The use of*
+
 **Options:**
 - A. - heated seats
 - B. - the air-conditioning
@@ -31553,6 +32059,8 @@ Be aware that fast, high-speed driving results in high fuel consumption and high
 **Licenses:** A, A1, A2, B, A80
 
 **Why is an environmentally considerate driving style also beneficial for road safety?**
+
+*Because environmentally considerate driving means*
 
 **Options:**
 - A. - driving in a far-sighted manner
@@ -31974,6 +32482,8 @@ Unnecessary acceleration leads to high fuel consumption. Drive in eco mode if av
 
 **What cars that are driven within designated environmental zones must display a particulate matter sticker?**
 
+*Cars with*
+
 **Options:**
 - A. - petrol engines
 - B. - diesel engines
@@ -32086,6 +32596,8 @@ If you only brake slightly, the electric motor brakes and the kinetic energy is 
 
 **What is the benefit of recuperation in an electric vehicle?**
 
+*Recuperation*
+
 **Options:**
 - A. - increases range
 - B. - conserves the service brake system
@@ -32108,6 +32620,8 @@ Recuperation means "recovery". Just as electrical energy was converted into kine
 **Licenses:** B
 
 **Your car is equipped with an automatic start-stop system. What is the environmental protection benefit from using this vehicle system?**
+
+*The automatic start-stop system reduces*
 
 **Options:**
 - A. - fuel consumption
@@ -32155,6 +32669,8 @@ You can also reduce fuel consumption by regularly charging the battery of your p
 
 **When planning your journeys, how can you make them environmentally-friendlier?**
 
+*By*
+
 **Options:**
 - A. - combining several destinations into one single trip
 - B. - forming car pools with other vehicle users
@@ -32177,6 +32693,8 @@ For the sake of the environment, motorists should refrain from all trips that ar
 **Licenses:** B
 
 **How do you drive down a descending gradient safely?**
+
+*I take my foot off the accelerator completely and*
 
 **Options:**
 - A. - select a gear in which I am not required to brake a great deal
@@ -32221,6 +32739,8 @@ All two- and three-wheeled motor vehicles and agricultural and forestry tractors
 
 **What manufacturer specifications will allow you to know if your motor vehicle is environmentally-friendly?**
 
+*From the details*
+
 **Options:**
 - A. - about the fuel consumption
 - B. - about the efficiency category
@@ -32243,6 +32763,8 @@ The emission class provides information about the emission of pollutants. The em
 **Licenses:** A, A1, A2, AM, B, A80
 
 **Why are short journeys performed with a cold engine especially damaging to the environment?**
+
+*Because driving with a cold engine means*
 
 **Options:**
 - A. - more fuel is consumed
@@ -32423,6 +32945,8 @@ If you use your vehicle on public roads despite the expired operating license, y
 
 **An inspection has been performed because of a technical modification made to your vehicle. What are you obliged to do?**
 
+*I have to*
+
 **Options:**
 - A. - carry the inspection report or confirmation in my vehicle, and have the registration in certificate Part I corrected if necessary
 - B. - forward the inspection report or confirmation to the vehicle manufacturer
@@ -32485,6 +33009,8 @@ If you lower a car you need this change on the chassis to be officially accepted
 **Licenses:** B
 
 **You are holding a driving permit class B. Your car has the following specifications: - empty mass 1900 kg - permissible total mass 2400 kg - permissible towed load 1500 kg Which trailer are you allowed to tow?**
+
+*A trailer with a permissible total mass of*
 
 **Options:**
 - A. 1000 kg
@@ -32655,6 +33181,8 @@ The information on how much weight a towing vehicle can tow can be found in the 
 
 **You want to couple a trailer to your car. Where will you find details about the maximum permissible vertical loading of your car?**
 
+*In the*
+
 **Options:**
 - A. - operating manual
 - B. - registration certificate Part I
@@ -32676,6 +33204,8 @@ Information about the permissible trailer load can be found in part 1 in the cer
 **Licenses:** B
 
 **You want to pull a trailer. What must you be aware of?**
+
+*The maximum permitted*
 
 **Options:**
 - A. - towable weight of the towing vehicle
@@ -32699,6 +33229,8 @@ The manufacturer specifies how high the maximum drawbar load, the payload and th
 **Licenses:** B
 
 **You are driving with a trailer on a road with potholes. Your combination vehicle begins to swing up. What must you do now?**
+
+*I have to*
 
 **Options:**
 - A. - reduce my speed to avoid skidding
@@ -32787,6 +33319,8 @@ The brake brake is only activated when the trailer on the towing vehicle. If you
 
 **What should you note when driving a car after coupling a trailer caravan to it?**
 
+*The trailer caravan means that*
+
 **Options:**
 - A. - the overtaking distance is extended
 - B. - the acceleration capacity decreases
@@ -32808,6 +33342,8 @@ When overtaking, your overtaking path is extended by the length of the residenti
 **Licenses:** B
 
 **You hold a Class B driving licence. What trailer are you allowed to tow?**
+
+*A trailer with a maximum authorised mass*
 
 **Options:**
 - A. - up to 750 kg
@@ -32881,6 +33417,8 @@ The bearing load is the mass that rests on the coupling device of the towing veh
 
 **When operating a vehicle, what must you observe regarding the vehicle height?**
 
+*I have to*
+
 **Options:**
 - A. - ascertain the actual height of the vehicle
 - B. - ascertain the actual height of the load protruding beyond the external bodywork of the vehicle
@@ -32944,6 +33482,8 @@ Without a load, your car can be up to 18.00 m long.
 
 **What applies to the operation of vehicles with regard to the height of the vehicle, including the height of the load?**
 
+*I must*
+
 **Options:**
 - A. - check the vehicle height in Part I of the registration certificate
 - B. - determine the actual height of loads that extend above the top of the vehicle
@@ -32968,6 +33508,8 @@ If the load extends beyond the outline of the vehicle, you will need to determin
 **When are you allowed to remain on the left-hand lane in this situation?**
 
 ![Question Image](images/2_6_06-213.png)
+
+*If my vehicle*
 
 **Options:**
 - A. - including the load actually has a maximum width of 2 m
@@ -33037,6 +33579,8 @@ When using a navigation system, you should be aware that even current content ca
 **Licenses:** B, C, C1, D, D1
 
 **What must you be aware of when route planning abroad?**
+
+*When abroad, there may be different*
 
 **Options:**
 - A. - applicable conditions for inner city road use (a city toll for example)
@@ -33153,6 +33697,8 @@ When checking tire pressure, you must also take into account the temperature and
 **Licenses:** A, A1, A2, B, T, A80
 
 **You drive round a bend once at 30 km/h and again at 60 km/h. How does the centrifugal force change?**
+
+*Centrifugal force at 60 km/h*
 
 **Options:**
 - A. - is four times as high
@@ -33660,6 +34206,8 @@ The breakaway cable must be hung on the coupling device of the towing vehicle. W
 
 **What must you bear in mind when loading a single-axle trailer?**
 
+*The permissible*
+
 **Options:**
 - A. - axle load
 - B. - load on the coupling
@@ -33726,6 +34274,8 @@ If you leave a trailer standing somewhere for a long time, the weather can cause
 **Licenses:** B, L, T
 
 **What must you remember when loading a trailer?**
+
+*The load*
 
 **Options:**
 - A. - must be securely packed
@@ -33813,6 +34363,8 @@ On wet roads, the antilocking system prevents the wheels from locking and shorte
 **Licenses:** B
 
 **What is the effect of the cornering characteristics of a combination vehicle (car towing a caravan) when taking a turn?**
+
+*The caravan*
 
 **Options:**
 - A. - can jut out
@@ -33926,6 +34478,8 @@ When charging pure electric vehicles, you must be aware that they cannot be rech
 
 **How is a purely electric vehicle different from a vehicle with a combustion engine?**
 
+*Purely electric vehicles*
+
 **Options:**
 - A. - have a lower engine noise
 - B. - do not have any direct exhaust emissions
@@ -33970,6 +34524,8 @@ With a pure electric vehicle, you are almost noiseless on the road and you can a
 
 **You are driving a motor vehicle fitted with anti-lock braking system (ABS). How do you achieve the shortest possible braking distance?**
 
+*I apply the brakes*
+
 **Options:**
 - A. - suddenly and with maximum force
 - B. - carefully and then increasingly harder
@@ -33990,6 +34546,8 @@ If you drive a car with an automatic anti-lock braking system, you achieve the s
 **Licenses:** B, C, C1, D, D1, C1E, D1E, DE
 
 **A lane assist system with corrective steer control can help you when driving. What should you be aware of?**
+
+*A lane assist system with corrective steer control can*
 
 **Options:**
 - A. - keep the vehicle in lane if the road markings are clear
@@ -34012,6 +34570,8 @@ A prerequisite for a perfect function of the lane departure warning system are g
 **Licenses:** B
 
 **You are driving at high speed into a bend. What could happen if you had to brake suddenly?**
+
+*My vehicle*
 
 **Options:**
 - A. - could lose its grip on the road
@@ -34077,6 +34637,8 @@ If you drift out of your lane, the lane departure warning system detects this by
 **Licenses:** B, C, D1
 
 **In what situation can the lane keep assist system with steering override help you?**
+
+*When driving*
 
 **Options:**
 - A. - on motorways
@@ -34193,6 +34755,8 @@ Braking too late or too timidly are often causes of traffic accidents. Brake ass
 
 **How can driver assistance systems help you?**
 
+*Driver assistance systems can*
+
 **Options:**
 - A. - warn me of danger
 - B. - help me perform driving tasks
@@ -34239,6 +34803,8 @@ If you give a front-wheel drive car too much gas in a bend, it can swerve over t
 
 **Under what conditions can an active lane change assist system perform a lane change?**
 
+*If the system*
+
 **Options:**
 - A. - has detected an adequately marked carriageway with multiple lanes
 - B. - has not detected any vehicles in the relevant safety zone
@@ -34260,6 +34826,8 @@ The Active Lane Change Assistant only performs a lane change when it cannot dete
 **Licenses:** B, C, C1, D1
 
 **Your motor vehicle is equipped with an active lane keep assist system. What information can be indicated by the status display of this system?**
+
+*The assist system*
 
 **Options:**
 - A. - is activated
@@ -34283,6 +34851,8 @@ The system must be able to display when it is switched on, switched off or has a
 **Licenses:** B, C, C1, D, D1
 
 **Your motor vehicle is equipped with a lane keep assist system. In what situation can this system help you?**
+
+*The system will warn me when*
 
 **Options:**
 - A. - I depart from my lane unintentionally
@@ -34394,6 +34964,8 @@ Countersteering and activating the indicator overrides the intervention of Lane 
 
 **In which situation is it purposeful to use an active lane change assist system?**
 
+*When overtaking on*
+
 **Options:**
 - A. - motorways
 - B. - motorway-like roads
@@ -34462,6 +35034,8 @@ The active parking assistant and the adaptive cruise control system do not count
 
 ![Question Image](images/2_7_01-161.png)
 
+*The van*
+
 **Options:**
 - A. - can roll over more easily when cornering
 - B. - requires special attention regarding vertical clearances
@@ -34484,6 +35058,8 @@ A van is much higher, longer and wider than a normal car. Therefore, you should 
 **Licenses:** B
 
 **How does the active park assist help you when parking?**
+
+*The active park assist*
 
 **Options:**
 - A. - detects sufficiently large parking spaces
@@ -34529,6 +35105,8 @@ A turning assistant can work incorrectly due to various circumstances. So it is 
 
 **What must you note when using the active park assist?**
 
+*The active park assist*
+
 **Options:**
 - A. - must be overridden if hazards exist
 - B. - means I no longer have to pay attention to other road traffic
@@ -34549,6 +35127,8 @@ After activating the active park assistant, the system supports you in finding a
 **Licenses:** B
 
 **You are driving an electric vehicle. When can recuperation inhibit the braking action?**
+
+*When driving*
 
 **Options:**
 - A. - with a fully charged battery
@@ -34571,6 +35151,8 @@ By recuperation, the engine of the electric vehicle works like a generator when 
 **Licenses:** B, C, C1, D, D1
 
 **Your vehicle is equipped with a hill-start assist. What benefit does this assist system provide?**
+
+*When starting on a hill, the assist system can*
 
 **Options:**
 - A. - prevent my vehicle from rolling backwards unintentionally
@@ -35555,6 +36137,8 @@ The brake control light warns of a defective brake system; if it lights up while
 
 **While driving, you notice that your car pulls heavily to the left when you brake. What is the right course of action?**
 
+*I should*
+
 **Options:**
 - A. - have my car inspected in a garage without delay
 - B. - only continue driving at low speed
@@ -35648,6 +36232,8 @@ Further driving would involve too much risk.
 
 **When must you arrange for your car to be inspected by a garage?**
 
+*When you detect defects*
+
 **Options:**
 - A. - to the chassis
 - B. - to the steering system
@@ -35713,6 +36299,8 @@ You should have your car checked by a workshop if the airbag indicator light doe
 **Licenses:** B
 
 **When accelerating, you notice that the steering wheel trembles. How should you do here?**
+
+*I check the*
 
 **Options:**
 - A. - front wheels for damage
@@ -35780,6 +36368,8 @@ If there are an oncoming vehicles, then this can be because you have switched on
 
 **The indicator lamp of your car’s Electronic Stability Program (ESC) is continuously illuminated. What might this indicate?**
 
+*The Electronic Stability Program (ESC)*
+
 **Options:**
 - A. - has been deactivated
 - B. - is defective
@@ -35828,6 +36418,8 @@ A seat with a defective seat belt may no longer be used. To do this, a defective
 
 **What may be the result of too little coolant in the engine?**
 
+*Too little coolant can*
+
 **Options:**
 - A. - lead to engine damage
 - B. - lead to overheating of the engine
@@ -35849,6 +36441,8 @@ Too little coolant can lead to engine damage and should always be checked by you
 **Licenses:** B, C, C1, D, D1
 
 **You are in a traffic jam, driving at walking speed. When is the least wear exerted on the clutch of your manual transmission vehicle?**
+
+*When I*
 
 **Options:**
 - A. - drive in a low gear without pressing the clutch if at all possible
@@ -35896,6 +36490,8 @@ Engine oil may only be used according to the specifications of the manufacturer.
 
 **What is the function of engine oil in a combustion engine?**
 
+*Engine oil boosts*
+
 **Options:**
 - A. - wear protection
 - B. - cooling
@@ -35918,6 +36514,8 @@ Engine oil has different effects on an internal combustion engine. It is used fo
 **Licenses:** B, C, C1, D, D1, L, T
 
 **How can you check the engine oil level?**
+
+*Depending on the motor vehicle, by checking the*
 
 **Options:**
 - A. - driver information system
@@ -35945,6 +36543,8 @@ Depending on the vehicle, the engine oil level can be checked in different ways.
 **What is the meaning of the date of manufacture "1217" specified on the tyre?**
 
 ![Question Image](images/2_7_05-001.png)
+
+*The tyre was*
 
 **Options:**
 - A. - manufactured in 12th calendar week of the year 2017
@@ -36080,6 +36680,8 @@ Secure the vehicle against rolling away unintentionally. Put the jack on. Loosen
 
 ![Question Image](images/2_7_05-103.png)
 
+*This tyre*
+
 **Options:**
 - A. - is suitable for wintry weather conditions
 - B. - also assists driving performance in snowy conditions
@@ -36102,6 +36704,8 @@ The symbol means that this tyre is suitable for winter weather conditions and su
 
 **To what must you pay particular attention when driving with winter tyres?**
 
+*I may*
+
 **Options:**
 - A. - not exceed the permissible maximum speed for these tyres
 - B. - not exceed 80 km/h
@@ -36122,6 +36726,8 @@ With winter tyres, you must ensure that you do not exceed the maximum permitted 
 **Licenses:** B
 
 **Your car is equipped with winter tyres. What is the meaning of the speed label "max. 190 km/h" on your dashboard?**
+
+*The maximum speed of 190 km/h*
 
 **Options:**
 - A. - may not be exceeded
@@ -36388,6 +36994,8 @@ An adaptive speed control system evaluates the position and the speed of the veh
 
 **What function is performed by an adaptive cruise control system on a motor vehicle?**
 
+*The system*
+
 **Options:**
 - A. - independently accelerates the vehicle to a previously configured speed
 - B. - brakes independently, when the vehicle ahead is moving slower
@@ -36410,6 +37018,8 @@ An adaptive cruise control system, also known as adaptive cruise control, determ
 
 **What benefits does the driver of a motor vehicle have by using a cruise control system?**
 
+*The cruise control*
+
 **Options:**
 - A. - maintains a constant pre-set speed on a level carriageway
 - B. - makes it easier for the driver to operate the vehicle
@@ -36431,6 +37041,8 @@ The cruise control maintains a steady vehicle speed on a level road and relieves
 **Licenses:** B, C, C1, CE, D, D1
 
 **In which situation is it helpful to use an adaptive cruise control system (ACC)?**
+
+*When driving on*
 
 **Options:**
 - A. - motorways
@@ -36475,6 +37087,8 @@ An active cruise control system is overridden by applying the brakes or accelera
 **Licenses:** B, C, C1, D, D1, A, A1, A2, A80
 
 **What is the purpose of an adaptive cruise control system (ACC) in motor vehicles?**
+
+*The system*
 
 **Options:**
 - A. - independently accelerates the vehicle until it reaches a previously set speed
@@ -36526,6 +37140,8 @@ You have set the speed of the AGR to 100 km/h. Because the vehicle in front is n
 
 **What is the function of your vehicle’s emergency brake assist?**
 
+*The emergency brake assist*
+
 **Options:**
 - A. - issues warnings about the immediate risk of a rear-end collision
 - B. - can reduce the risk of injury in the event of an unavoidable collision
@@ -36547,6 +37163,8 @@ An emergency brake assist is a safety system for motor vehicles that warns you o
 **Licenses:** B
 
 **You want to drive a vehicle with a trailer equipped with overrun braking. What do you have to check before beginning the journey?**
+
+*I check*
 
 **Options:**
 - A. - that the connecting device is locked
