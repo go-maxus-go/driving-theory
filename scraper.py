@@ -238,6 +238,16 @@ class DrivingTheoryScraper:
             question_title = soup.find('h2', class_='title')
             question_text = question_title.text.strip() if question_title else ""
             
+            # Extract optional answer prefix (shared lead-in before options, e.g. <p>The distance</p>)
+            answer_prefix = ""
+            question_container = soup.find('div', class_='questionContainer')
+            if question_container:
+                prefix_parts = [
+                    " ".join(p.get_text().split())
+                    for p in question_container.find_all('p', recursive=False)
+                ]
+                answer_prefix = " ".join(part for part in prefix_parts if part)
+            
             # Extract options
             options = []
             options_ul = soup.find('div', class_='options')
@@ -374,6 +384,7 @@ class DrivingTheoryScraper:
                 'points': points,
                 'licenses': licenses,
                 'question_text': question_text,
+                'answer_prefix': answer_prefix,
                 'options': options,
                 'correct_answers': correct_answers,
                 'comment': comment,
@@ -437,6 +448,7 @@ class DrivingTheoryScraper:
                 'points': item['points'],
                 'licenses': '; '.join(item.get('licenses', [])),
                 'question_text': item['question_text'],
+                'answer_prefix': item.get('answer_prefix', ''),
                 'options': '; '.join([f"{opt['letter']} {opt['text']}" for opt in item['options']]),
                 'correct_answers': '; '.join([f"{ans['letter']} {ans['text']}" for ans in item['correct_answers']]),
                 'comment': item['comment'],
@@ -484,6 +496,10 @@ class DrivingTheoryScraper:
                 if item.get('local_video_paths'):
                     for video_path in item.get('local_video_paths', []):
                         f.write(f"[Video: {video_path}]({video_path})\n\n")
+                
+                # Answer prefix (optional shared lead-in before options)
+                if item.get('answer_prefix'):
+                    f.write(f"*{item['answer_prefix']}*\n\n")
                 
                 # Options
                 f.write("**Options:**\n")
