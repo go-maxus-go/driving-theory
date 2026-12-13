@@ -82,6 +82,8 @@ Vorausschauend zu fahren ist wesentlich, wenn es um die Sicherheit im Straßenve
 
 **Sie sollen ein Ihnen unbekanntes Kraftfahrzeug fahren. Warum müssen Sie dabei zunächst besonders vorsichtig sein?**
 
+*Ich weiß möglicherweise zu wenig über die Besonderheiten*
+
 **Optionen:**
 - A. - in der Anordnung und der Funktion der Bedienelemente
 - B. - im Bremsverhalten
@@ -104,6 +106,8 @@ Jeder Fahrer ist an Fahrverhalten und Eigenschaften seines Kraftfahrzeugs gewöh
 **Klassen:** Grundstoff
 
 **Sie fahren innerorts hinter einem Fahrzeug mit ortsfremdem Kennzeichen. Was könnte geschehen?**
+
+*Der Vorausfahrende*
 
 **Optionen:**
 - A. - bremst unerwartet
@@ -423,6 +427,8 @@ Wenn plötzlich ein Kind über die Straße rennt, ohne auf den Verkehr zu achten
 
 **Womit ist zu rechnen, wenn Kinder an einer Ampel warten?**
 
+*Dass die Kinder*
+
 **Optionen:**
 - A. - schon losrennen, wenn die Ampel in meiner Fahrtrichtung von Grün auf Gelb umschaltet
 - B. - auch bei Rot loslaufen, weil es ihnen zu lange dauert
@@ -445,6 +451,8 @@ Aufgrund mangelnder Lebenserfahrung sowie unzureichender Ausbildung verhalten si
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Ein Radweg, auf dem eine Gruppe von Kindern fährt, endet. Womit muss gerechnet werden?**
+
+*Dass die Kinder*
 
 **Optionen:**
 - A. - bedenkenlos auf die Fahrbahn wechseln
@@ -492,6 +500,8 @@ Wenn Sie die ein- oder aussteigenden Fahrgäste nicht behindern oder gefährden,
 **Was müssen Sie in dieser Situation beachten?**
 
 ![Question Image](images/1_1_02-026-B.png)
+
+*Sie dürfen*
 
 **Optionen:**
 - A. - den Bus so lange nicht überholen, wie er noch fährt
@@ -655,6 +665,8 @@ Wo Busse oder Straßenbahnen an Haltestellen warten, müssen Sie stets davon aus
 
 ![Question Image](images/1_1_02-038-M.png)
 
+*[Der Junge] auf dem Fahrrad wird*
+
 **Optionen:**
 - A. - auf die Fahrbahn fahren
 - B. - auf dem Radweg weiterfahren
@@ -701,6 +713,8 @@ Reduzieren Sie die Geschwindigkeit und beobachten Sie die beiden Kinder sehr gen
 **Womit müssen Sie rechnen?**
 
 ![Question Image](images/1_1_02-040-M.png)
+
+*Die Radfahrerin vor mir wird*
 
 **Optionen:**
 - A. - nach links abbiegen
@@ -797,6 +811,8 @@ Höchstwahrscheinlich wird dem Ball hinterher ein Kind auf die Straße gerannt k
 **Welche Fahrzeuge dürfen hier nur mit Schrittgeschwindigkeit und unter Ausschluss jeglicher Gefährdung der Fahrgäste vorbeifahren?**
 
 ![Question Image](images/1_1_02-046-M.png)
+
+*Alle Fahrzeuge, die*
 
 **Optionen:**
 - A. - in gleicher Richtung fahren
@@ -917,6 +933,8 @@ Der Mann, trägt eine gelbe Armbinde und führt einen Blindenhund mit sich. Er i
 
 **Warum müssen Sie damit rechnen, dass Kinder sich im Straßenverkehr unvorhersehbar verhalten?**
 
+*Weil Kinder*
+
 **Optionen:**
 - A. - leicht ablenkbar sind
 - B. - die Verkehrssituation häufig nur unvollständig überblicken können
@@ -964,6 +982,8 @@ Hier können gefährliche Situationen entstehen. Der Hund könnte sich losreiße
 **Was müssen Sie in dieser Situation beachten?**
 
 ![Question Image](images/1_1_02-108-B.png)
+
+*Sie dürfen*
 
 **Optionen:**
 - A. - nur mit Schrittgeschwindigkeit vorbeifahren
@@ -1079,6 +1099,8 @@ Kinder, die auf dem Gehweg spielen, könnten unerwartet auf die Fahrbahn laufen.
 
 ![Question Image](images/1_1_02-114.png)
 
+*Der Hund*
+
 **Optionen:**
 - A. - läuft auf die Fahrbahn und zieht das Kind hinter sich her
 - B. - reißt sich los und das Kind läuft hinterher
@@ -1129,6 +1151,8 @@ Da der Bus an der Haltestelle steht und rechts blinkt, sollten Sie nur sehr vors
 
 ![Question Image](images/1_1_02-116.png)
 
+*Ein- oder aussteigende Fahrgäste*
+
 **Optionen:**
 - A. - dürfen nicht gefährdet werden
 - B. - dürfen nicht behindert werden
@@ -1154,6 +1178,8 @@ An einer haltenden Straßenbahn dürfen Sie vorsichtig mit Schrittgeschwindigkei
 ![Question Image](images/1_1_02-117.png)
 
 [Video: videos/1_1_02-117.mp4](videos/1_1_02-117.mp4)
+
+*Wegen*
 
 **Optionen:**
 - A. - des Kindes
@@ -1413,6 +1439,8 @@ Zebrastreifen haben eine Schutzfunktion für Fußgänger. Sie räumen ihnen Vorr
 
 **Ein Fußgänger mit einem weißen Stock möchte vor Ihnen die Fahrbahn überqueren. Wie müssen Sie sich verhalten?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - die Geschwindigkeit vermindern und nötigenfalls anhalten
 - B. - Warnzeichen geben
@@ -1533,6 +1561,8 @@ Erblicken Sie am Straßenrand eine Person, die eine gelbe Armbinde mit drei schw
 
 [Video: videos/1_1_02-134-M.mp4](videos/1_1_02-134-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Kindes
 - B. - Motorrads
@@ -1553,6 +1583,8 @@ Wenn ein Transporter vor einem Haus parkt und aus diesem Haus ein Kind herauslä
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Womit müssen Sie rechnen, wenn Fußgänger die Fahrbahn überqueren?**
+
+*Fußgänger können*
 
 **Optionen:**
 - A. - unachtsam sein
@@ -1605,6 +1637,8 @@ Du musst langsam und bremsbereit fahren, da Fahrgäste vor dem Bus die Fahrbahn 
 ![Question Image](images/1_1_02-137-M.png)
 
 [Video: videos/1_1_02-137-M.mp4](videos/1_1_02-137-M.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - Kindes
@@ -2136,6 +2170,8 @@ Rechts sehen Sie das Hinweisschild auf einen Parkplatz. Rechnen Sie mit Fußgän
 
 [Video: videos/1_1_03-118.mp4](videos/1_1_03-118.mp4)
 
+*Ich darf*
+
 **Optionen:**
 - A. - die Nebelschlussleuchte einschalten
 - B. - höchstens 50 km/h fahren
@@ -2618,6 +2654,8 @@ Du darfst nicht überholen, da die Radfahrerin abbiegen könnte und der Gegenver
 
 **Wann wird ein Überholender gefährdet?**
 
+*Wenn der Eingeholte*
+
 **Optionen:**
 - A. - plötzlich beschleunigt
 - B. - zum Überholen ausschert
@@ -2691,6 +2729,8 @@ Bevor Sie zum Überholen ansetzen, vergewissern Sie sich, dass Sie andere Verkeh
 **Klassen:** Grundstoff
 
 **Warum kann Überholen auch auf übersichtlichen und geraden Fahrbahnen gefährlich sein?**
+
+*Weil der*
 
 **Optionen:**
 - A. - Gegenverkehr schneller fährt als angenommen
@@ -2884,6 +2924,8 @@ Wenn Sie einen Radfahrer überholen möchten, müssen Sie hinsichtlich des Seite
 
 [Video: videos/1_1_06-127-M.mp4](videos/1_1_06-127-M.mp4)
 
+*Ich überhole den Radfahrer*
+
 **Optionen:**
 - A. - nach der Kurve
 - B. - vor Erreichen des [Lkws]
@@ -2904,6 +2946,8 @@ Der Fahrradfahrer wird den Lkw überholen und dafür ausscheren. Es ist zu gefä
 **Klassen:** Grundstoff
 
 **In welcher Situation ist das Überholen unzulässig?**
+
+*Wenn ich den*
 
 **Optionen:**
 - A. - Überholvorgang nicht vor dem Beginn eines Überholverbots beenden kann
@@ -2951,6 +2995,8 @@ Der Radfahrer direkt vor Ihnen möchte auf den Fußgängerweg, um den Bordstein 
 **Klassen:** Grundstoff
 
 **Weshalb kann Überholen auch auf übersichtlichen und geraden Fahrbahnen gefährlich sein?**
+
+*Weil ich*
 
 **Optionen:**
 - A. - die Entfernung eines entgegenkommenden Fahrzeugs als zu groß einschätze
@@ -3053,6 +3099,8 @@ Der Radfahrer schwenkt nach links und macht einen Schulterblick. Wahrscheinlich 
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Womit müssen Sie rechnen, wenn vor Ihnen ein Lastzug in eine enge Straße nach rechts abbiegen will?**
+
+*Er wird*
 
 **Optionen:**
 - A. - seine Geschwindigkeit stark vermindern
@@ -3167,6 +3215,8 @@ Wegen des Lkws können Sie den Verkehr hinter sich nur schwer einsehen. Er verde
 
 **Sie nähern sich einer Schule. Kinder verlassen das Schulgelände. Womit müssen Sie rechnen?**
 
+*Dass Kinder*
+
 **Optionen:**
 - A. - ausgelassen auf die Fahrbahn stürmen
 - B. - mit ihren Fahrrädern unvorsichtig auf die Fahrbahn fahren
@@ -3211,6 +3261,8 @@ Die Benutzung der Warnblinkanlage unterliegt strengen Regeln. Das Warnblinklicht
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Vor Ihnen will ein großer Mähdrescher nach rechts abbiegen. Was ist richtig?**
+
+*Der Mähdrescher*
 
 **Optionen:**
 - A. - wird beim Abbiegen weit nach links ausschwenken
@@ -3309,6 +3361,8 @@ Der Fahrer des aus der Ausfahrt kommenden Fahrzeugs kann den Querverkehr nicht e
 
 [Video: videos/1_1_07-016.mp4](videos/1_1_07-016.mp4)
 
+*Wegen*
+
 **Optionen:**
 - A. - des Fußgängers
 - B. - des Radfahrers
@@ -3334,6 +3388,8 @@ Wenn Sie rechts abbiegen möchten, müssen Sie Fahrzeugen und Fußgängern die I
 ![Question Image](images/1_1_07-017.png)
 
 [Video: videos/1_1_07-017.mp4](videos/1_1_07-017.mp4)
+
+*Der entgegenkommende Pkw wird jetzt*
 
 **Optionen:**
 - A. - ausscheren und die Straßenmitte überfahren
@@ -3454,6 +3510,8 @@ Da sich links von Ihnen im toten Winkel ein Pkw befindet und auf der anderen Sei
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Was sollten Sie bei Elektrofahrrädern (E-Bikes) im Straßenverkehr beachten?**
+
+*E-Bikes können*
 
 **Optionen:**
 - A. - in der Geschwindigkeit leicht unterschätzt werden
@@ -3596,6 +3654,8 @@ Im Bereich einer Baustelle müssen Sie vorsichtig fahren und die Geschwindigkeit
 
 ![Question Image](images/1_1_07-109-B.png)
 
+*Dass der*
+
 **Optionen:**
 - A. - Bremsweg länger wird
 - B. - Bus sofort anfährt
@@ -3617,6 +3677,8 @@ Aufgrund der Witterung und des Schneematsches müssen Sie hier mit glatter Fahrb
 **Klassen:** Grundstoff
 
 **Sie warten an einer Ampel und wollen nach rechts abbiegen. Worauf müssen Sie achten?**
+
+*Sie müssen*
 
 **Optionen:**
 - A. - sich vergewissern, dass kein Verkehrsteilnehmer rechts neben Ihnen ist, der geradeaus weiter will
@@ -3867,6 +3929,8 @@ Folgende Verhaltensregeln sind in allen Tunneln Pflicht: Es gilt auf der gesamte
 
 [Video: videos/1_1_07-132.mp4](videos/1_1_07-132.mp4)
 
+*Wegen*
+
 **Optionen:**
 - A. - des Transporters
 - B. - des Fußgängers
@@ -3988,6 +4052,8 @@ Pkw-Fahrer unterschätzen häufig die Geschwindigkeit herannahender Motorradfahr
 
 **Sie fahren zügig auf einer Landstraße und sehen ein Reh in einiger Entfernung in der Nähe zur Fahrbahn. Wie müssen Sie sich verhalten?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - die Geschwindigkeit vermindern
 - B. - bremsbereit sein
@@ -4076,6 +4142,8 @@ Wenn sich auf Ihrer Fahrtstrecke ein Tunnel befindet, sollten Sie die entspreche
 
 **Während der Fahrt in einem Tunnel bemerken Sie ein Feuer in Ihrem Fahrzeug. Das Verlassen des Tunnels ist nicht mehr möglich. Wie verhalten Sie sich?**
 
+*Ich halte möglichst weit rechts oder in einer Pannenbucht und*
+
 **Optionen:**
 - A. - schalte die Warnblinkanlage ein
 - B. - stelle den Motor ab
@@ -4124,6 +4192,8 @@ Wenn Sie Ihr Fahrzeug aufgrund eines Feuers in einem Tunnel abstellen müssen, s
 ![Question Image](images/1_1_07-146.png)
 
 [Video: videos/1_1_07-146.mp4](videos/1_1_07-146.mp4)
+
+*Dass der Lkw vor mir*
 
 **Optionen:**
 - A. - weiter ausschwenkt
@@ -4425,6 +4495,8 @@ Bitte stellte dich darauf ein, dass Personen hinter dem Bus die Fahrbahn betrete
 
 **Mit welchem Verhalten von Radfahrern müssen Sie rechnen?**
 
+*Radfahrer benutzen*
+
 **Optionen:**
 - A. - Einbahnstraßen in beide Richtungen
 - B. - Radwege auf der falschen Seite
@@ -4527,6 +4599,8 @@ Der Elektroroller hat keine Vorfahrt, um einen Unfall zu vermeiden, solltest d
 **Sie möchten ausparken. Wie beurteilen Sie die Situation richtig?**
 
 ![Question Image](images/1_1_07-162-M.png)
+
+*Von hinten kommende*
 
 **Optionen:**
 - A. - Fahrzeugführer sehen mich erst spät
@@ -4648,6 +4722,8 @@ Da das Hindernis auf deiner Seite ist, musst du in diesem Fall warten. Zudem wir
 **Klassen:** Grundstoff
 
 **Sie fahren durch einen Tunnel. Welche Besonderheit besteht dabei?**
+
+*Im Tunnel*
 
 **Optionen:**
 - A. - kann ich durch starke Fahrgeräusche abgelenkt werden
@@ -5080,6 +5156,8 @@ Der Radfahrer fährt offensichtlich ohne Beachten der Verkehrssituation und ohne
 
 **Ein Kraftfahrer hat zu viel Alkohol getrunken und darf deshalb nicht mehr fahren. Wie kann er seine Fahrtüchtigkeit kurzfristig nicht wiederherstellen?**
 
+*Indem er*
+
 **Optionen:**
 - A. - eine halbe Stunde schläft
 - B. - zwei Tassen starken Kaffee trinkt
@@ -5456,6 +5534,8 @@ Der Konsum von Cannabisprodukten ist kontraproduktiv für die Fahrtüchtigkeit. 
 
 **Warum ist bereits der einmalige Konsum von Drogen für die Teilnahme am Straßenverkehr gefährlich?**
 
+*Weil er*
+
 **Optionen:**
 - A. - zur Fahruntüchtigkeit führen kann
 - B. - einen mehrstündigen Rausch verursachen kann
@@ -5691,6 +5771,8 @@ Schwindel, Übelkeit und Fieber beeinträchtigen unter anderem deine Konzentrati
 
 **Die Teilnahme am Straßenverkehr erfordert ständige Vorsicht und gegenseitige Rücksicht. Was bedeutet das für Sie?**
 
+*Sie müssen*
+
 **Optionen:**
 - A. - mit Fehlverhalten anderer rechnen
 - B. - vorausschauend fahren
@@ -5811,6 +5893,8 @@ Langsam fahrende Fahrzeuge wie Traktoren, Mopeds müssen den Seitenstreifen benu
 
 [Video: videos/1_2_02-107.mp4](videos/1_2_02-107.mp4)
 
+*Ich fahre*
+
 **Optionen:**
 - A. - in die Lücke, um den Entgegenkommenden vorbeizulassen
 - B. - weiter, weil der Entgegenkommende zurückfahren muss
@@ -5831,6 +5915,8 @@ In einer Straße, in der an beiden Seiten Fahrzeuge parken, ist der Bewegungsrad
 **Klassen:** Grundstoff
 
 **Ihnen kommt eine Pferdekutsche entgegen. Wie sollten Sie sich verhalten?**
+
+*Ich sollte*
 
 **Optionen:**
 - A. - Lärm vermeiden
@@ -5856,6 +5942,8 @@ Fahren Sie möglichst weit rechts, wenn Sie einer Pferdekutsche begegnen. Hupen 
 
 ![Question Image](images/1_2_02-109.png)
 
+*An der nächsten Kreuzung*
+
 **Optionen:**
 - A. - gilt die Vorfahrtregel „rechts vor links“
 - B. - habe ich Vorfahrt
@@ -5876,6 +5964,8 @@ Beim Verkehrszeichen „Kreuzung oder Einmündung mit Vorfahrt von rechts” mü
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Was müssen Sie beim Überqueren einer Vorfahrtstraße beachten?**
+
+*Ich beachte*
 
 **Optionen:**
 - A. - die Breite der Vorfahrtstraße
@@ -5917,6 +6007,8 @@ In der Zulassungsbescheinigung Teil I oder der Betriebserlaubnis muss eine bauar
 **Klassen:** Führerscheinklasse GM
 
 **Sie fahren innerorts auf einem Radweg, der für Mofas freigegeben ist. Womit sollten Sie rechnen?**
+
+*Ich sollte damit rechnen, dass*
 
 **Optionen:**
 - A. - Türen parkender Fahrzeuge plötzlich geöffnet werden
@@ -5966,6 +6058,8 @@ Der Bremsweg eines Fahrzeugs verlängert sich: 1. bei Gefälle, 2. bei nasser od
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Wovon ist der Bremsweg abhängig?**
+
+*Vom Zustand der*
 
 **Optionen:**
 - A. - Bereifung
@@ -6112,6 +6206,8 @@ Verdoppeln Sie Ihre Geschwindigkeit auf 60 km/h, wird sich der Bremsweg vervierf
 **Klassen:** Grundstoff
 
 **Sie fahren auf einer gut ausgebauten Straße, auf der Gegenverkehr ungehindert an Ihnen vorbeifahren kann. Innerhalb welcher Strecke müssen Sie in jedem Fall anhalten können?**
+
+*Innerhalb der*
 
 **Optionen:**
 - A. - von mir übersehbaren Strecke
@@ -6510,6 +6606,8 @@ Beim Überholen müssen Sie gefährliche Situationen für andere Verkehrsteilneh
 
 **Sie fahren ein langsameres Fahrzeug auf einer Landstraße. Wie können Sie schnelleren Fahrzeugen das Überholen ermöglichen?**
 
+*Durch Ausweichen*
+
 **Optionen:**
 - A. - auf den Seitenstreifen
 - B. - auf den Parkstreifen
@@ -6577,6 +6675,8 @@ Dass eine Pferdekutsche die Fahrtrichtung ändern möchte, erkennen Sie an einem
 **Klassen:** Grundstoff
 
 **Sie möchten eine Pferdekutsche auf einer Landstraße überholen. Wie verhalten Sie sich?**
+
+*Ich überhole mit möglichst*
 
 **Optionen:**
 - A. - wenig Lärm
@@ -6665,6 +6765,8 @@ Beim Überholen einer Kutsche müssen Sie auf Handzeichen des Kutschers achten, 
 **Klassen:** Grundstoff
 
 **Welchen Seitenabstand müssen Sie beim Überholen von Fußgängern und Radfahrern einhalten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - innerorts mindestens 1,5 m Seitenabstand einhalten
@@ -6788,6 +6890,8 @@ Wenn Sie an einem parkenden Auto oder an einer Absperrung auf Ihrer Straßenseit
 
 [Video: videos/1_2_06-004.mp4](videos/1_2_06-004.mp4)
 
+*Weil*
+
 **Optionen:**
 - A. - der Lkw die Fahrspur verengt
 - B. - Personen die Fahrbahn betreten
@@ -6838,6 +6942,8 @@ Sie wollen die am rechten Fahrbahnrand abgestellten Fahrzeuge umfahren. Doch das
 ![Question Image](images/1_2_06-006.png)
 
 [Video: videos/1_2_06-006.mp4](videos/1_2_06-006.mp4)
+
+*Ich fahre weiter,*
 
 **Optionen:**
 - A. - wenn zu erkennen ist, dass kein Gegenverkehr kommt
@@ -6998,6 +7104,8 @@ Verengt sich die Fahrbahn oder befindet sich ein Hindernis darauf, sodass eine F
 **Klassen:** Grundstoff
 
 **Auf einer Fahrbahn mit mehreren Fahrstreifen für eine Richtung endet ein Fahrstreifen. Wie haben Sie sich auf dem durchgehenden Fahrstreifen zu verhalten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - den am Weiterfahren gehinderten Fahrzeugen den Übergang nach dem Reißverschlussverfahren ermöglichen
@@ -7222,6 +7330,8 @@ Es wird grundsätzlich voreinander abgebogen. Erfordert es die Verkehrslage oder
 
 **Zwei Fahrzeuge kommen sich auf einer Kreuzung entgegen. Beide Fahrzeuge möchten jeweils nach links abbiegen. Wie müssen sich die beiden Fahrer im Regelfall verhalten?**
 
+*Sie müssen*
+
 **Optionen:**
 - A. - voreinander abbiegen
 - B. - hintereinander abbiegen
@@ -7387,6 +7497,8 @@ Korrekt hat sich nur der gelbe Pkw eingeordnet. Er ist, wie es das Verkehrsschil
 **Nach dem Linksabbiegen wollen Sie sofort rechts abbiegen. Wie ordnen Sie sich ein?**
 
 ![Question Image](images/1_2_09-104-B.png)
+
+*Wie der*
 
 **Optionen:**
 - A. - rote Pkw
@@ -7576,6 +7688,8 @@ Der Blinker muss generell immer dann betätigt werden, sobald sich die Fahrtrich
 
 [Video: videos/1_2_09-119.mp4](videos/1_2_09-119.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Radfahrers
 - B. - grünen Fahrzeugs
@@ -7741,6 +7855,8 @@ Sie befinden sich auf einer Vorfahrtsstraße und haben deshalb Vorrang gegenübe
 
 [Video: videos/1_2_09-126.mp4](videos/1_2_09-126.mp4)
 
+*Ich darf das Mofa*
+
 **Optionen:**
 - A. - nicht vor dem Bahnübergang überholen
 - B. - jetzt mit ausreichendem Seitenabstand überholen
@@ -7816,6 +7932,8 @@ Wenn Sie abbiegen möchten, müssen Sie den Verkehrsteilnehmern, die geradeaus u
 ![Question Image](images/1_2_09-129.png)
 
 [Video: videos/1_2_09-129.mp4](videos/1_2_09-129.mp4)
+
+*Ich muss*
 
 **Optionen:**
 - A. - weiter abbremsen
@@ -7963,6 +8081,8 @@ Das Motorrad hinter dir hat bereits auf den linken Fahrstreifen gewechselt und w
 ![Question Image](images/1_2_09-135-M.png)
 
 [Video: videos/1_2_09-135-M.mp4](videos/1_2_09-135-M.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - [gelben] Pkws
@@ -8116,6 +8236,8 @@ Beim Abbiegen müssen Sie dem Längsverkehr Vorrang gewähren, aus diesem Grund 
 
 [Video: videos/1_2_09-203-M.mp4](videos/1_2_09-203-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - [roten] Pkws
 - B. - [gelben] Lkws
@@ -8190,6 +8312,8 @@ Ein Motorrad fährt hinter dem roten Pkw, aufgrund Ihrer Fahrtrichtungsänderung
 ![Question Image](images/1_2_09-206-M.png)
 
 [Video: videos/1_2_09-206-M.mp4](videos/1_2_09-206-M.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - Radfahrers
@@ -8283,6 +8407,8 @@ Wer sich vom Fahrbahnrand in den Fließverkehr einreihen möchte, muss dies mit 
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Sie möchten aus einem verkehrsberuhigten Bereich in eine Straße einfahren. Wie müssen Sie sich verhalten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - Fußgänger auf dem Gehweg vorbeigehen lassen
@@ -8655,6 +8781,8 @@ In folgenden Fällen dürfen Sie nicht in eine Kreuzung einfahren, obwohl die Am
 
 **In welchen Fällen dürfen Sie in eine Kreuzung nicht einfahren, obwohl Sie Vorfahrt haben?**
 
+*Wenn ich*
+
 **Optionen:**
 - A. - in der Kreuzung warten müsste, weil der Verkehr in meiner Fahrtrichtung stockt
 - B. - ein Fahrzeug mit Blaulicht und Einsatzhorn behindern würde
@@ -8681,6 +8809,8 @@ Bei stockendem Verkehr dürfen Sie auch bei grüner Ampel oder Vorfahrt nur dann
 
 [Video: videos/1_2_11-110-M.mp4](videos/1_2_11-110-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Radfahrers
 - B. - [grünen] Fahrzeugs
@@ -8705,6 +8835,8 @@ Wegen des Fußgängers müssen Sie nicht langsamer fahren, er ist weit genug von
 ![Question Image](images/1_2_11-111.png)
 
 [Video: videos/1_2_11-111.mp4](videos/1_2_11-111.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - Müllfahrzeugs
@@ -8731,6 +8863,8 @@ Dem blauen Lkw kommt ein Müllauto entgegen und zwingt ihn zum Anhalten. Da das 
 ![Question Image](images/1_2_11-112.png)
 
 [Video: videos/1_2_11-112.mp4](videos/1_2_11-112.mp4)
+
+*Ich halte*
 
 **Optionen:**
 - A. - an der Haltlinie
@@ -9316,6 +9450,8 @@ Auf Fußgängerüberwegen sowie fünf Meter davor herrscht Halteverbot. Ziel die
 
 ![Question Image](images/1_2_12-128-M.png)
 
+*In meiner Fahrtrichtung*
+
 **Optionen:**
 - A. - auf dem linken und rechten Seitenstreifen
 - B. - nur auf dem linken Seitenstreifen
@@ -9432,6 +9568,8 @@ Um die Sicht nicht einzuschränken, darfst du 8 Meter vor und hinter einer Kreuz
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Womit müssen Sie rechnen, wenn Sie Warnblinklicht sehen?**
+
+*Mit einem*
 
 **Optionen:**
 - A. - Schulbus, aus dem Kinder aussteigen
@@ -9974,6 +10112,8 @@ Bei einem rot leuchtenden Lichtzeichen muss der/die Kfz-FahrerIn auf jeden Fall 
 
 ![Question Image](images/1_2_19-111.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - vor dem Andreaskreuz halten
 - B. - links am Sicherungsposten vorbeifahren
@@ -10017,6 +10157,8 @@ Ein Andreaskreuz mit rotem Blinklicht in Form eines rechten Pfeils finden Sie hi
 **Worauf weist diese Verkehrszeichenkombination hin?**
 
 ![Question Image](images/1_2_19-113.png)
+
+*Auf einen Bahnübergang,*
 
 **Optionen:**
 - A. - an den ich ab hier mit maximal 10 km/h heranfahren darf
@@ -10134,6 +10276,8 @@ Auch bei geöffneten Schranken musst du dich Bahnübergängen immer mit Vorsicht
 ![Question Image](images/1_2_19-118-M.png)
 
 [Video: videos/1_2_19-118-M.mp4](videos/1_2_19-118-M.mp4)
+
+*Ich muss*
 
 **Optionen:**
 - A. - vor dem Andreaskreuz anhalten
@@ -10293,6 +10437,8 @@ Sie müssen Ihr Tempo drosseln und zunächst hinter dem Bus bleiben. Solange der
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Sie möchten an einem Linienbus vorbeifahren, der an einer Haltestelle angehalten hat. Was müssen Sie beachten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - mit ausreichendem Seitenabstand vorbeifahren
@@ -10606,6 +10752,8 @@ Die gesamte Fahrzeugkonstruktion, das Fahrverhalten und der Schwerpunkt eines Pk
 
 **Welche Bedeutung haben orangefarbene Warntafeln an einem Fahrzeug?**
 
+*Es handelt sich um einen*
+
 **Optionen:**
 - A. - Gefahrguttransport
 - B. - Viehtransport
@@ -10626,6 +10774,8 @@ Eine orangefarbene Warntafel kennzeichnet Fahrzeuge, die mit gefährlichen Güte
 **Klassen:** Grundstoff
 
 **Was haben Sie zu beachten, wenn Sie Ladung transportieren möchten?**
+
+*Die Ladung darf*
 
 **Optionen:**
 - A. - mich nicht behindern
@@ -10831,6 +10981,8 @@ Sie dürfen ein Kraftfahrzeug nur dann auf öffentlichen Straßen in Betrieb neh
 
 **Was gilt unmittelbar vor und auf Zebrastreifen?**
 
+*Es darf nicht*
+
 **Optionen:**
 - A. - überholt werden
 - B. - gehalten werden
@@ -10880,6 +11032,8 @@ An einem Fußgängerüberweg müssen Sie den Fußgängern das Überqueren der Fa
 **Was gilt in dieser Situation?**
 
 ![Question Image](images/1_2_26-008-M.png)
+
+*Ich darf [den Radfahrer] hier*
 
 **Optionen:**
 - A. - nicht überholen
@@ -11242,6 +11396,8 @@ Nach Hinterlassen der persönlichen Daten am beschädigten Fahrzeug haben Sie ei
 
 [Video: videos/1_2_34-004.mp4](videos/1_2_34-004.mp4)
 
+*Ich halte an, stelle den Motor ab und*
+
 **Optionen:**
 - A. - lasse beim Verlassen den Zündschlüssel oder Transponder im Fahrzeug
 - B. - verlasse den Tunnel über den Notausgang
@@ -11308,6 +11464,8 @@ Bei einem Verkehrsunfall müssen alle Beteiligten auf Verlangen die folgenden Do
 
 **Sie kommen als Erster an eine Unfallstelle mit Verletzten. Sie sichern die Unfallstelle ab und haben sich einen Überblick verschafft. Was müssen Sie noch tun?**
 
+*Ich muss den*
+
 **Optionen:**
 - A. - Verletzten Erste Hilfe leisten
 - B. - Rettungsdienst alarmieren
@@ -11352,6 +11510,8 @@ Du solltest die wichtigsten Angaben mit deinem Unfallgegner austauschen, um in K
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Sie haben mit Ihrem Fahrzeug ein fremdes geparktes Fahrzeug beschädigt. Trotz angemessener Wartezeit ist der Geschädigte nicht erschienen. Wie verhalten Sie sich jetzt richtig?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - meinen Namen und meine Anschrift am Unfallort hinterlassen
@@ -11506,6 +11666,8 @@ Bei einem Unfall im Tunnel ist der/die Kfz-FahrerIn dazu verpflichtet, sofort di
 
 **Sie sind an einem Verkehrsunfall beteiligt. Wozu sind Sie verpflichtet?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - bei geringfügigem Schaden unverzüglich zur Seite fahren
 - B. - den anderen Beteiligten angeben, dass ich auch am Unfall beteiligt war
@@ -11552,6 +11714,8 @@ Das Einschalten des Warnblinklichts ist die erste Maßnahme, aber unzureichend z
 
 **Woran erkennen Sie den kürzesten Weg zur nächsten Notrufsäule auf Bundesautobahnen?**
 
+*An den*
+
 **Optionen:**
 - A. - schwarzen Pfeilen auf den Leitpfosten
 - B. - Richtungsmarkierungen auf den Leitplanken
@@ -11572,6 +11736,8 @@ Sie erkennen den kürzesten Weg zur nächsten Notrufsäule anhand der schwarzen 
 **Klassen:** Grundstoff
 
 **Wozu sind Sie verpflichtet, wenn Sie an einem Verkehrsunfall beteiligt sind?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - anhalten und mich über die Unfallfolgen vergewissern
@@ -11796,6 +11962,8 @@ Polizisten ist es erlaubt, Kfz-FahrerInnen zur Durchführung von Verkehrskontrol
 
 **Ein Polizeifahrzeug überholt Sie und schert unmittelbar vor Ihnen ein. Auf dem Dach erscheint in roter Leuchtschrift „BITTE FOLGEN“. Wie müssen Sie sich verhalten?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - dem Polizeifahrzeug folgen
 - B. - anhalten, wenn das Polizeifahrzeug anhält
@@ -11908,6 +12076,8 @@ Der Verkehr wird von der Polizei geregelt, daher darf der rote PKW als erstes fa
 **Was ist in dieser Situation richtig?**
 
 ![Question Image](images/1_2_36-016-M.png)
+
+*Ich muss*
 
 **Optionen:**
 - A. - vor der Kreuzung warten
@@ -12286,6 +12456,8 @@ Bei einem Grünpfeilschild an einer Ampel, ist es erlaubt eine rote Ampel zu üb
 
 ![Question Image](images/1_2_37-021.png)
 
+*An dieser Kreuzung*
+
 **Optionen:**
 - A. - dürfen Radfahrer nach rechts abbiegen, auch wenn die Ampel „Rot“ zeigt
 - B. - dürfen Kraftfahrzeuge nach rechts abbiegen, auch wenn die Ampel „Rot“ zeigt
@@ -12381,6 +12553,8 @@ Aufgrund der durchgezogenen Linie dürfen Sie die Fahrspur hier nicht mehr wechs
 ![Question Image](images/1_2_37-104.png)
 
 [Video: videos/1_2_37-104.mp4](videos/1_2_37-104.mp4)
+
+*Ich fahre*
 
 **Optionen:**
 - A. - jetzt los
@@ -12757,6 +12931,8 @@ Das Verkehrszeichen "Vorfahrt gewähren" setzt die Rechts-vor-links-Regelung aus
 
 ![Question Image](images/1_3_01-021-M.png)
 
+*Ich darf*
+
 **Optionen:**
 - A. - erst nach dem [Motorrad] abbiegen
 - B. - vor dem [gelben Pkw] abbiegen
@@ -13041,6 +13217,8 @@ Sie befinden sich auf der abknickenden Vorfahrtsstraße und folgen ihrem Verlauf
 
 ![Question Image](images/1_3_01-047-M.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - [den blauen Pkw] durchfahren lassen
 - B. - an der Haltlinie anhalten
@@ -13204,6 +13382,8 @@ Wenn Sie rechts in eine Vorfahrtsstraße einbiegen, müssen Sie sämtlichen Verk
 
 ![Question Image](images/1_3_01-055-M.png)
 
+*Ich fahre*
+
 **Optionen:**
 - A. - nach dem [blauen Lkw]
 - B. - nach dem [gelben Pkw]
@@ -13227,6 +13407,8 @@ Da die Vorfahrtsregelung an dieser Kreuzung nicht durch eine entsprechende Besch
 **Wie verhalten Sie sich richtig?**
 
 ![Question Image](images/1_3_01-056-M.png)
+
+*Ich fahre*
 
 **Optionen:**
 - A. - vor [den beiden Pkws]
@@ -13502,6 +13684,8 @@ An dieser Stelle ist die Vorfahrt nicht durch Verkehrszeichen geregelt. Daher gi
 **Welches Verhalten ist richtig?**
 
 ![Question Image](images/1_3_01-117-M.png)
+
+*Ich muss*
 
 **Optionen:**
 - A. - [den Radfahrer] durchfahren lassen
@@ -14023,6 +14207,8 @@ Es handelt sich um ein Gefahrzeichen, welches Sie vor einem Fußgängerüberweg 
 
 ![Question Image](images/1_4_40-011.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - mit mäßiger Geschwindigkeit an den Fußgängerüberweg heranfahren
 - B. - besonders aufmerksam sein
@@ -14124,6 +14310,8 @@ Das Schild warnt vor einer Gefahrenstelle. Rechnen Sie außerhalb geschlossener 
 **Worauf müssen Sie sich bei diesen Verkehrszeichen einstellen?**
 
 ![Question Image](images/1_4_40-103.png)
+
+*Darauf, dass*
 
 **Optionen:**
 - A. - auf der Fahrbahn Wintersport betrieben wird
@@ -14479,6 +14667,8 @@ Das abgebildete Verkehrszeichen ist eine einstreifige Entfernungsbake. Der einze
 **Worauf weist diese Verkehrszeichenkombination hin?**
 
 ![Question Image](images/1_4_40-132.png)
+
+*Auf einen Bahnübergang*
 
 **Optionen:**
 - A. - in etwa 240 m Entfernung
@@ -14906,6 +15096,8 @@ Dieses Verkehrszeichen, weist auf eine stark verschmutze Fahrbahn hin und du mus
 **Wie sollten Sie sich bei einer so gekennzeichneten Gefahrstelle verhalten?**
 
 ![Question Image](images/1_4_40-150.png)
+
+*Ich sollte*
 
 **Optionen:**
 - A. - starkes Beschleunigen vermeiden
@@ -15386,6 +15578,8 @@ Das Verkehrszeichen „Eingeschränktes Halteverbot“ erlaubt das Halten, um Pe
 
 ![Question Image](images/1_4_41-017.png)
 
+*Ich muss Vorfahrt gewähren und dabei*
+
 **Optionen:**
 - A. - den Radverkehr von links und rechts beachten
 - B. - den Verkehr mit Elektrorollern von links und rechts beachten
@@ -15431,6 +15625,8 @@ Anderer Fahrzeugverkehr als Radverkehr darf Fahrradstraßen nicht benutzen, es s
 
 **Was gilt bezüglich gelber Fahrbahnmarkierungen?**
 
+*Gelbe Fahrbahnmarkierungen*
+
 **Optionen:**
 - A. - werden nur vorübergehend angebracht (zum Beispiel an Baustellen)
 - B. - ersetzen die Gültigkeit weißer Fahrbahnmarkierungen
@@ -15454,6 +15650,8 @@ Gelbe Fahrbahnmarkierungen werden vorübergehend angebracht um z.B. den Fahrstre
 **Was gilt in dieser Situation?**
 
 ![Question Image](images/1_4_41-020-M.png)
+
+*Ich darf die Sperrfläche*
 
 **Optionen:**
 - A. - nicht befahren
@@ -15527,6 +15725,8 @@ Das Einbahnstraßenschild gilt zwar grundsätzlich auch für Radfahrer, allerdin
 
 ![Question Image](images/1_4_41-023.png)
 
+*Ich darf*
+
 **Optionen:**
 - A. - davor nicht halten
 - B. - dahinter nicht halten
@@ -15551,6 +15751,8 @@ Das Verkehrszeichen signalisiert absolutes Haltverbot im Bereich vor und hinter 
 
 ![Question Image](images/1_4_41-024.png)
 
+*Es bedeutet*
+
 **Optionen:**
 - A. - den Beginn eines absoluten Haltverbots
 - B. - das Ende eines absoluten Haltverbots
@@ -15574,6 +15776,8 @@ Das Verkehrszeichen signalisiert den Beginn eines absoluten Haltverbots ab dem V
 
 ![Question Image](images/1_4_41-025.png)
 
+*Ich darf im Bereich nach diesem Verkehrszeichen*
+
 **Optionen:**
 - A. - nicht halten
 - B. - zum kurzzeitigen Beladen halten
@@ -15596,6 +15800,8 @@ Das Verkehrszeichen signalisiert ein absolutes Haltverbot in diesem Bereich. Du 
 **Was ist in dieser Situation richtig?**
 
 ![Question Image](images/1_4_41-026-M.png)
+
+*Ich darf die Engstelle*
 
 **Optionen:**
 - A. - nach dem entgegenkommenden [Pkw] durchfahren
@@ -15644,6 +15850,8 @@ Das absolute Halteverbot gilt nur an Werktagen. An Sonntagen und Feiertagen darf
 
 ![Question Image](images/1_4_41-028-M.png)
 
+*Ich darf vorsichtig*
+
 **Optionen:**
 - A. - die Kreuzung überqueren
 - B. - nach rechts abbiegen
@@ -15667,6 +15875,8 @@ Du musst nicht unbedingt am Verkehrsschild „Vorfahrt gewähren“ anhalten und
 **Worauf weist dieses Verkehrszeichen hin?**
 
 ![Question Image](images/1_4_41-029.png)
+
+*Fahrzeuge aller Art dürfen diese Straße*
 
 **Optionen:**
 - A. - nicht befahren
@@ -16040,6 +16250,8 @@ Durch das Verkehrszeichen „Verbot der Einfahrt“ ist Kfz-FahrerInnen untersag
 
 ![Question Image](images/1_4_41-124.png)
 
+*Hier beginnt eine Zone mit einer*
+
 **Optionen:**
 - A. - zulässigen Höchstgeschwindigkeit von 30 km/h
 - B. - vorgeschriebenen Mindestgeschwindigkeit von 30 km/h
@@ -16086,6 +16298,8 @@ In einem verkehrsberuhigten Geschäftsbereich sind Verkehrsteilnehmer oft durch 
 **Worauf weist dieses Verkehrszeichen hin?**
 
 ![Question Image](images/1_4_41-126.png)
+
+*Auf das Ende einer Zone mit einer*
 
 **Optionen:**
 - A. - zulässigen Höchstgeschwindigkeit von 30 km/h
@@ -16271,6 +16485,8 @@ Dieses Verkehrszeichen hebt sämtliche Streckenverbote auf. Zu den Streckenverbo
 **Worauf weisen diese Verkehrszeichen hin?**
 
 ![Question Image](images/1_4_41-134.png)
+
+*Auf ein Haltverbot,*
 
 **Optionen:**
 - A. - das auf der Fahrbahn und auch auf dem Seitenstreifen gilt
@@ -16481,6 +16697,8 @@ Dieses Verkehrszeichen kennzeichnet einen Radweg, den Radfahrer benutzen müssen
 **Was wird durch diese Verkehrszeichenkombination angekündigt?**
 
 ![Question Image](images/1_4_41-146.png)
+
+*Nach 100 m folgt das Verkehrszeichen*
 
 **Optionen:**
 - A. - „Halt. Vorfahrt gewähren.“
@@ -16693,6 +16911,8 @@ Dieses Verkehrszeichen zeigt Ihnen einen Reiterweg. Auf diesem müssen sich Reit
 
 ![Question Image](images/1_4_41-155.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - anhalten und Vorfahrt gewähren
 - B. - nur anhalten, wenn eine Haltlinie vorhanden ist
@@ -16716,6 +16936,8 @@ Das Zeichen „Halt! Vorfahrt gewähren!“ schreibt vor, dass Sie unbedingt anh
 
 ![Question Image](images/1_4_41-156.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - an der Sichtlinie anhalten und Vorfahrt gewähren
 - B. - nicht anhalten, da keine Haltlinie vorhanden ist
@@ -16738,6 +16960,8 @@ Bei dem Verkehrszeichen „Halt! Vorfahrt gewähren” müssen Sie anhalten und 
 **Wie müssen Sie sich in dieser Verkehrssituation verhalten?**
 
 ![Question Image](images/1_4_41-157.png)
+
+*Ich muss*
 
 **Optionen:**
 - A. - an der Haltlinie anhalten und Vorfahrt gewähren
@@ -16832,6 +17056,8 @@ Dieses Verkehrszeichen schreibt vor, von welcher Seite Sie das Hindernis zu umfa
 
 ![Question Image](images/1_4_41-161.png)
 
+*Ich darf*
+
 **Optionen:**
 - A. - halten
 - B. - ein- oder aussteigende Fahrgäste nicht behindern
@@ -16903,6 +17129,8 @@ Das Verkehrszeichen zeigt einen Taxistand an. Es besteht grundsätzlich ein Halt
 
 ![Question Image](images/1_4_41-164.png)
 
+*Die so beschilderte Straße darf*
+
 **Optionen:**
 - A. - von Wintersportlern benutzt werden
 - B. - im Winter nicht befahren werden
@@ -16925,6 +17153,8 @@ Es handelt sich hier um das Gefahrzeichen "Gefahrstelle" sowie um das Zusatzzeic
 **Was müssen Sie in dieser Verkehrssituation beachten?**
 
 ![Question Image](images/1_4_41-165.png)
+
+*Ich darf die Fahrstreifenbegrenzung*
 
 **Optionen:**
 - A. - nicht überfahren
@@ -16972,6 +17202,8 @@ Die durchgezogene Leitlinie in der Mitte zwischen beiden Fahrbahnen verbietet da
 **Sie möchten überholen. Was ist richtig?**
 
 ![Question Image](images/1_4_41-167.png)
+
+*Ich darf*
 
 **Optionen:**
 - A. - überholen
@@ -17089,6 +17321,8 @@ Radfahrer, Elektrokleinstfahrzeuge und andere zugelassene Fahrzeuge dürfen in F
 
 ![Question Image](images/1_4_41-172.png)
 
+*Eine Begrenzung der Höchstgeschwindigkeit auf 30 km/h, die*
+
 **Optionen:**
 - A. - zwischen 22 und 6 Uhr gilt
 - B. - zwischen 6 und 22 Uhr gilt
@@ -17111,6 +17345,8 @@ Das Zusatzschild begrenzt die zulässige Höchstgeschwindigkeit in dem Zeitraum 
 **Wie müssen Sie sich bei diesem Verkehrszeichen verhalten?**
 
 ![Question Image](images/1_4_41-173.png)
+
+*Ich muss*
 
 **Optionen:**
 - A. - links blinken
@@ -17203,6 +17439,8 @@ Auf einer Straße mit einem solchen Verkehrszeichen darfst du die zulässige Hö
 
 ![Question Image](images/1_4_42-001.png)
 
+*Auf Vorfahrt*
+
 **Optionen:**
 - A. - nur an der nächsten Kreuzung oder Einmündung
 - B. - an allen Kreuzungen und Einmündungen dieser Straße
@@ -17249,6 +17487,8 @@ Das Verkehrszeichen weist darauf hin, dass hier die Autobahn beginnt. Damit tret
 
 ![Question Image](images/1_4_42-009-M.png)
 
+*Die weiße Markierung*
+
 **Optionen:**
 - A. - hebt eine Wartepflicht infolge der Rechts-vor-links-Regelung hervor
 - B. - kennzeichnet einen verkehrsberuhigten Bereich
@@ -17273,6 +17513,8 @@ An Kreuzungen und Einmündungen mit “rechts vor links” Regelung wird hin und
 ![Question Image](images/1_4_42-010-M.png)
 
 [Video: videos/1_4_42-010-M.mp4](videos/1_4_42-010-M.mp4)
+
+*Ich muss*
 
 **Optionen:**
 - A. - mich der Kreuzung vorsichtig nähern
@@ -17796,6 +18038,8 @@ Selbst ein hell beleuchteter Tunnel erreicht keine Tageslichtverhältnisse, von 
 
 ![Question Image](images/1_4_42-133.png)
 
+*Auf das Ende*
+
 **Optionen:**
 - A. - eines verkehrsberuhigten Bereichs
 - B. - eines Fußgängerbereichs
@@ -17888,6 +18132,8 @@ Die Vorfahrtsstraße wird durch das Zusatzschild um die Ecke geführt. Es ist ei
 **Welches Verhalten ist auf Straßen mit solchen Schutzstreifen für Radfahrer richtig?**
 
 ![Question Image](images/1_4_42-137.png)
+
+*Ich darf*
 
 **Optionen:**
 - A. - den Schutzstreifen bei Bedarf befahren, wenn eine Gefährdung von Radfahrern ausgeschlossen ist
@@ -18057,6 +18303,8 @@ Erblicken Sie dieses Verkehrszeichen, nähern Sie sich einer Zollstelle. Das bed
 
 ![Question Image](images/1_4_42-144.png)
 
+*An dieser Stelle*
+
 **Optionen:**
 - A. - endet eine geschlossene Ortschaft
 - B. - beginnt eine geschlossene Ortschaft
@@ -18079,6 +18327,8 @@ Die Ortstafel zeigt auf ihrer Rückseite im unteren Teil das Ende einer geschlos
 **Was müssen Sie in Verkehrssituationen wie dieser beachten?**
 
 ![Question Image](images/1_4_42-145.png)
+
+*Ich darf die Leitlinie*
 
 **Optionen:**
 - A. - überfahren, um an Hindernissen vorbeizufahren
@@ -18127,6 +18377,8 @@ Wer ein Fahrzeug führt, darf nur im Notfall oder bei einer Panne in einer Notha
 **Sie fahren auf dieser Straße mit einem Schutzstreifen für Radfahrer. Wie dürfen Sie den Schutzstreifen nutzen?**
 
 ![Question Image](images/1_4_42-147-M.png)
+
+*Wenn eine Gefährdung von Radfahrern ausgeschlossen ist, darf ich*
 
 **Optionen:**
 - A. - den Schutzstreifen bei Bedarf befahren
@@ -18268,6 +18520,8 @@ Um einen unnötigen Benzinverbrauch zu vermeiden, ist der Motor in gewissen Situ
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Ihr Kraftfahrzeug verliert etwas Öl. Wie viel Trinkwasser kann bereits durch einen Tropfen Öl ungenießbar werden?**
+
+*Bis zu*
 
 **Optionen:**
 - A. 600 Liter
@@ -18440,6 +18694,8 @@ Beim Warten vor geschlossenen Bahnschranken wird empfohlen, den Motor abzuschalt
 
 **Welche Maßnahmen tragen zur Umweltschonung bei?**
 
+*Die Verwendung von*
+
 **Optionen:**
 - A. - Leichtlaufreifen
 - B. - Leichtlaufölen
@@ -18461,6 +18717,8 @@ Die Klimaanlage ausgeschaltet lassen spart Kraftstoff. Leichtlaufreifen sind fü
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Was sollten Sie tun, um die Umwelt zu schonen?**
+
+*Ich sollte*
 
 **Optionen:**
 - A. - bei starkem Rauch aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen
@@ -18506,6 +18764,8 @@ Die regelmäßige Fahrzeugwartung trägt zur gewährleistung der Verkehrssicherh
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **In welcher Situation sollten Sie den Motor abstellen, um Kraftstoff zu sparen und die Umweltbelastung zu verringern?**
+
+*Wenn ich*
 
 **Optionen:**
 - A. - im Stau absehbar länger warten muss
@@ -18727,6 +18987,8 @@ Der/die Kfz-FahrerIn kann schon vor dem Kauf eines Pkw überprüfen, welches Mod
 
 **Was können Sie tun, um die Umwelt zu schonen?**
 
+*Ich vermeide*
+
 **Optionen:**
 - A. - Kurzstreckenfahrten
 - B. - Fahrten mit Vollgas
@@ -18793,6 +19055,8 @@ Sie sollten eine Werkstatt aufsuchen, welche den Schaden überprüft. Denn das s
 
 **Warum ist die Nutzung von Leichtlaufölen vorteilhaft?**
 
+*Weil diese Öle*
+
 **Optionen:**
 - A. - weniger Reibung im Motor erzeugen
 - B. - den Kraftstoffverbrauch verringern
@@ -18815,6 +19079,8 @@ Leichtlauföle zeichnen sich durch ein besseres Fließverhalten aus. Es handelt 
 
 **Was sollten Sie nach dem Starten des Fahrzeuges tun?**
 
+*Ich sollte möglichst*
+
 **Optionen:**
 - A. - unverzüglich losfahren
 - B. - im niedertourigen Drehzahlbereich fahren
@@ -18836,6 +19102,8 @@ Nach dem Starten des Pkw sollten Sie direkt im niedertourigen Drehzahlbereich lo
 **Klassen:** Grundstoff
 
 **Wie können Sie Kraftstoff sparen?**
+
+*Indem ich*
 
 **Optionen:**
 - A. - entbehrliche Dachaufbauten entferne
@@ -18924,6 +19192,8 @@ Die längeren Wartezeiten vor einem geschlossenen Bahnübergang und beim Be- und
 **Klassen:** Grundstoff
 
 **Sie fahren zur Hauptverkehrszeit im Stadtverkehr. Welche Auswirkung hat das Fahren im Stop-and-go-Verkehr?**
+
+*Mein Fahrzeug*
 
 **Optionen:**
 - A. - verbraucht mehr Kraftstoff
@@ -19035,6 +19305,8 @@ Je höher die Drehzahl des Motors, desto lauter wird der Motor. Reifen haben Qua
 **Klassen:** Grundstoff
 
 **Was sollten Sie tun, um die Umwelt zu schonen?**
+
+*Ich sollte*
 
 **Optionen:**
 - A. - bei übermäßiger Rauchentwicklung aus der Auspuffanlage das Kraftfahrzeug überprüfen lassen
@@ -19148,6 +19420,8 @@ Bei konstanter Geschwindigkeit wird weniger verbraucht als beim ständigen verz�
 
 **Worauf sollten Sie nach dem Starten Ihres Fahrzeugs achten?**
 
+*Ich sollte möglichst*
+
 **Optionen:**
 - A. - unverzüglich losfahren
 - B. - mit niedriger Motordrehzahl fahren
@@ -19224,6 +19498,8 @@ Die Trommelbremse kann trocken gefahren werden. Dafür bremsen Sie als der/die K
 **Klassen:** Grundstoff, Führerscheinklasse GM
 
 **Wann werden im Fahreignungsregister eingetragene Ordnungswidrigkeiten getilgt, die mit zwei Punkten bewertet wurden?**
+
+*Frühestens nach*
 
 **Optionen:**
 - A. - 5 Jahren
@@ -19460,6 +19736,8 @@ Bei nicht funktionierendem Abblendlicht sehen zum einen Sie schlechte und zum an
 **Klassen:** B, T
 
 **Sie fahren auf einer schmalen Straße. Etwa 20 m vor Ihnen läuft plötzlich ein Kind auf die Fahrbahn. Wann ist ein Zusammenprall trotz Gefahrbremsung unvermeidbar?**
+
+*Bei einer Geschwindigkeit von*
 
 **Optionen:**
 - A. 50 km/h
@@ -19846,6 +20124,8 @@ Während des Überholens eines Radfahrers gerät der entgegenkommende Lkw zum Te
 ![Question Image](images/2_1_03-029.png)
 
 [Video: videos/2_1_03-029.mp4](videos/2_1_03-029.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - grünen Pkws
@@ -20290,6 +20570,8 @@ Da von hinten auf dem linken Streifen ein Fahrzeug kommt, warte bitte vor dem Hi
 
 ![Question Image](images/2_1_03-116-M.png)
 
+*Ich sollte*
+
 **Optionen:**
 - A. - die Geschwindigkeit stark reduzieren
 - B. - auf meinem Fahrstreifen weiterfahren
@@ -20315,6 +20597,8 @@ Hier solltest du aufgrund der mangelnden Sicht die Geschwindigkeit stark reduzie
 ![Question Image](images/2_1_03-117.png)
 
 [Video: videos/2_1_03-117.mp4](videos/2_1_03-117.mp4)
+
+*Ich darf*
 
 **Optionen:**
 - A. - die Nebelschlussleuchte einschalten
@@ -20388,6 +20672,8 @@ Die Adaptive Geschwindigkeitsregelanlage (AGR) schätzt selbstständig die Dista
 **Klassen:** B, C, C1, D, D1, T
 
 **Sie befahren eine schmale Allee. Was müssen Sie beachten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - innerhalb der halben von mir übersehbaren Strecke anhalten können
@@ -20558,6 +20844,8 @@ Halten Sie das Lenkrad fest und bremsen Sie. Blenden Sie das Fernlicht ab, es bl
 
 ![Question Image](images/2_1_04-005.png)
 
+*Aufgrund des ständigen Wechsels von Licht und Schatten*
+
 **Optionen:**
 - A. - muss ich mit besonderer Aufmerksamkeit fahren
 - B. - kann ich für andere Verkehrsteilnehmer schlecht erkennbar sein
@@ -20645,6 +20933,8 @@ Mit Ihrem eingeschalteten Fernlicht können Sie vorausfahrende und entgegenkomme
 
 **Sie erkennen nachts auf einer Landstraße Personen auf Ihrer Fahrbahnseite. Wie verhalten Sie sich, wenn Sie durch ein entgegenkommendes Fahrzeug geblendet werden?**
 
+*Ich vermindere die Geschwindigkeit und*
+
 **Optionen:**
 - A. - schaue zum rechten Fahrbahnrand
 - B. - halte nötigenfalls an
@@ -20689,6 +20979,8 @@ Sie dürfen auf Alleen mit schmaler Fahrbahn nur so schnell fahren, dass Sie inn
 **Klassen:** B, C, C1, CE, D, D1, L, T
 
 **Was erhöht die Unfallgefahr?**
+
+*Das Fahren*
 
 **Optionen:**
 - A. - bei tief stehender Sonne von vorn
@@ -20805,6 +21097,8 @@ Zu einer gefährlichen Unterschätzung der eigenen Geschwindigkeit können breit
 
 **Sie nähern sich mit hoher Geschwindigkeit einer engen Linkskurve. Warum müssen Sie bereits vor der Kurve die Geschwindigkeit vermindern?**
 
+*Weil Sie*
+
 **Optionen:**
 - A. - sonst nach rechts aus der Kurve fliegen
 - B. - ins Schleudern geraten, wenn Sie erst in der Kurve bremsen
@@ -20850,6 +21144,8 @@ In dieser Situation sollten Sie unter der allgemein zulässigen Höchstgeschwind
 **Klassen:** A, A1, A2, B, A80
 
 **Sie nähern sich mit hoher Geschwindigkeit einer engen Linkskurve. Warum müssen Sie die Geschwindigkeit bereits vor der Kurve vermindern?**
+
+*Weil mein Fahrzeug sonst*
 
 **Optionen:**
 - A. - rechts aus der Kurve rutschen kann
@@ -21114,6 +21410,8 @@ Der schwarze Pkw darf in diesem Beispiel nicht rechts überholt werden. Auf Auto
 
 ![Question Image](images/2_1_06-005-B.png)
 
+*Nein, weil*
+
 **Optionen:**
 - A. - Ihr Überholweg zu lang würde
 - B. - der helle Pkw zum Überholen ausscheren könnte
@@ -21187,6 +21485,8 @@ Da das Fahrzeug hinter dir den Überholvorgang bereits gestartet hat, solltest d
 
 [Video: videos/2_1_06-008-M.mp4](videos/2_1_06-008-M.mp4)
 
+*Ich überhole*
+
 **Optionen:**
 - A. - nur, wenn ich die dafür erforderliche Strecke übersehen kann
 - B. - erst dann, wenn kein Fahrzeug entgegenkommt
@@ -21232,6 +21532,8 @@ Generell dürfen Sie nicht überholen, wenn die gesamte Überholstrecke nicht ei
 **Klassen:** AM, B
 
 **Sie werden überholt und der Gegenverkehr kommt gefährlich nahe. Trotzdem setzt das andere Fahrzeug den Überholvorgang fort. Wie verhalten Sie sich?**
+
+*Ich fahre äußerst rechts und*
 
 **Optionen:**
 - A. - verringere die Geschwindigkeit
@@ -21485,6 +21787,8 @@ Du solltest den Überholvorgang abbrechen, weil der Traktor nach links abbiegen 
 
 [Video: videos/2_1_06-023-M.mp4](videos/2_1_06-023-M.mp4)
 
+*Ich überhole*
+
 **Optionen:**
 - A. - nicht, da der Traktor nach links ausscheren wird
 - B. - vorsichtig, da der Traktor mich dazu auffordert
@@ -21558,6 +21862,8 @@ Da sich ein Fahrzeug auf deinem Fahrstreifen befindet, solltest du sofort bremse
 
 [Video: videos/2_1_06-026-M.mp4](videos/2_1_06-026-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Motorrads
 - B. - Straßenverlaufs
@@ -21584,6 +21890,8 @@ Wegen des Motorrads (Gegenverkehr) und des Straßenverlaufs und der daraus resul
 
 [Video: videos/2_1_06-027-M.mp4](videos/2_1_06-027-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Motorrads
 - B. - [roten Pkws]
@@ -21606,6 +21914,8 @@ In diesem Moment fährt ein Motorradfahrer an dem Traktor vorbei. Warten Sie bis
 **Warum dürfen Sie hier nicht überholen?**
 
 ![Question Image](images/2_1_06-028-M.png)
+
+*Weil ich*
 
 **Optionen:**
 - A. - den weiteren Straßenverlauf nicht ausreichend einsehen kann
@@ -21780,6 +22090,8 @@ Du darfst vor der Kurve nicht überholen da dein Überholweg zu lang ist, um bei
 ![Question Image](images/2_1_06-103-M.png)
 
 [Video: videos/2_1_06-103-M.mp4](videos/2_1_06-103-M.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - [roten] Pkws
@@ -22010,6 +22322,8 @@ Der weiße Pkw möchte nach links abbiegen und da du nicht weist, ob dieser anha
 
 [Video: videos/2_1_07-009-M.mp4](videos/2_1_07-009-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - [grünen Fahrzeugs]
 - B. - Motorrads
@@ -22190,6 +22504,8 @@ Der gelbe Pkw kommt Ihnen als Falschfahrer auf der Autobahn entgegen. Fahren Sie
 
 [Video: videos/2_1_07-022-M.mp4](videos/2_1_07-022-M.mp4)
 
+*Ich muss*
+
 **Optionen:**
 - A. - die Geschwindigkeit weiter verringern
 - B. - bremsbereit sein
@@ -22316,6 +22632,8 @@ Die abrupten Brems- und Lenkmanöver des vorausfahrenden Pkws sind gefährlich. 
 **Klassen:** A, A1, A2, AM, B, A80
 
 **Was müssen Sie beim Befahren von schmalen Alleen beachten?**
+
+*Auf schmalen Alleen*
 
 **Optionen:**
 - A. - kann ich Kurven häufig schlecht einsehen
@@ -22449,6 +22767,8 @@ Nach der Faustformel vervierfacht sich der Bremsweg, wenn sich die Geschwindigke
 
 **Beim Verlassen einer Ortschaft erhöhen ein ca. 15 m vorausfahrendes Fahrzeug und Sie die Geschwindigkeit von 50 km/h auf 100 km/h. Wie sollten Sie Ihren Sicherheitsabstand gegenüber dem Vorausfahrenden ändern?**
 
+*Ich sollte den Sicherheitsabstand*
+
 **Optionen:**
 - A. - auf mindestens 50 m erhöhen
 - B. - unverändert beibehalten
@@ -22548,6 +22868,8 @@ Da sich die linke Fahrspur verengt und das Fahrzeug links neben dir auf dieser b
 ![Question Image](images/2_1_07-114-M.png)
 
 [Video: videos/2_1_07-114-M.mp4](videos/2_1_07-114-M.mp4)
+
+*Dass der*
 
 **Optionen:**
 - A. - Motorradfahrer abbremst
@@ -22673,6 +22995,8 @@ Ist ein Zusammenstoß mit einem Tier nicht mehr vermeidbar, ist die Fahrtrichtun
 ![Question Image](images/2_1_07-120-M.png)
 
 [Video: videos/2_1_07-120-M.mp4](videos/2_1_07-120-M.mp4)
+
+*Ich muss*
 
 **Optionen:**
 - A. - den Sicherheitsabstand durch Bremsen wiederherstellen
@@ -22844,6 +23168,8 @@ Ein vor Ihnen fahrender Pkw parkt ein. Sie müssen Ihre Geschwindigkeit verringe
 
 **Sie fahren in eine Rechtskurve. Ein Motorradfahrer kommt Ihnen mit hoher Geschwindigkeit entgegen. Mit welchen Gefahren müssen Sie rechnen?**
 
+*Der Motorradfahrer*
+
 **Optionen:**
 - A. - ragt wegen starker Schräglage in meinen Fahrstreifen hinein
 - B. - schneidet die Kurve und befährt meinen Fahrstreifen
@@ -22865,6 +23191,8 @@ Während Sie in eine Rechtskurve einfahren, fährt der entgegenkommende Motorrad
 **Klassen:** AM, B, L, T
 
 **In einer schmalen Straße wollen Sie in einer Steigung Radfahrer überholen. Wie verhalten Sie sich?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - größeren Seitenabstand einhalten
@@ -23312,6 +23640,8 @@ Der weiße Pkw auf dem linken Fahrstreifen darf nicht rechts überholt werden. H
 
 [Video: videos/2_1_08-024-M.mp4](videos/2_1_08-024-M.mp4)
 
+*Ich wechsle*
+
 **Optionen:**
 - A. - den Fahrstreifen nicht, da [der rote Pkw] bereits wechselt
 - B. - in den mittleren Fahrstreifen, da mein Überholvorgang abgeschlossen ist
@@ -23480,6 +23810,8 @@ Würdest du erst bei der Kurve abbremsen, könntest du deine Geschwindigkeit nic
 **Klassen:** A, A1, A2, B, A80
 
 **Warum sollten Sie auf Autobahnen die Richtgeschwindigkeit von 130 km/h einhalten?**
+
+*Weil dadurch*
 
 **Optionen:**
 - A. - Unfälle vermieden werden können
@@ -23650,6 +23982,8 @@ Rechtzeitige Pausen beugen einer Übermüdung vor. Gymnastische Übungen in der 
 
 **Welche Gefahr kann bei der Nutzung von Fahrerassistenzsystemen bestehen?**
 
+*Der Fahrzeugführer kann*
+
 **Optionen:**
 - A. - falsche Erwartungen an die Systeme haben
 - B. - zu wenig auf das Verkehrsgeschehen achten
@@ -23694,6 +24028,8 @@ Die Nutzung elektronischer Geräte (Konzentration abgelenkt) während der Fahrt 
 **Klassen:** A, A1, A2, AM, B, A80
 
 **Welche Ursache führt bei jungen Fahrern häufig zu sogenannten Disco-Unfällen?**
+
+*Die Fahrer merken nicht, dass sie*
 
 **Optionen:**
 - A. - übermüdet sind
@@ -23786,6 +24122,8 @@ Das Telefonieren während der Fahrt ist nur über eine Freisprechanlage erlaubt.
 
 **Wann sollten Sie Ihre Fahrt unterbrechen?**
 
+*Wenn ich*
+
 **Optionen:**
 - A. - einen im Fahrzeug heruntergefallenen Gegenstand aufheben möchte
 - B. - merke, dass meine Konzentration nachlässt
@@ -23854,6 +24192,8 @@ Ein/e gute/r Kfz-FahrerIn hält die Verkehrsvorschriften ein und zeichnet sich d
 
 **Nachdem Sie längere Zeit auf einer Landstraße einem sehr langsam fahrenden Pkw folgen mussten, können Sie endlich überholen. Wie verhalten Sie sich?**
 
+*Nach dem Überholen*
+
 **Optionen:**
 - A. - schere ich mit ausreichendem Abstand ein, um den anderen Fahrer nicht zu behindern
 - B. - bremse ich kurz ab, um den anderen Fahrer auf sein langsames Fahren hinzuweisen
@@ -23919,6 +24259,8 @@ Wütend ins Auto zu steigen, kann Ihre Fahrweise negativ beeinflussen. Wenn Sie 
 
 **Sie sind durch eine Gefahrbremsung nur knapp einem Verkehrsunfall entgangen. Ihre Hände und Knie zittern. Ihr Fahrziel ist noch weit entfernt. Was sollten Sie tun?**
 
+*Ich fahre vorsichtig bis*
+
 **Optionen:**
 - A. - zur nächsten Haltemöglichkeit weiter, um mich dort zu beruhigen
 - B. - zu meinem Fahrziel weiter, um mich dort in Ruhe zu erholen
@@ -23960,6 +24302,8 @@ Nach einem langen Arbeitstag sind Sie meist nicht mehr voll leistungsfähig und 
 **Klassen:** A, A1, A2, AM, B, C, C1, D, D1, L, Mofa, T, A80
 
 **Woran erkennt man einen guten Fahrzeugführer?**
+
+*Ein guter Fahrzeugführer*
 
 **Optionen:**
 - A. - zeichnet sich durch eine ruhige und gelassene Fahrweise aus
@@ -24031,6 +24375,8 @@ Eine defensive Fahrweise kann Unfälle vermeiden.
 **Klassen:** A, A1, A2, B, A80
 
 **Warum kann das Fahren unter Zeitdruck gefährlich sein?**
+
+*Weil bei Fahrten unter Zeitdruck häufig*
 
 **Optionen:**
 - A. - Gefahren unterschätzt werden
@@ -24232,6 +24578,8 @@ Sie sollten auf jeden Fall warten, bis sich eine sichere Situation zum Überhole
 
 **Welche Ursachen führen häufig bei nächtlichen Freizeitfahrten am Wochenende zu Verkehrsunfällen?**
 
+*Jugendliche, die ein Fahrzeug führen, haben oft*
+
 **Optionen:**
 - A. - wenig Fahrerfahrung bei Dunkelheit
 - B. - wenig Vertrautheit mit voll besetzten Fahrzeugen
@@ -24253,6 +24601,8 @@ Als häufige Ursachen für Unfälle bei nächtlichen Freizeitfahrten am Wochenen
 **Klassen:** A, A1, A2, B, A80
 
 **Sie sind unter Zeitdruck. Worauf müssen Sie achten?**
+
+*Ich bekämpfe das Bedürfnis*
 
 **Optionen:**
 - A. - die Geschwindigkeit zu überschreiten
@@ -24407,6 +24757,8 @@ Hier gilt: Ruhe bewahren! Bleiben Sie gelassen und versuchen Sie nicht, dem Drä
 **Klassen:** B
 
 **Fünf junge Freunde fahren im Auto zu einer Freizeitveranstaltung. Die Stimmung ist ausgelassen. Welche Gefahren können dadurch entstehen?**
+
+*Der Fahrer wird*
 
 **Optionen:**
 - A. - vom Verkehrsgeschehen abgelenkt
@@ -24566,6 +24918,8 @@ Durch einen kurzen Sekundenschlaf entstehen häufig verheerende Unfälle. Wenn S
 **Klassen:** B
 
 **Ihr Beifahrer möchte mit Ihnen während der Fahrt diskutieren. Wie sollten Sie sich verhalten?**
+
+*Ich konzentriere mich auf*
 
 **Optionen:**
 - A. - meine Fahrtätigkeit
@@ -24941,6 +25295,8 @@ Wird mit einem Lkw mit einer zulässigen Gesamtmasse von 3,0t mit einem Anhänge
 
 **Sie fahren bei guter Sicht auf einer gut ausgebauten Straße. Innerhalb welcher Strecke müssen Sie anhalten können?**
 
+*Innerhalb der*
+
 **Optionen:**
 - A. - von mir übersehbaren Strecke
 - B. - halben von mir übersehbaren Strecke
@@ -24961,6 +25317,8 @@ Bei guter Sicht auf einer ausgebauten Straße müssen Sie innerhalb der für Sie
 **Klassen:** A, A1, A2, AM, B, T, A80
 
 **Sie fahren bei Dunkelheit auf einer gut ausgebauten Landstraße und nutzen das Abblendlicht. Innerhalb welcher Strecke müssen Sie anhalten können?**
+
+*Innerhalb der Reichweite des*
 
 **Optionen:**
 - A. - Abblendlichts
@@ -25156,6 +25514,8 @@ Auf Bundesstraßen gilt die zulässige Höchstgeschwindigkeit von 80 km/h. Nur a
 
 **Sie haben auf einer Landstraße abgeblendet. Innerhalb welcher Strecke müssen Sie anhalten können?**
 
+*Innerhalb der Reichweite des*
+
 **Optionen:**
 - A. - Abblendlichts
 - B. - Fernlichts
@@ -25176,6 +25536,8 @@ Sie dürfen nur so schnell fahren, dass Sie auch innerhalb der übersehbaren Str
 **Klassen:** A, A1, A2, B, A80
 
 **Für welche Kraftfahrzeuge gilt auf Autobahnen die Richtgeschwindigkeit?**
+
+*Für alle*
 
 **Optionen:**
 - A. - Pkws
@@ -25368,6 +25730,8 @@ StVO § 4 Abs. 2: "Kraftfahrzeuge, für die eine besondere Geschwindigkeitsbesch
 
 ![Question Image](images/2_2_04-105-M.png)
 
+*Der Abstand*
+
 **Optionen:**
 - A. - ist angemessen, weil der überholende Pkw vor mir einscheren kann
 - B. - zum überholenden Pkw muss nach dessen Einscheren wiederhergestellt werden
@@ -25389,6 +25753,8 @@ Der Abstand zum Vorausfahrenden Fahrzeug muss in der Regel so groß sein, dass d
 **Klassen:** B
 
 **Sie fahren einen schwer beladenen Pkw. Warum sollten Sie einen größeren Sicherheitsabstand zu vorausfahrenden Fahrzeugen einhalten?**
+
+*Weil sich*
 
 **Optionen:**
 - A. - der Bremsweg verlängern kann
@@ -25531,6 +25897,8 @@ Sie dürfen auf den Fahrstreifen der Gegenfahrbahn fahren, wenn Sie eine Überho
 
 [Video: videos/2_2_05-012.mp4](videos/2_2_05-012.mp4)
 
+*Dass der*
+
 **Optionen:**
 - A. - blaue Pkw zum Überholen ansetzt
 - B. - Überholvorgang des grünen Lkws länger dauert
@@ -25557,6 +25925,8 @@ Sie müssen sich ggf. darauf einstellen, dass Sie jetzt nicht überholen können
 
 [Video: videos/2_2_05-013.mp4](videos/2_2_05-013.mp4)
 
+*Auf den*
+
 **Optionen:**
 - A. - Radfahrer
 - B. - roten Pkw
@@ -25581,6 +25951,8 @@ In dieser Situation müssen Sie als Kfz-FahrerIn auf den Radfahrer achten, der s
 ![Question Image](images/2_2_05-014-M.png)
 
 [Video: videos/2_2_05-014-M.mp4](videos/2_2_05-014-M.mp4)
+
+*Wegen des*
 
 **Optionen:**
 - A. - Motorrads
@@ -25631,6 +26003,8 @@ Sie müssen mit dem Überholvorgang warten, bis der/die vor Ihnen fahrende Fahrz
 ![Question Image](images/2_2_05-017.png)
 
 [Video: videos/2_2_05-017.mp4](videos/2_2_05-017.mp4)
+
+*Ich überhole die Straßenbahn*
 
 **Optionen:**
 - A. - nicht
@@ -25705,6 +26079,8 @@ Der Bus hat das Warnblinklicht eingeschaltet und befindet sich noch in der Anfah
 
 [Video: videos/2_2_05-020-M.mp4](videos/2_2_05-020-M.mp4)
 
+*Ich muss*
+
 **Optionen:**
 - A. - meine Geschwindigkeit wesentlich erhöhen
 - B. - meine Überholabsicht durch Blinken anzeigen
@@ -25758,6 +26134,8 @@ Der Traktor scheint auf den Feldweg auf der rechten Seite abbiegen zu wollen. Bl
 ![Question Image](images/2_2_05-102-M.png)
 
 [Video: videos/2_2_05-102-M.mp4](videos/2_2_05-102-M.mp4)
+
+*Ich überhole*
 
 **Optionen:**
 - A. - mit wesentlich höherer Geschwindigkeit
@@ -25885,6 +26263,8 @@ In Deutschland gilt das Rechtsfahrgebot. Da kein Fahrzeug vor dir ist, das langs
 
 [Video: videos/2_2_07-005.mp4](videos/2_2_07-005.mp4)
 
+*Durch einen Fahrstreifenwechsel des*
+
 **Optionen:**
 - A. - gelben Lkws
 - B. - grünen Lkws
@@ -25985,6 +26365,8 @@ Sie befahren den mittleren Fahrstreifen und müssen in dieser Situation auf dem 
 
 [Video: videos/2_2_07-009.mp4](videos/2_2_07-009.mp4)
 
+*Dass der*
+
 **Optionen:**
 - A. - graue Pkw auf den mittleren Fahrstreifen wechseln wird
 - B. - gelbe Lkw vor mir zum Überholen ausscheren wird
@@ -26055,6 +26437,8 @@ Das Reißverschlussverfahren ist anzuwenden wenn ein Fahrstreifen nicht weiter b
 
 ![Question Image](images/2_2_07-012-M.png)
 
+*Der Seitenstreifen*
+
 **Optionen:**
 - A. - muss wie ein rechter Fahrstreifen genutzt werden
 - B. - darf nur bei einer Panne genutzt werden
@@ -26077,6 +26461,8 @@ Das Verkehrszeichen gibt an, dass der Seitenstreifen wie der Rechtefahrstreifen 
 **Was gilt in dieser Situation für die Nutzung des Seitenstreifens?**
 
 ![Question Image](images/2_2_07-013-M.png)
+
+*Der Seitenstreifen*
 
 **Optionen:**
 - A. – darf nur bei einer Panne genutzt werden
@@ -26154,6 +26540,8 @@ Sie dürfen weder auf Autobahnen noch auf Kraftfahrstraßen Ihr Fahrzeug wenden.
 
 [Video: videos/2_2_09-002-M.mp4](videos/2_2_09-002-M.mp4)
 
+*Wegen des*
+
 **Optionen:**
 - A. - Motorrads
 - B. - Pkws
@@ -26178,6 +26566,8 @@ Als Linksabbieger haben Sie generell allen in Ihrer Fahrtrichtung oder Ihnen Ent
 ![Question Image](images/2_2_09-003-M.png)
 
 [Video: videos/2_2_09-003-M.mp4](videos/2_2_09-003-M.mp4)
+
+*Ich biege*
 
 **Optionen:**
 - A. - ab, nachdem mich das [rote] Fahrzeug überholt hat
@@ -26270,6 +26660,8 @@ Wenn du in einer Einbahnstraße nach links abbiegen willst, solltest du dich mö
 **Klassen:** B
 
 **Wie verhalten Sie sich beim Rückwärtsfahren richtig?**
+
+*Ich schaue nach hinten und*
 
 **Optionen:**
 - A. - sichere den Verkehrsraum zusätzlich durch einen Rundumblick
@@ -26444,6 +26836,8 @@ Das Parken eines Anhängers mit einer zulässigen Gesamtmasse von mehr als 2 t i
 
 **Worauf müssen Sie achten, wenn Sie einen Anhänger ohne Zugfahrzeug parken?**
 
+*Der Anhänger darf auf*
+
 **Optionen:**
 - A. - öffentlichen Straßen nicht länger als 2 Wochen geparkt werden
 - B. - entsprechend gekennzeichneten Parkplätzen länger als 2 Wochen geparkt werden
@@ -26605,6 +26999,8 @@ Wird beim Parken ein Mindestabstand von 3 Metern zur Fahrstreifenbegrenzungslini
 **Klassen:** A, A1, A2, AM, B, A80
 
 **Eine Parkuhr ist noch nicht abgelaufen. Wie verhalten Sie sich?**
+
+*Sie dürfen die Restparkzeit*
 
 **Optionen:**
 - A. - ausnutzen, ohne die Parkuhr erneut zu betätigen
@@ -26784,6 +27180,8 @@ Als Kfz-Fahrer/in sollten Sie darauf achten, dass Kinder direkt auf der Gehwegse
 
 **Worauf sollten Sie Mitfahrer vor dem Aussteigen hinweisen?**
 
+*Darauf, dass*
+
 **Optionen:**
 - A. - nach links der fließende Verkehr zu beachten ist
 - B. - nach rechts auf Fußgänger zu achten ist
@@ -26833,6 +27231,8 @@ Wer ein- oder aussteigt, muss sich so verhalten, dass eine Gefährdung anderer V
 
 ![Question Image](images/2_2_14-108-M.png)
 
+*Ich beobachte den von hinten nahenden Verkehr*
+
 **Optionen:**
 - A. - im linken Außenspiegel vor dem Öffnen der Tür
 - B. - durch einen Schulterblick nach links vor dem Öffnen der Tür
@@ -26876,6 +27276,8 @@ Du musst sicherstellen, dass unbefugte dein Fahrzeug nicht benutzen. Zieh desha
 **Klassen:** B
 
 **Sie möchten ein Kind aus Ihrem Pkw aussteigen lassen. Was sollten Sie dabei beachten?**
+
+*Das Kind sollte*
 
 **Optionen:**
 - A. - auf der Gehwegseite aussteigen
@@ -26944,6 +27346,8 @@ Verwenden Sie beim Abschleppen eines Fahrzeugs mit Bremskraftverstärker möglic
 **Klassen:** B
 
 **Ein Pkw mit Servolenkung ist mit Motorschaden liegen geblieben und soll abgeschleppt werden. Was ist richtig?**
+
+*Die Lenkung am liegen gebliebenen Pkw*
 
 **Optionen:**
 - A. - geht wesentlich schwerer
@@ -27052,6 +27456,8 @@ Beim Abschleppen darf der Abstand zwischen dem Zugfahrzeug und dem geschleppten 
 
 **Ihr Pkw hat auf der Autobahn eine Reifenpanne. Wie müssen Sie sich verhalten?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - das Warnblinklicht einschalten und möglichst weit rechts anhalten
 - B. - das Warndreieck in etwa 100 m Entfernung aufstellen
@@ -27074,6 +27480,8 @@ Bleibt Ihr Fahrzeug auf einer mehrspurigen Fahrbahn aufgrund einer Reifenpanne a
 
 **Ihr Pkw hat einen Defekt und ist nicht mehr fahrbereit. Was ist beim Abschleppen zu beachten?**
 
+*Während des Abschleppens ist*
+
 **Optionen:**
 - A. - bei Ausfall des Motors die aufzubringende Kraft am Bremspedal erheblich höher
 - B. - nach Möglichkeit eine Abschleppstange zu benutzen
@@ -27095,6 +27503,8 @@ Bedenken Sie, dass ohne Funktion des Motors auch die Bremskraftunterstützung de
 **Klassen:** B
 
 **Ihr Pkw hat einen Defekt und ist nicht mehr fahrbereit. Was ist beim Abschleppen zu beachten?**
+
+*Während des Abschleppens*
 
 **Optionen:**
 - A. - ist an beiden Fahrzeugen Warnblinklicht einzuschalten
@@ -27212,6 +27622,8 @@ Außerhalb geschlossener Ortschaften dürfen Sie als Kfz-FahrerIn die Lichthupe 
 
 **Wann müssen Sie an Ihrem Kraftfahrzeug das Warnblinklicht einschalten?**
 
+*Wenn mein Kraftfahrzeug*
+
 **Optionen:**
 - A. - an einer unübersichtlichen Stelle eine Panne hat
 - B. - abgeschleppt wird
@@ -27302,6 +27714,8 @@ Der/die Kfz-FahrerIn muss an seinem eigenen Fahrzeug das Abblendlicht einschalte
 
 **Die hinteren Beleuchtungseinrichtungen Ihres Kraftfahrzeugs sind verdeckt. Was ist zu tun?**
 
+*Ein Leuchtenträger mit allen hinteren Beleuchtungseinrichtungen ist*
+
 **Optionen:**
 - A. - in jedem Fall anzubringen
 - B. - nur bei Fahrten bei Dämmerung oder Dunkelheit anzubringen
@@ -27322,6 +27736,8 @@ Sie müssen in jedem Fall einen Leuchtenträger mit sämtlichen hinteren Beleuch
 **Klassen:** A, A1, A2, AM, B, L, T, A80
 
 **Woran können Sie je nach Kraftfahrzeug erkennen, ob das Fernlicht eingeschaltet ist?**
+
+*An der*
 
 **Optionen:**
 - A. - Schalterstellung
@@ -27366,6 +27782,8 @@ In Deutschland ist es vorgeschrieben das Abblendlicht bei Dunkelheit einzuschalt
 
 **Woran können Sie erkennen, ob das Fernlicht eingeschaltet ist?**
 
+*An der*
+
 **Optionen:**
 - A. - blauen Kontrollleuchte
 - B. - grünen Kontrollleuchte
@@ -27386,6 +27804,8 @@ Die blaue Kontrollleuchte weist auf das eingeschaltete Fernlicht hin.
 **Klassen:** B
 
 **Wann dürfen Sie auch am Tage Nebelscheinwerfer einschalten?**
+
+*Bei erheblicher Sichtbehinderung durch*
 
 **Optionen:**
 - A. - Nebel oder Schneefall
@@ -27515,6 +27935,8 @@ Mit Begrenzungsleuchten allein dürfen Sie als Kfz-FahrerIn unter keinen Umstän
 
 **Wann müssen Sie auch am Tage mit Abblendlicht fahren?**
 
+*Bei erheblicher Sichtbehinderung durch*
+
 **Optionen:**
 - A. - Nebel oder Schneefall
 - B. - Regen
@@ -27602,6 +28024,8 @@ Durch die falsche Einstellung der Scheinwerfer können die Leuchten nicht vollst
 **Klassen:** B
 
 **Welche Funktion soll der Fernlichtassistent bei Dunkelheit erfüllen?**
+
+*Der Fernlichtassistent*
 
 **Optionen:**
 - A. - blendet das Fernlicht bei Gegenverkehr rechtzeitig ab
@@ -27889,6 +28313,8 @@ Auf einem Einfädelungsstreifen, vormals Beschleunigungsstreifen genannt, ist es
 
 [Video: videos/2_2_18-013.mp4](videos/2_2_18-013.mp4)
 
+*Ich fahre auf meinem Fahrstreifen möglichst*
+
 **Optionen:**
 - A. - weit nach rechts
 - B. - weit nach links
@@ -27936,6 +28362,8 @@ Sie wollen die Autobahn verlassen. Sie sehen, dass in Ihrer beabsichtigten Ausfa
 **Wie müssen Sie sich verhalten, wenn sich auf dieser Straße ein Stau bildet?**
 
 ![Question Image](images/2_2_18-015-M.png)
+
+*Ich fahre innerhalb meines Fahrstreifens*
 
 **Optionen:**
 - A. - möglichst weit links
@@ -28032,6 +28460,8 @@ Sowohl der beleuchtete Blinkpfeil als auch das Schild weißen auf einen Spurwech
 **Klassen:** A, A1, A2, B, C, C1, D, D1, C1E, D1E, DE, A80
 
 **Wie müssen Sie sich in einem Stau auf Autobahnen und auf Kraftfahrstraßen mit zwei Fahrstreifen für eine Richtung verhalten?**
+
+*Ich muss auf dem*
 
 **Optionen:**
 - A. - rechten Fahrstreifen möglichst weit rechts fahren
@@ -28137,6 +28567,8 @@ Verringere deine Geschwindigkeit und ermögliche dem blauen Pkw, auf die Autobah
 
 [Video: videos/2_2_18-024-M.mp4](videos/2_2_18-024-M.mp4)
 
+*Der auf meinem Fahrstreifen vor mir fahrende Lkw wird*
+
 **Optionen:**
 - A. - abbremsen
 - B. - auf dem mittleren Fahrstreifen bleiben
@@ -28227,6 +28659,8 @@ Fahren Sie bis zur nächsten Ausfahrt weiter und verlassen Sie die Autobahn dort
 
 ![Question Image](images/2_2_18-104-M.png)
 
+*Der Assistent*
+
 **Optionen:**
 - A. - warnt vor einer Kollision mit einem Fahrzeug auf dem mittleren Fahrstreifen
 - B. - führt selbstständig einen Spurwechsel durch
@@ -28273,6 +28707,8 @@ Laut StVO § 18 Autobahnen und Kraftfahrstraßen gilt:
 
 **Warum sollte bei Autobahnfahrten der Verkehrsfunk eingeschaltet sein?**
 
+*Weil der Verkehrsfunk*
+
 **Optionen:**
 - A. - vor Geisterfahrern warnt
 - B. - über Staus informiert
@@ -28297,6 +28733,8 @@ Weil der Verkehrsfunk vor Geisterfahrern warnt und über Staus informiert. Vorge
 **Klassen:** B
 
 **Warum ist es gefährlich, wenn Personen auf den hinteren Sitzen die Sicherheitsgurte nicht benutzen?**
+
+*Bei einem Aufprall*
 
 **Optionen:**
 - A. - kann es schon bei niedrigen Geschwindigkeiten zu Verletzungen kommen
@@ -28516,6 +28954,8 @@ Die Frontairbags schützen den/die Kfz-FahrerIn und den/die BeifahrerIn auf dem 
 
 ![Question Image](images/2_2_21-113.png)
 
+*Auf einem so gekennzeichneten Beifahrerplatz mit betriebsbereitem Airbag*
+
 **Optionen:**
 - A. - darf kein Kindersitz entgegen der Fahrtrichtung angebracht werden
 - B. - darf ein Kindersitz nur in Fahrtrichtung angebracht werden
@@ -28644,6 +29084,8 @@ Personen auf der Ladefläche oder in Laderäumen von Kraftfahrzeugen mitzunehmen
 
 **Wie können Sie verhindern, dass ein Kind während der Fahrt eine hintere Tür öffnet?**
 
+*Ich aktiviere*
+
 **Optionen:**
 - A. - die Kindersicherung der hinteren Türen
 - B. - die Zentralverriegelung
@@ -28756,6 +29198,8 @@ Um die maximale Schutzwirkung des Sicherheitsgurtes sicherzustellen, muss dieser
 
 **Was sollten Sie vor Fahrtantritt prüfen?**
 
+*Ich prüfe, ob*
+
 **Optionen:**
 - A. - jede mitfahrende Person den Sicherheitsgurt angelegt hat
 - B. - ich eine ausreichende Verkehrsbeobachtung sicherstellen kann
@@ -28832,6 +29276,8 @@ Für die sichere Beförderung eines Rollstuhles sollten einige Punkte beachtet w
 **Klassen:** B
 
 **Welche Bedeutung haben weiße Tafeln mit einem schwarzen "A" an einem Lkw?**
+
+*Der Lkw*
 
 **Optionen:**
 - A. - transportiert Abfall
@@ -29091,6 +29537,8 @@ Wenn du dein Fahrzeug belädst, achte bitte darauf, dass die Ladung, die mehr al
 
 **Was haben Sie zu beachten, wenn Sie Ladung transportieren möchten?**
 
+*Die Ladung*
+
 **Optionen:**
 - A. - muss gesichert sein
 - B. - darf keinen vermeidbaren Lärm verursachen
@@ -29225,6 +29673,8 @@ Die Anti-Rutschmatte verhindert das Rutschen der Ladung. Die Spanngurte sind fü
 
 **Was sollten Sie bei der Beladung eines Kofferraums mit Gepäck beachten?**
 
+*Ich sollte*
+
 **Optionen:**
 - A. - das Warndreieck leicht zugänglich verstauen
 - B. - schweres Gepäck weit unten verstauen
@@ -29266,6 +29716,8 @@ Bei Wegstrecken bis zu 100 Kilometer darf die Ladung bis zu 3 Meter nach hi
 
 **Worauf sollten Sie sich einstellen, wenn Sie auf dem Dach Ihres Pkws Ladung befördern?**
 
+*Der Pkw kann*
+
 **Optionen:**
 - A. - sich in Kurven stärker zur Seite neigen
 - B. - empfindlicher gegenüber Seitenwind reagieren
@@ -29288,6 +29740,8 @@ Durch die Beladung des Dachs verbraucht man wesentlich mehr Kraftstoff. Der Grun
 **Klassen:** B
 
 **Sie transportieren mit einem Kleintransporter Möbel. Während einer Pause stellen Sie fest, dass ein Zurrgurt stark beschädigt ist. Unter welcher Bedingung dürfen Sie weiterfahren?**
+
+*Wenn ich*
 
 **Optionen:**
 - A. - den Zurrgurt ausgetauscht habe
@@ -29312,6 +29766,8 @@ Laut StVO gilt: "§ 22 (1) Die Ladung einschließlich Geräte zur Ladungssiche
 **Klassen:** B
 
 **Was ist beim Transport von Pedelecs auf einem Hecktragesystem für die Anhängekupplung zu beachten?**
+
+*Für das hohe Gewicht der Pedelecs muss*
 
 **Optionen:**
 - A. - das Hecktragesystem geeignet sein
@@ -29408,6 +29864,8 @@ Bei amtlichen Kennzeichen ist wichtig, dass sie an der vorgeschriebenen Stelle a
 
 **Was ist vorgeschrieben, wenn die Haftpflichtversicherung Ihres Fahrzeugs erloschen ist?**
 
+*Das Fahrzeug*
+
 **Optionen:**
 - A. - darf im Straßenverkehr nicht mehr benutzt werden
 - B. - muss bei der Zulassungsstelle abgemeldet werden
@@ -29473,6 +29931,8 @@ Sie müssen es aushalten, das Mobiltelefon weiter klingeln zu lassen. Das Aufneh
 
 **Welche Änderung müssen Sie als Fahrzeughalter der zuständigen Zulassungsbehörde unverzüglich melden?**
 
+*Eine Änderung*
+
 **Optionen:**
 - A. - meines Wohnsitzes
 - B. - meines Namens
@@ -29494,6 +29954,8 @@ Wenn Sie Ihren Namen oder Ihren Wohnort ändern, müssen Sie das der Zulassungsb
 **Klassen:** A, A1, A2, B, L, T, A80
 
 **Sie sind neuer Halter eines zugelassenen Fahrzeugs. Was müssen Sie tun?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - die Zulassungsbehörde über den Halterwechsel informieren
@@ -29695,6 +30157,8 @@ Um Ihren Wohnanhänger vor dem Wegrollen zu schützen, müssen Sie die Unterlegk
 
 **Ihr Fahrzeug ist eingeschneit. Was müssen Sie tun, bevor Sie losfahren?**
 
+*Ich muss Eis und Schnee*
+
 **Optionen:**
 - A. - von den Scheiben entfernen
 - B. - von den Spiegeln entfernen
@@ -29717,6 +30181,8 @@ Eis und Schnee sollte von allen genannten Stellen entfernt werden. Schnee auf de
 **Klassen:** B, C, C1, CE, D, D1, L, T, C1E, D1E, DE
 
 **Ihr Fahrzeug ist eingeschneit. Was müssen Sie tun, bevor Sie losfahren?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - Eis und Schnee von den Scheiben und Spiegeln entfernen
@@ -29785,6 +30251,8 @@ Solltest du trotz vorhandener Freisprecheinrichtung ein schwieriges Gespräch ha
 
 **Sie möchten Ihr im Kraftfahrzeug befestigtes Smartphone als Navigationsgerät nutzen. Was sollten Sie beachten?**
 
+*Ich sollte*
+
 **Optionen:**
 - A. - das Fahrtziel bei stehendem Fahrzeug eingeben
 - B. - das Gerät möglichst nicht während der Fahrt bedienen
@@ -29807,6 +30275,8 @@ Um dich abzusichern, solltest du dein Fahrtziel bei stehendem Fahrzeug eingeben 
 **Klassen:** B, C, C1, D, D1, L, T
 
 **Während der Fahrt bekommen Sie einen Anruf. Was müssen Sie beachten?**
+
+*Ich darf telefonieren, wenn*
 
 **Optionen:**
 - A. - das Telefon hierzu nicht gehalten wird
@@ -29856,6 +30326,8 @@ Eine freie Sicht sollte bei jeder Fahrt sichergestellt werden. Dies beinhaltet n
 
 **Was ist die Hauptfunktion der Kopfstütze im Pkw?**
 
+*Die Kopfstütze*
+
 **Optionen:**
 - A. - erhöht die Sicherheit für die Insassen
 - B. - verbessert die Sitzposition
@@ -29898,6 +30370,8 @@ Indem du die Luftzirkulation an der Scheibe erhöhst, kannst du dem Beschlagen d
 **Klassen:** B, C, C1, CE, D, D1, L, T
 
 **Ihr Kraftfahrzeug ist eingeschneit. Wie müssen Sie sich vor Fahrtantritt verhalten?**
+
+*Ich muss Schnee*
 
 **Optionen:**
 - A. - vom Nummernschild entfernen
@@ -29946,6 +30420,8 @@ Bevor du losfährst, musst du den Schnee vom gesamten Fahrzeug entfernen, da die
 
 **Sie möchten bei winterlichen Witterungsverhältnissen eine Fahrt antreten. Was müssen Sie beachten?**
 
+*Schnee und Eis auf dem Fahrzeugdach können beim Herabfallen*
+
 **Optionen:**
 - A. - Unfälle verursachen
 - B. - andere Fahrzeuge beschädigen
@@ -29968,6 +30444,8 @@ Bevor du losfährst, musst du den Schnee vom gesamten Fahrzeug entfernen, da die
 **Klassen:** B
 
 **Wer darf ein Mobiltelefon ohne Freisprecheinrichtung während der Fahrt nicht benutzen?**
+
+*Fahrzeugführer von:*
 
 **Optionen:**
 - A. - Pkws
@@ -30131,6 +30609,8 @@ Wenn Sie eine Straße aufgrund der Ausfahrt aus einem unbefestigten Gelände erh
 
 **Was müssen Sie tun, um eine Gefährdung anderer durch von Ihrem Fahrzeug gefallene Ausrüstungs- oder Ladungsteile zu verhindern?**
 
+*Je nach Situation*
+
 **Optionen:**
 - A. - die Teile selbst beseitigen
 - B. - die Gefahrstelle absichern und umgehend Straßendienst oder Polizei verständigen
@@ -30256,6 +30736,8 @@ Du sollest die Polizei verständigen, deinen Unfall schildern und deinen genauen
 
 **Warum sollten Sie während der Fahrt stets den Europäischen Unfallbericht mitführen?**
 
+*Weil der Europäische Unfallbericht im Falle eines Unfalls*
+
 **Optionen:**
 - A. - die Unfallaufnahme mit fremdsprachigen Unfallbeteiligten erleichtert
 - B. - eine selbstständige Unfallaufnahme durch die Beteiligten ermöglicht
@@ -30277,6 +30759,8 @@ Der Europäische Unfallbericht sollte stets mitgeführt werden, da er die Unfall
 **Klassen:** B
 
 **Welche Funktion erfüllt das eCall-System im Falle eines schweren Unfalls?**
+
+*Das eCall-System übermittelt automatisch*
 
 **Optionen:**
 - A. - die Position des Kraftfahrzeugs
@@ -30414,6 +30898,8 @@ Da die Ampel schon länger auf Grün steht, kann sie jeden Moment umschalten. Fa
 
 ![Question Image](images/2_2_37-006.png)
 
+*Ich muss*
+
 **Optionen:**
 - A. - anhalten
 - B. - abbiegen
@@ -30459,6 +30945,8 @@ Die Dauerlichtzeichen (über dem Fahrstreifen oben angebracht) sperren den Fahrs
 **Was bedeuten diese Dauerlichtzeichen?**
 
 ![Question Image](images/2_2_37-008.png)
+
+*Fahrzeuge auf Fahrstreifen*
 
 **Optionen:**
 - A. - 1 dürfen diesen weiter befahren
@@ -30780,6 +31268,8 @@ Handelt es sich um das Gewicht in Tonnen "t" im Hauptschild, so ist die tatsäch
 
 ![Question Image](images/2_4_41-104.png)
 
+*Für Fahrzeuge, deren*
+
 **Optionen:**
 - A. - tatsächliche Achslast 2 t überschreitet
 - B. - zulässige Achslast 2 t überschreitet
@@ -30825,6 +31315,8 @@ Das Verkehrszeichen „Verbot für Fahrzeuge über die angegebene Breite einschl
 **Durch welche Fahrzeuge können bei Missachtung dieses Verkehrszeichens schwere Unfälle entstehen?**
 
 ![Question Image](images/2_4_41-106.png)
+
+*Durch Fahrzeuge mit folgenden Abmessungen einschließlich Ladung:*
 
 **Optionen:**
 - A. Länge 8 m, Breite 2,5 m, Höhe 4 m
@@ -31061,6 +31553,8 @@ Nach diesem Verkehrszeichen gelten Vorschriften, die für den Verkehr innerhalb 
 
 ![Question Image](images/2_4_42-008-M.png)
 
+*Ich darf*
+
 **Optionen:**
 - A. - den Fahrstreifen für meine Richtung frei wählen
 - B. - auf dem rechten Fahrstreifen schneller fahren als Fahrzeuge auf dem linken Fahrstreifen
@@ -31133,6 +31627,8 @@ Dieses Verkehrszeichen signalisiert dem/der Kfz-FahrerIn, dass Fahrzeuge bis 2,8
 
 ![Question Image](images/2_4_42-103.png)
 
+*Auf eine*
+
 **Optionen:**
 - A. - Wasserstofftankstelle
 - B. - Erdgastankstelle
@@ -31156,6 +31652,8 @@ Das quadratische Verkehrsschild mit blauem Rand zeigt an, dass sich in nächster
 
 ![Question Image](images/2_4_42-104.png)
 
+*Auf eine*
+
 **Optionen:**
 - A. - Erdgastankstelle
 - B. - Wasserstofftankstelle
@@ -31178,6 +31676,8 @@ Dieses Verkehrszeichen weist Kfz-FahrerInnen auf eine Erdgastankstelle hin, an d
 **Worauf weist dieses Verkehrszeichen hin?**
 
 ![Question Image](images/2_4_42-105.png)
+
+*Auf eine*
 
 **Optionen:**
 - A. - Autogastankstelle
@@ -31247,6 +31747,8 @@ Das Verkehrszeichen P + R auf blauem Hintergrund steht für „Parken und Reisen
 **Was ist in dieser Situation richtig?**
 
 ![Question Image](images/2_4_42-109-M.png)
+
+*Ich darf den Schutzstreifen*
 
 **Optionen:**
 - A. - befahren, nachdem ich durch sorgfältige Verkehrsbeobachtung eine Gefährdung von Radfahrern ausgeschlossen habe
@@ -31459,6 +31961,8 @@ Mit ihren Fahrzeugen dürfen Kfz-FahrerInnen nur dann in eine Umweltzone einfahr
 
 **Was hat das Fahren mit Winterreifen in den Sommermonaten zur Folge?**
 
+*Es erhöht sich*
+
 **Optionen:**
 - A. - der Kraftstoffverbrauch
 - B. - der Reifenverschleiß
@@ -31526,6 +32030,8 @@ Sie sollten Ihr Fahrzeug immer in einer Waschanlage waschen. Dort wird das Schmu
 
 **Was erhöht den Kraftstoffverbrauch Ihres Fahrzeugs deutlich?**
 
+*Die Benutzung*
+
 **Optionen:**
 - A. - der Sitzheizung
 - B. - der Klimaanlage
@@ -31569,6 +32075,8 @@ Seien Sie sich bewusst, dass das schnelle Fahren mit hoher Geschwindigkeit einen
 **Klassen:** A, A1, A2, B, A80
 
 **Warum wirkt sich eine umweltbewusste Fahrweise auch günstig auf die Verkehrssicherheit aus?**
+
+*Weil beim umweltbewussten Fahren*
 
 **Optionen:**
 - A. - vorausschauend gefahren wird
@@ -31990,6 +32498,8 @@ Unnötig starkes beschleunigen führt zu hohem Kraftstoffverbrauch. Fahren Sie f
 
 **Welche Pkws, die eine ausgewiesene Umweltzone befahren, unterliegen der Kennzeichnungspflicht mit einer Feinstaub-Plakette?**
 
+*Pkws mit*
+
 **Optionen:**
 - A. - Ottomotor
 - B. - Dieselmotor
@@ -32102,6 +32612,8 @@ Bremst du nur leicht, wird per Elektromotor gebremst und die Bewegungsenergie zu
 
 **Welchen Vorteil bietet die Rekuperation an einem Elektrofahrzeug?**
 
+*Die Rekuperation*
+
 **Optionen:**
 - A. - erhöht die Reichweite
 - B. - schont die Betriebsbremsanlage
@@ -32124,6 +32636,8 @@ Rekuperation steht für „Rückgewinnung“ . So wie elektrische Energie in B
 **Klassen:** B
 
 **Ihr Pkw ist mit einer Start-Stopp-Automatik ausgerüstet. Welchen Vorteil bietet die Nutzung dieses Fahrzeugsystems für den Umweltschutz?**
+
+*Die Start-Stopp-Automatik reduziert*
 
 **Optionen:**
 - A. - den Kraftstoffverbrauch
@@ -32171,6 +32685,8 @@ Ebenso reduzierst du durch das regelmäßige Aufladen der Batterie deines Plug-i
 
 **Wie können Sie bereits bei der Planung Ihrer Fahrten zum Umweltschutz beitragen?**
 
+*Indem ich*
+
 **Optionen:**
 - A. - mehrere Fahrziele in einer Fahrt zusammenlege
 - B. - Fahrgemeinschaften mit anderen Fahrzeugnutzern bilde
@@ -32193,6 +32709,8 @@ Der Umwelt zuliebe sollten Kfz-FahrerInnen auf alle Fahrten verzichten, die nich
 **Klassen:** B
 
 **Wie durchfahren Sie sicher eine Gefällestrecke?**
+
+*Ich nehme das Gaspedal vollständig zurück und schalte*
 
 **Optionen:**
 - A. - in einen Gang, in dem ich wenig bremsen muss
@@ -32237,6 +32755,8 @@ In eine Umweltzone dürfen ohne Feinstaub-Plakette alle zwei- und dreirädrigen 
 
 **An welchen Herstellerangaben können Sie erkennen, ob Ihr Kraftfahrzeug umweltfreundlich ist?**
 
+*An den Angaben*
+
 **Optionen:**
 - A. - zum Kraftstoffverbrauch
 - B. - zur Effizienzklasse
@@ -32259,6 +32779,8 @@ Die Emissionsklasse gibt Auskunft über den Ausstoß von Schadstoffen. Die per N
 **Klassen:** A, A1, A2, AM, B, A80
 
 **Warum sind Kurzstreckenfahrten mit kaltem Motor besonders umweltschädlich?**
+
+*Weil bei Fahrten mit kaltem Motor*
 
 **Optionen:**
 - A. - mehr Kraftstoff verbraucht wird
@@ -32439,6 +32961,8 @@ Wenn Sie Ihr Fahrzeug trotz erloschener Betriebserlaubnis auf öffentlichen Stra
 
 **Wegen einer technischen Änderung an Ihrem Fahrzeug ist eine Begutachtung erfolgt. Wozu sind Sie verpflichtet?**
 
+*Ich muss das Gutachten oder die Bestätigung*
+
 **Optionen:**
 - A. - mitführen und gegebenenfalls die Zulassungsbescheinigung Teil I berichtigen lassen
 - B. - dem Fahrzeughersteller übersenden
@@ -32501,6 +33025,8 @@ Das Tieferlegen eines Pkws ist eine abnahmepflichtige Änderung, weil Veränderu
 **Klassen:** B
 
 **Sie besitzen die Fahrerlaubnis der Klasse B. Ihr Pkw hat folgende Daten: - Leermasse 1.900 kg - zulässige Gesamtmasse 2.400 kg - zulässige Anhängelast 1.500 kg Welchen Anhänger dürfen Sie mitführen?**
+
+*Einen Anhänger mit einer zulässigen Gesamtmasse von*
 
 **Optionen:**
 - A. 1.000 kg
@@ -32671,6 +33197,8 @@ Die Information, wie viel Anhängelast ein Zugfahrzeug ziehen kann, befindet sic
 
 **Sie möchten an Ihren Pkw einen Anhänger ankuppeln. Wo können Sie die Angabe über die zulässige Stützlast Ihres Pkws finden?**
 
+*In der*
+
 **Optionen:**
 - A. - Betriebsanleitung
 - B. - Zulassungsbescheinigung Teil I
@@ -32692,6 +33220,8 @@ Informationen über die zulässige Anhängelast finden Sie in Teil 1 der Zulassu
 **Klassen:** B
 
 **Sie möchten einen Anhänger mitführen. Was müssen Sie beachten?**
+
+*Die maximal zulässige*
 
 **Optionen:**
 - A. - Anhängelast des Zugfahrzeugs
@@ -32715,6 +33245,8 @@ Der Hersteller gibt vor wir hoch die maximale Stützlast, die Zuladung und die A
 **Klassen:** B
 
 **Sie fahren mit einem Anhänger auf einer Straße mit Schlaglöchern. Ihre Fahrzeugkombination schaukelt sich auf. Wie müssen Sie sich jetzt verhalten?**
+
+*Ich muss*
 
 **Optionen:**
 - A. - die Geschwindigkeit verringern, um ein Schleudern zu verhindern
@@ -32803,6 +33335,8 @@ Die Auflaufbremse wird nur aktiviert, wenn der Anhänger auf das Zugfahrzeug auf
 
 **Was ist beim Führen eines Pkws zu beachten, nachdem Sie einen Wohnanhänger angekuppelt haben?**
 
+*Durch den Wohnanhänger*
+
 **Optionen:**
 - A. - verlängert sich der Überholweg
 - B. - verschlechtert sich das Beschleunigungsvermögen
@@ -32824,6 +33358,8 @@ Beim Überholen verlängert sich dein Überholweg um die Länge des Wohnanhänge
 **Klassen:** B
 
 **Sie besitzen eine Fahrerlaubnis der Klasse B. Welchen Anhänger dürfen Sie mitführen?**
+
+*Einen Anhänger mit einer zulässigen Gesamtmasse*
 
 **Optionen:**
 - A. - bis 750 kg
@@ -32897,6 +33433,8 @@ Stützlast ist diejenige Masse, die auf der Anhängerkupplung des ziehenden Fahr
 
 **Was müssen Sie beim Betrieb von Fahrzeugen hinsichtlich der Fahrzeughöhe beachten?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - mich über die tatsächliche Höhe des Fahrzeugs informieren
 - B. - mich über die tatsächliche Höhe der Ladung informieren, die über den Fahrzeugumriss hinausragt
@@ -32960,6 +33498,8 @@ Ohne Ladung darf dein Pkw mit Anhänger bis zu 18,00 m lang sein.
 
 **Was gilt beim Betrieb von Fahrzeugen hinsichtlich der Fahrzeughöhe einschließlich der Höhe der Ladung?**
 
+*Ich muss*
+
 **Optionen:**
 - A. - mich in der Zulassungsbescheinigung Teil I über die Fahrzeughöhe informieren
 - B. - bei nach oben über den Fahrzeugumriss hinausragender Ladung die tatsächliche Höhe ermitteln
@@ -32984,6 +33524,8 @@ Falls die Ladung über den Fahrzeugumriss hinausragt, musst du die tatsächliche
 **Wann dürfen Sie in dieser Situation weiter auf dem linken Fahrstreifen verbleiben?**
 
 ![Question Image](images/2_6_06-213.png)
+
+*Wenn mein Fahrzeug*
 
 **Optionen:**
 - A. - einschließlich Ladung tatsächlich maximal 2 m breit ist
@@ -33053,6 +33595,8 @@ Bei der Benutzung eines Navis, solltest du darauf achten, dass auch aktuelle Inh
 **Klassen:** B, C, C1, D, D1
 
 **Was sollten Sie bei der Streckenplanung ins Ausland beachten?**
+
+*Im Ausland können andere*
 
 **Optionen:**
 - A. - Bedingungen für die innerstädtische Straßennutzung gelten (zum Beispiel City-Maut)
@@ -33169,6 +33713,8 @@ Wenn Sie den Reifenluftdruck überprüfen, müssen Sie auch die Temperatur und d
 **Klassen:** A, A1, A2, B, T, A80
 
 **Sie befahren eine Kurve ein Mal mit 30 km/h und ein anderes Mal mit 60 km/h. Wie ändert sich dabei die Fliehkraft?**
+
+*Die Fliehkraft ist bei 60 km/h*
 
 **Optionen:**
 - A. - viermal so groß
@@ -33676,6 +34222,8 @@ Das Abrissseil muss an der Anhängerkupplung des Zugfahrzeuges eingehängt werde
 
 **Was müssen Sie beim Beladen eines einachsigen Anhängers beachten?**
 
+*Die zulässige*
+
 **Optionen:**
 - A. - Achslast
 - B. - Stützlast
@@ -33742,6 +34290,8 @@ Wenn Sie einen Anhänger längere Zeit stehen lassen, können durch die Witterun
 **Klassen:** B, L, T
 
 **Was müssen Sie beim Beladen eines Anhängers beachten?**
+
+*Die Ladung*
 
 **Optionen:**
 - A. - muss sicher verstaut werden
@@ -33829,6 +34379,8 @@ Auf nasser Fahrbahn verhindert ABS das Blockieren der Räder und verkürzt den B
 **Klassen:** B
 
 **Wie wirken sich die Kurvenlaufeigenschaften einer Fahrzeugkombination (Pkw mit Wohnanhänger) beim Abbiegen aus?**
+
+*Der Wohnanhänger*
 
 **Optionen:**
 - A. - kann ausschwenken
@@ -33942,6 +34494,8 @@ Beim Laden von reinen Elektrofahrzeugen müssen Sie beachten, dass sie nicht an 
 
 **Was unterscheidet reine Elektrofahrzeuge von Fahrzeugen mit Verbrennungsmotor?**
 
+*Reine Elektrofahrzeuge haben*
+
 **Optionen:**
 - A. - ein geringeres Motorgeräusch
 - B. - keinen direkten Schadstoffausstoß
@@ -33986,6 +34540,8 @@ Mit einem reinen Elektrofahrzeug sind Sie nahezu geräuschlos unterwegs und kön
 
 **Sie fahren ein Kraftfahrzeug mit einem Automatischen Blockierverhinderer (ABV). Wie erreichen Sie einen möglichst kurzen Bremsweg?**
 
+*Ich betätige die Bremse*
+
 **Optionen:**
 - A. - schlagartig und mit maximaler Pedalkraft
 - B. - vorsichtig und dann zunehmend kräftiger
@@ -34006,6 +34562,8 @@ Bei einer Gefahrenbremsung ist der Bremsweg der kürzeste und deswegen ist schla
 **Klassen:** B, C, C1, D, D1, C1E, D1E, DE
 
 **Ein Spurhalte-Assistent mit Lenkeingriff kann Sie beim Fahren unterstützen. Was sollten Sie beachten?**
+
+*Ein Spurhalte-Assistent mit Lenkeingriff kann*
 
 **Optionen:**
 - A. - das Fahrzeug bei guter Fahrstreifenmarkierung auf dem Fahrstreifen halten
@@ -34028,6 +34586,8 @@ Spurhalte-Assistenten mit Lenkeingriff kann das Kraftfahrzeug bei guter Fahrstre
 **Klassen:** B
 
 **Sie fahren sehr schnell in eine enge Kurve. Was kann passieren, wenn Sie plötzlich stark bremsen müssen?**
+
+*Mein Fahrzeug*
 
 **Optionen:**
 - A. - verliert die Straßenhaftung
@@ -34093,6 +34653,8 @@ Geraten Sie aus Ihrem Fahrstreifen erkennt das der Spurhalte-Assistent, indem es
 **Klassen:** B, C, D1
 
 **In welcher Situation kann Sie der Spurhalte-Assistent mit Lenkeingriff unterstützen?**
+
+*Beim Fahren*
 
 **Optionen:**
 - A. - auf Autobahnen
@@ -34209,6 +34771,8 @@ Zu spätes oder zu zaghaftes Bremsen sind oftmals Ursachen für Verkehrsunfälle
 
 **Wie können Fahrerassistenzsysteme Sie unterstützen?**
 
+*Fahrerassistenzsysteme können*
+
 **Optionen:**
 - A. - mich vor Gefahren warnen
 - B. - mir bei der Bewältigung von Fahraufgaben helfen
@@ -34233,6 +34797,8 @@ Droht eine Gefahr, können sie dich durch Licht-, Ton- und Haptiksignale warnen.
 
 **Was kann die Folge sein, wenn Sie bei einem Pkw mit Frontantrieb in der Kurve zu stark beschleunigen?**
 
+*Der Pkw kann*
+
 **Optionen:**
 - A. - über die Vorderachse ausbrechen
 - B. - in der Lenkfähigkeit eingeschränkt sein
@@ -34254,6 +34820,8 @@ Gibst du bei einem Pkw mit Frontantrieb in der Kurve zu viel Gas, kann er über 
 **Klassen:** B
 
 **Unter welcher Voraussetzung kann ein Aktiver Spurwechsel-Assistent einen Fahrstreifenwechsel durchführen?**
+
+*Wenn der Assistent*
 
 **Optionen:**
 - A. - eine ausreichend markierte Fahrbahn mit mehreren Fahrstreifen erkannt hat
@@ -34278,6 +34846,8 @@ Der Spurwechsel-Assistent führt erst einen Spurwechsel durch, wenn er kein Fahr
 
 **Ihr Kraftfahrzeug ist mit einem Aktiven Spurhalte-Assistenten ausgerüstet. Welche Information kann über die Statusanzeige dieses Systems angezeigt werden?**
 
+*Das Assistenzsystem*
+
 **Optionen:**
 - A. - ist eingeschaltet
 - B. - ist ausgeschaltet
@@ -34300,6 +34870,8 @@ Das System muss anzeigen können, wenn es eingeschaltet, ausgeschaltet ist oder 
 **Klassen:** B, C, C1, D, D1
 
 **Ihr Kraftfahrzeug ist mit einem Spurhalte-Assistenten ausgerüstet. In welcher Situation kann Sie dieses System unterstützen?**
+
+*Das System warnt mich beim*
 
 **Optionen:**
 - A. - unbeabsichtigten Verlassen der Fahrspur
@@ -34411,6 +34983,8 @@ Durch Gegenlenken und Betätigen des Blinkers wird der Eingriff des Spurhalte-As
 
 **In welcher Situation kann ein Aktiver Spurwechsel-Assistent sinnvoll eingesetzt werden?**
 
+*Beim Überholen auf*
+
 **Optionen:**
 - A. - Autobahnen
 - B. - autobahnähnlichen Straßen
@@ -34479,6 +35053,8 @@ Der aktive Parkassistent und die Adaptive Geschwindigkeitsregelanlage (AGR) zäh
 
 ![Question Image](images/2_7_01-161.png)
 
+*Der Kleintransporter*
+
 **Optionen:**
 - A. - kann in Kurven leichter umkippen
 - B. - erfordert eine besondere Beachtung der Durchfahrtshöhe
@@ -34501,6 +35077,8 @@ Ein Transporter ist sehr viel höher, länger und breiter als ein normaler PKW. 
 **Klassen:** B
 
 **Wie kann Sie der Aktive Park-Assistent beim Einparken unterstützen?**
+
+*Der Aktive Park-Assistent*
 
 **Optionen:**
 - A. - erkennt ausreichend große Parklücken
@@ -34546,6 +35124,8 @@ Ein Abbiegeassistent kann durch verschiedene Umstände fehlerhaft arbeiten. So i
 
 **Was müssen Sie bei der Nutzung des Aktiven Park-Assistenten beachten?**
 
+*Der Aktive Park-Assistent*
+
 **Optionen:**
 - A. - muss bei entstehenden Gefahren manuell übersteuert werden
 - B. - entbindet mich von der Verkehrsbeobachtung
@@ -34566,6 +35146,8 @@ Nachdem du den aktiven Park-Assistenten aktiviert hast, unterstützt dich das Sy
 **Klassen:** B
 
 **Sie fahren ein Elektrofahrzeug. In welchem Fall kann die Bremswirkung durch Rekuperation eingeschränkt sein?**
+
+*Beim Fahren*
 
 **Optionen:**
 - A. - mit vollgeladener Batterie
@@ -34588,6 +35170,8 @@ Durch die Rekuperation funktioniert der Motor des Elektrofahrzeugs beim Bremsen 
 **Klassen:** B, C, C1, D, D1
 
 **Ihr Fahrzeug ist mit einer Berganfahrhilfe ausgerüstet. Welchen Vorteil bietet Ihnen dieses Assistenzsystem?**
+
+*Beim Anfahren am Berg kann das Assistenzsystem*
 
 **Optionen:**
 - A. - ein ungewolltes Zurückrollen meines Fahrzeugs verhindern
@@ -35572,6 +36156,8 @@ Die Bremskontrolleuchte warnt vor defekter Bremsanlage, leuchtet diese während 
 
 **Während der Fahrt merken Sie, dass Ihr Pkw beim Bremsen stark nach links zieht. Wie verhalten Sie sich richtig?**
 
+*Ich sollte*
+
 **Optionen:**
 - A. - meinen Pkw umgehend in einer Werkstatt überprüfen lassen
 - B. - nur mit geringer Geschwindigkeit weiterfahren
@@ -35665,6 +36251,8 @@ Weitere Fahrten würden zu viel Risiko mit sich bringen.
 
 **Wann müssen Sie Ihren Pkw in einer Werkstatt überprüfen lassen?**
 
+*Beim Erkennen von Mängeln*
+
 **Optionen:**
 - A. - am Fahrwerk
 - B. - an der Lenkanlage
@@ -35733,6 +36321,8 @@ Im Normalfall fährt dein Auto, auch ohne das Lenkrad festzuhalten, geradeaus. M
 
 **Beim Beschleunigen stellen Sie fest, dass das Lenkrad „flattert“. Wie sollten Sie sich verhalten?**
 
+*Ich überprüfe die*
+
 **Optionen:**
 - A. - Vorderräder auf Beschädigungen
 - B. - Radbefestigung der Vorderräder
@@ -35799,6 +36389,8 @@ Geben dir entgegenkommende Fahrzeuge eine Lichthupe, dann kann dies daran liegen
 
 **Die Kontrollleuchte der Fahrdynamikregelung (ESC) Ihres Pkws leuchtet dauerhaft. Worauf kann das hinweisen?**
 
+*Die Fahrdynamikregelung (ESC)*
+
 **Optionen:**
 - A. - wurde deaktiviert
 - B. - ist defekt
@@ -35847,6 +36439,8 @@ Ein Sitzplatz mit defektem Sicherheitsgurt darf nicht mehr benutzt werden. Dazu 
 
 **Welche Folge kann eine zu geringe Menge Kühlflüssigkeit im Motor haben?**
 
+*Eine zu geringe Menge Kühlflüssigkeit kann*
+
 **Optionen:**
 - A. - zum Motorschaden führen
 - B. - zur Überhitzung des Motors führen
@@ -35868,6 +36462,8 @@ Eine zu geringe Menge Kühlflüssigkeit kann zu einem Motorschaden führen und s
 **Klassen:** B, C, C1, D, D1
 
 **Sie fahren mit Schrittgeschwindigkeit in einem Stau. Wann ist der Kupplungsverschleiß an Ihrem Kraftfahrzeug mit manuellem Schaltgetriebe am geringsten?**
+
+*Wenn ich*
 
 **Optionen:**
 - A. - in einem niedrigen Gang möglichst ohne Betätigung der Kupplung fahre
@@ -35915,6 +36511,8 @@ Da es sehr unterschiedliche Öle gibt, solltest du darauf achten, das das verwen
 
 **Welche Aufgabe hat Motoröl in einem Verbrennungsmotor?**
 
+*Das Motoröl dient*
+
 **Optionen:**
 - A. - dem Verschleißschutz
 - B. - der Kühlung
@@ -35937,6 +36535,8 @@ Motoröl wirkt sich verschieden auf einen Verbrennungsmotor aus. Es dient dem Ve
 **Klassen:** B, C, C1, D, D1, L, T
 
 **Wie können Sie den Motorölstand kontrollieren?**
+
+*Je nach Kraftfahrzeug mittels*
 
 **Optionen:**
 - A. - Fahrerinformationssystem
@@ -35964,6 +36564,8 @@ Je nach Fahrzeug lässt sich der Motorölstand auf unterschieldiche Weise kontro
 **Welche Bedeutung hat das auf dem Reifen angegebene Herstellungsdatum „1217“?**
 
 ![Question Image](images/2_7_05-001.png)
+
+*Der Reifen wurde*
 
 **Optionen:**
 - A. - in der 12. Kalenderwoche des Jahres 2017 hergestellt
@@ -36099,6 +36701,8 @@ Die richtige Reihenfolge ist: Fahrzeug gegen Wegrollen sichern, Wagenheber anset
 
 ![Question Image](images/2_7_05-103.png)
 
+*Dieser Reifen*
+
 **Optionen:**
 - A. - ist für winterliche Wetterverhältnisse geeignet
 - B. - unterstützt die Fahreigenschaften auch bei Schnee
@@ -36121,6 +36725,8 @@ Das Zeichen bedeutet, dieser Reifen ist für winterliche Wetterverhältnisse gee
 
 **Was müssen Sie beim Fahren mit Winterreifen besonders beachten?**
 
+*Ich darf*
+
 **Optionen:**
 - A. - die zulässige Höchstgeschwindigkeit für diese Reifen nicht überschreiten
 - B. - nicht schneller als 80 km/h fahren
@@ -36141,6 +36747,8 @@ Mit Winterreifen musst du darauf achten, dass du die zulässige Höchstgeschwind
 **Klassen:** B
 
 **Ihr Pkw ist mit Winterreifen ausgerüstet. Welche Bedeutung hat der Geschwindigkeits-Aufkleber „max. 190 km/h“ am Armaturenbrett?**
+
+*Die Geschwindigkeit von maximal 190 km/h*
 
 **Optionen:**
 - A. - darf nicht überschritten werden
@@ -36407,6 +37015,8 @@ Bei der Benutzung einer adaptiven Geschwindigkeitsregelanlage solltest du beacht
 
 **Welche Funktion übernimmt eine adaptive Geschwindigkeitsregelanlage bei Kraftfahrzeugen?**
 
+*Das System*
+
 **Optionen:**
 - A. - beschleunigt selbständig bis zu einer vorher eingestellten Geschwindigkeit
 - B. - bremst selbständig, wenn das vorausfahrende Fahrzeug langsamer fährt
@@ -36429,6 +37039,8 @@ Die adaptive Geschwindigkeitsregelanlage übernimmt folgende Funktionen: Das Sys
 
 **Welchen Vorteil bringt die Nutzung einer Geschwindigkeitsregelanlage (Tempomat) für den Fahrer eines Kraftfahrzeugs?**
 
+*Der Tempomat*
+
 **Optionen:**
 - A. - hält eine eingestellte Fahrgeschwindigkeit auf ebener Fahrbahn konstant
 - B. - entlastet den Fahrer bei der Fahrzeugbedienung
@@ -36450,6 +37062,8 @@ Der Tempomat hält eine konstant eingestellte Fahrgeschwindigkeit auf ebener Fah
 **Klassen:** B, C, C1, CE, D, D1
 
 **In welcher Situation ist die Nutzung einer Adaptiven Geschwindigkeitsregelanlage (AGR) zweckmäßig?**
+
+*Beim Fahren auf*
 
 **Optionen:**
 - A. - Autobahnen
@@ -36494,6 +37108,8 @@ Eine aktive Geschwindigkeitregelanlage wird durch Betätigen der Bremse oder bei
 **Klassen:** B, C, C1, D, D1, A, A1, A2, A80
 
 **Welche Funktion übernimmt eine Adaptive Geschwindigkeitsregelanlage (AGR) bei Kraftfahrzeugen?**
+
+*Das System*
 
 **Optionen:**
 - A. - beschleunigt selbstständig bis zu einer vorher eingestellten Geschwindigkeit
@@ -36545,6 +37161,8 @@ Du hast die Geschwindigkeit der AGR auf 100 km/h eingestellt. Weil das vorausfah
 
 **Welche Funktion erfüllt der Notbremsassistent?**
 
+*Der Notbremsassistent*
+
 **Optionen:**
 - A. - warnt vor der unmittelbaren Gefahr eines Auffahrunfalls
 - B. - kann bei einer unvermeidbaren Kollision das Verletzungsrisiko reduzieren
@@ -36566,6 +37184,8 @@ Ein Notbremsassistent ist ein Sicherheitssystem für Kraftfahrzeuge, das dich in
 **Klassen:** B
 
 **Sie möchten mit einem Fahrzeug mit auflaufgebremstem Anhänger fahren. Was müssen Sie vor Fahrtantritt überprüfen?**
+
+*Ich prüfe die*
 
 **Optionen:**
 - A. - Verriegelung der Verbindungseinrichtung
